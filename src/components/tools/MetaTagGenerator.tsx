@@ -86,7 +86,7 @@ export const MetaTagGenerator: React.FC = () => {
                   {copied ? "Copied HTML!" : "Copy Meta Tags"}
                 </Button>
               </div>
-              <pre className="p-3 bg-black/40 rounded-xl text-xs font-mono text-indigo-200 overflow-x-auto max-h-56 leading-relaxed">
+              <pre className="p-3 bg-black/40 rounded-xl text-xs font-mono text-indigo-100 overflow-x-auto max-h-56 leading-relaxed">
                 {metaHtml}
               </pre>
             </div>

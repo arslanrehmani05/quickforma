@@ -72,12 +72,12 @@ export const ExponentLogarithmCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-center">
           {cards.map(([label, value, color]) => (
             <div key={label} className="bg-white/5 p-4 rounded-2xl border border-white/10 min-w-0">
-              <div className="text-xs text-indigo-200 mb-1 break-all">{label}</div>
+              <div className="text-xs text-indigo-100 mb-1 break-all">{label}</div>
               <div className={`${value.length > 14 ? 'text-base' : 'text-2xl'} font-extrabold font-mono break-words ${color}`}>{value}</div>
             </div>
           ))}
         </div>
-        <p className="text-xs text-indigo-200">Results are shown to 6 significant figures. Values of 10^15 or more, or below 10^-6, use scientific notation (× 10^n).</p>
+        <p className="text-xs text-indigo-100">Results are shown to 6 significant figures. Values of 10^15 or more, or below 10^-6, use scientific notation (× 10^n).</p>
       </div>
     </div>
   );

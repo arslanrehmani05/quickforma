@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/RoommateRentSplitCalculator.tsx",
-        "fingerprintSha256": "1040131fe33410f126a3188ad5bf6e52635be5b272ad2c3f952f6d8db023d38d",
+        "fingerprintSha256": "db97c580ca60a581874aca3967dd0ab31e2233f5d6166b1a5c8401251f94f3bb",
         "charCount": 6639,
         "role": "primary_component"
       },
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:37.503Z",
+    "lastAdaptedAt": "2026-12-16T21:47:08.118Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:37.503Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/RoommateRentSplitCalculator.tsx",
+          "src/utils/finance/studentFinanceEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:08.118Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

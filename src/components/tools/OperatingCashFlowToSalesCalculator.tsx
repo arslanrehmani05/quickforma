@@ -81,7 +81,7 @@ export const OperatingCashFlowToSalesCalculator: React.FC = () => {
               <p className="text-3xl font-extrabold text-indigo-300 mt-2">
                 {usd(Math.round(operatingCashFlow - netIncome), 2)}
               </p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">Deprec / Non-cash variance</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">Deprec / Non-cash variance</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">

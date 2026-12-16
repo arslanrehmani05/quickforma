@@ -74,7 +74,7 @@ export const QuarterToSemesterGpaCalculator: React.FC = () => {
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Equivalent Semester Credits</div>
                   <div className="text-4xl font-extrabold text-white">{semesterCredits.toFixed(1)} Credits</div>
-                  <div className="text-xs text-indigo-200 mt-1">
+                  <div className="text-xs text-indigo-100 mt-1">
                     {qUnits} Quarter Units × 2/3 = {semesterCredits.toFixed(2)} Semester Credits
                   </div>
                 </div>
@@ -88,7 +88,7 @@ export const QuarterToSemesterGpaCalculator: React.FC = () => {
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10 text-center">
                     <span className="text-slate-400">Semester Quality Points:</span>
                     <p className="text-white font-bold text-lg mt-0.5">{semesterQualityPoints.toFixed(1)}</p>
-                    <span className="text-[10px] text-indigo-200">{semesterCredits.toFixed(1)} cr × {semesterGpa.toFixed(2)} GPA</span>
+                    <span className="text-[10px] text-indigo-100">{semesterCredits.toFixed(1)} cr × {semesterGpa.toFixed(2)} GPA</span>
                   </div>
                 </div>
 

@@ -77,7 +77,7 @@ export const ZScoreCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Z-Score (Z)</div>
+            <div className="text-xs text-indigo-100 mb-1">Z-Score (Z)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.zScore}</div>
             <div className="text-xs text-indigo-300 mt-1">
               {result.zScore >= 0 ? `${result.zScore} std devs above mean` : `${Math.abs(result.zScore)} std devs below mean`}
@@ -85,7 +85,7 @@ export const ZScoreCalculator: React.FC = () => {
           </div>
 
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Percentile Rank</div>
+            <div className="text-xs text-indigo-100 mb-1">Percentile Rank</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{result.percentile}%</div>
             <div className="text-xs text-indigo-300 mt-1">P(X ≤ {valX})</div>
           </div>

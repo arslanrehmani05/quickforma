@@ -65,15 +65,15 @@ export const WaveFrequencySpeedCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Wave Speed (v = fλ)</div>
+            <div className="text-xs text-indigo-100 mb-1">Wave Speed (v = fλ)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.speed} m/s</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Period (T = 1/f)</div>
+            <div className="text-xs text-indigo-100 mb-1">Period (T = 1/f)</div>
             <div className="text-3xl font-extrabold text-indigo-300 font-mono">{result.period} s</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Photon Energy (E = hf)</div>
+            <div className="text-xs text-indigo-100 mb-1">Photon Energy (E = hf)</div>
             <div className="text-lg font-bold text-emerald-400 font-mono mt-1">{result.photonEnergy_J.toExponential(3)} J</div>
           </div>
         </div>

@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CostPerCreditHourCalculator.tsx",
-        "fingerprintSha256": "fa7a30d3a06d45feb5be204b3b96278540f486456f52ee9343e33179425cbefa",
+        "fingerprintSha256": "ff32d84f4c4ee82b73d3d71a903e0b11b9e1bb2becd34dc1549c7992f690e8b2",
         "charCount": 5832,
         "role": "primary_component"
       },
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:37.495Z",
+    "lastAdaptedAt": "2026-12-16T21:47:08.113Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:37.495Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CostPerCreditHourCalculator.tsx",
+          "src/utils/finance/studentFinanceEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:08.113Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

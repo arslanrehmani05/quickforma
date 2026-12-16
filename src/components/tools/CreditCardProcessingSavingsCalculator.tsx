@@ -64,7 +64,7 @@ export const CreditCardProcessingSavingsCalculator: React.FC = () => {
                   <div className="text-4xl font-extrabold text-emerald-400">
                     {usdSigned(annualSavings, 0)}
                   </div>
-                  <div className="text-xs text-indigo-200 mt-1">
+                  <div className="text-xs text-indigo-100 mt-1">
                     Monthly savings: <span className="font-bold text-white">+{usd(monthlySavings)}/mo</span>
                   </div>
                 </div>

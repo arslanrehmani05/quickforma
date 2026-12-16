@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ProbabilityCalculator.tsx",
-        "fingerprintSha256": "cbb5399bf74534f143a707a9f2dc2332830cdc9bf259508b4f17c2f9cd7c73d4",
+        "fingerprintSha256": "5156129b19344409a7c409264ade4f4fe91f808c2d384a261bcc8cb216e89e6f",
         "charCount": 4396,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-16T21:47:08.055Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-16T21:47:08.055Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ProbabilityCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

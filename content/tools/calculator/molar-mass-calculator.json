@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/MolarMassCalculator.tsx",
-        "fingerprintSha256": "fe914f1f5cec2c2608c1bb865e0508ef33e3dd420677a98c0f60eefada51a64d",
+        "fingerprintSha256": "f84e74563ed6a0a8cdd80c3523a40fa442ccacf21df10771dc114add519e9443",
         "charCount": 3444,
         "role": "primary_component"
       },
@@ -23,6 +23,36 @@
         "fingerprintSha256": "cb02b64ad4a9285f130dc318affbfa3679a5347c6afd67002d3d6bfef9d2f6c7",
         "charCount": 7025,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-16T21:47:08.069Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-16T21:47:08.069Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/MolarMassCalculator.tsx",
+          "src/utils/science/chemistryEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

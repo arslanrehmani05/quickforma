@@ -56,42 +56,42 @@ export const DescriptiveStatisticsCalculator: React.FC = () => {
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1">Mean (μ)</div>
+              <div className="text-xs text-indigo-100 mb-1">Mean (μ)</div>
               <div className="text-2xl font-extrabold text-white font-mono">{result.stats.mean}</div>
             </div>
 
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1">Median</div>
+              <div className="text-xs text-indigo-100 mb-1">Median</div>
               <div className="text-2xl font-extrabold text-indigo-300 font-mono">{result.stats.median}</div>
             </div>
 
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1">Sample Std Dev (s)</div>
+              <div className="text-xs text-indigo-100 mb-1">Sample Std Dev (s)</div>
               <div className="text-2xl font-extrabold text-emerald-400 font-mono">{result.stats.sampleStdDev}</div>
             </div>
 
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1">Pop Std Dev (σ)</div>
+              <div className="text-xs text-indigo-100 mb-1">Pop Std Dev (σ)</div>
               <div className="text-2xl font-extrabold text-amber-300 font-mono">{result.stats.populationStdDev}</div>
             </div>
 
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1">Sample Variance (s²)</div>
+              <div className="text-xs text-indigo-100 mb-1">Sample Variance (s²)</div>
               <div className="text-lg font-bold text-white font-mono">{result.stats.sampleVariance}</div>
             </div>
 
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1">Interquartile Range (IQR)</div>
+              <div className="text-xs text-indigo-100 mb-1">Interquartile Range (IQR)</div>
               <div className="text-lg font-bold text-indigo-300 font-mono">{result.stats.iqr}</div>
             </div>
 
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1">Q1 / Q3</div>
+              <div className="text-xs text-indigo-100 mb-1">Q1 / Q3</div>
               <div className="text-lg font-bold text-emerald-400 font-mono">{result.stats.q1} / {result.stats.q3}</div>
             </div>
 
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1">Range</div>
+              <div className="text-xs text-indigo-100 mb-1">Range</div>
               <div className="text-lg font-bold text-amber-300 font-mono">{result.stats.range}</div>
             </div>
           </div>

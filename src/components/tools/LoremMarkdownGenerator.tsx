@@ -139,7 +139,7 @@ export const LoremMarkdownGenerator: React.FC = () => {
             </h3>
             <CopyButton textToCopy={outputMarkdown} />
           </div>
-          <div className="p-4 bg-slate-900 text-indigo-200 rounded-2xl font-mono text-xs leading-relaxed max-h-80 overflow-y-auto whitespace-pre-wrap select-all">
+          <div className="p-4 bg-slate-900 text-indigo-100 rounded-2xl font-mono text-xs leading-relaxed max-h-80 overflow-y-auto whitespace-pre-wrap select-all">
             {outputMarkdown}
           </div>
         </div>

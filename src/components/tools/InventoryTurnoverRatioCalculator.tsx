@@ -104,7 +104,7 @@ export const InventoryTurnoverRatioCalculator: React.FC = () => {
               <p className="text-4xl font-extrabold text-white mt-1">
                 {turnoverRatio > 0 ? `${Math.round(daysSalesOfInventory)} days` : "—"}
               </p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">365 / Turnover</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">365 / Turnover</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">

@@ -75,19 +75,19 @@ export const OhmsLawElectricalCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Voltage (V)</div>
+            <div className="text-xs text-indigo-100 mb-1">Voltage (V)</div>
             <div className="text-2xl font-extrabold text-white font-mono">{result.voltage} V</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Current (I)</div>
+            <div className="text-xs text-indigo-100 mb-1">Current (I)</div>
             <div className="text-2xl font-extrabold text-indigo-300 font-mono">{result.current} A</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Resistance (R)</div>
+            <div className="text-xs text-indigo-100 mb-1">Resistance (R)</div>
             <div className="text-2xl font-extrabold text-emerald-400 font-mono">{result.resistance} Ω</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Power (P)</div>
+            <div className="text-xs text-indigo-100 mb-1">Power (P)</div>
             <div className="text-2xl font-extrabold text-amber-300 font-mono">{result.power_W} W</div>
           </div>
         </div>

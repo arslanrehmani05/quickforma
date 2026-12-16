@@ -78,11 +78,11 @@ export const DerivativeLimitCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Derivative f'(x)</div>
+            <div className="text-xs text-indigo-100 mb-1">Derivative f'(x)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.derivativeStr}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Tangent Slope f'({evalX})</div>
+            <div className="text-xs text-indigo-100 mb-1">Tangent Slope f'({evalX})</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{Number.isFinite(result.slopeAtX) ? result.slopeAtX : 'Undefined'}</div>
           </div>
         </div>

@@ -103,7 +103,7 @@ export const PlagiarismSimilarityScoreTool: React.FC = () => {
               <p className="text-4xl font-extrabold text-white mt-1">
                 {hasData ? `${phraseMatchScore.toFixed(1)}%` : "—"}
               </p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">{ngramMatch.size} matched triplet(s)</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">{ngramMatch.size} matched triplet(s)</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">

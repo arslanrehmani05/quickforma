@@ -79,7 +79,7 @@ export const CronExpressionGenerator: React.FC = () => {
               <CopyButton textToCopy={cronExpression} variant="secondary" />
             </div>
 
-            <p className="text-sm text-indigo-200 font-medium">
+            <p className="text-sm text-indigo-100 font-medium">
               &ldquo;{getHumanDescription()}&rdquo;
             </p>
           </div>

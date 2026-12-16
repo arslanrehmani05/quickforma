@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CitationFormatter.tsx",
-        "fingerprintSha256": "fcb14406b4cf7924788d2bc639bd2a3183a7c401a1987a6f31a934cb7412d024",
+        "fingerprintSha256": "bb1ff9d8fde436384eca35e1c9a741713c2e36aab5e63ed21be24f08861bea7a",
         "charCount": 7239,
         "role": "primary_component"
       },
@@ -23,6 +23,36 @@
         "fingerprintSha256": "c70f090cd3a0e09f2eda6c51abf3fb8b0878e379ca5587bf096d912adf05c70f",
         "charCount": 7083,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-16T21:47:08.097Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-16T21:47:08.097Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CitationFormatter.tsx",
+          "src/utils/formatting/textEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

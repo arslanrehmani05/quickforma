@@ -63,7 +63,7 @@ export const QuickRatioCalculator: React.FC = () => {
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Current Ratio (w/ Inventory):</span>
-                    <p className="text-indigo-200 font-bold text-sm mt-0.5">{currentRatio.toFixed(2)}x</p>
+                    <p className="text-indigo-100 font-bold text-sm mt-0.5">{currentRatio.toFixed(2)}x</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Quick Liquidity Cushion:</span>

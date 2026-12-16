@@ -80,7 +80,7 @@ export const LinearEquationCalculator: React.FC = () => {
         </div>
 
         <div className="text-center">
-          <div className="text-xs text-indigo-200 mb-1">Solved Variable x</div>
+          <div className="text-xs text-indigo-100 mb-1">Solved Variable x</div>
           <div className="text-4xl font-extrabold text-white font-mono">
             {calculation.error ? calculation.error : `x = ${calculation.x}`}
           </div>

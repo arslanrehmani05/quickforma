@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CircleCalculator.tsx",
-        "fingerprintSha256": "3c26194dbfa35f3782c07894c21b957aa19a9e040a0fea47c11195ca066418d2",
+        "fingerprintSha256": "a42f6fd2ed941813ee760acfa80c892f2da902107fa9a40ee9633be54b106bb5",
         "charCount": 3231,
         "role": "primary_component"
       },
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:53.080Z",
+    "lastAdaptedAt": "2026-12-16T21:47:08.033Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T04:32:53.080Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CircleCalculator.tsx",
+          "src/utils/math/mathEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:08.033Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

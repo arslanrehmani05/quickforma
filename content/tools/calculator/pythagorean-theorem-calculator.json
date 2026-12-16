@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PythagoreanTheoremCalculator.tsx",
-        "fingerprintSha256": "26f061eb273715a836802cf5f10d8d46eafe4a6705cfe68aa570a3f36c9f3c33",
+        "fingerprintSha256": "ed25ea1c9c70879ccd52dc643ddb7362e7cdd8d3e20f815d33cb1708a38d210e",
         "charCount": 4231,
         "role": "primary_component"
       },
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:53.046Z",
+    "lastAdaptedAt": "2026-12-16T21:47:08.031Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T04:32:53.046Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PythagoreanTheoremCalculator.tsx",
+          "src/utils/math/mathEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:08.031Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

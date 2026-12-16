@@ -61,7 +61,7 @@ export const CustomerLtvCalculator: React.FC = () => {
 
           <div className="p-6 rounded-2xl bg-indigo-600 text-white flex flex-col justify-between shadow-md">
             <div>
-              <span className="text-xs font-bold  text-indigo-200">Customer Lifetime Value (LTV)</span>
+              <span className="text-xs font-bold  text-indigo-100">Customer Lifetime Value (LTV)</span>
               <div className="my-4 text-4xl sm:text-5xl font-extrabold text-white tracking-tight">{usd(ltv, 2)}</div>
             </div>
             <div className="pt-4 border-t border-indigo-500/80 text-xs text-indigo-100">

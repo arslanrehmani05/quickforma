@@ -53,11 +53,11 @@ export const MarkupMarginCalculator: React.FC = () => {
           <div className="p-6 rounded-2xl bg-indigo-600 text-white flex flex-col justify-between shadow-md space-y-4">
             <div className="flex justify-between border-b border-indigo-500/80 pb-4">
               <div>
-                <span className="text-xs text-indigo-200 uppercase font-bold block">Profit Margin</span>
+                <span className="text-xs text-indigo-100 uppercase font-bold block">Profit Margin</span>
                 <span className="text-3xl font-extrabold text-white">{marginPercent.toFixed(2)}%</span>
               </div>
               <div className="text-right">
-                <span className="text-xs text-indigo-200 uppercase font-bold block">Markup %</span>
+                <span className="text-xs text-indigo-100 uppercase font-bold block">Markup %</span>
                 <span className="text-3xl font-extrabold text-white">{markupPercent.toFixed(2)}%</span>
               </div>
             </div>

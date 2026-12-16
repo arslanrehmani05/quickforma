@@ -100,15 +100,15 @@ export const HypothesisTestCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Test Statistic (Z)</div>
+            <div className="text-xs text-indigo-100 mb-1">Test Statistic (Z)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.zStat}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">p-value (Two-Tailed)</div>
+            <div className="text-xs text-indigo-100 mb-1">p-value (Two-Tailed)</div>
             <div className="text-3xl font-extrabold text-amber-300 font-mono">{result.pValue}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Decision</div>
+            <div className="text-xs text-indigo-100 mb-1">Decision</div>
             <div className="text-xs font-bold text-emerald-400 mt-2">{result.conclusion}</div>
           </div>
         </div>

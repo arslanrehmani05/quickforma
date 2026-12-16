@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/MolesMolarityCalculator.tsx",
-        "fingerprintSha256": "0135ec361333b96ac31137b86491d10fb30c906f92d5a4f4c94c154a1f6ca13f",
+        "fingerprintSha256": "bbd6a707ff74405e3ac3d757706fa95d89312a25a402652be22f0fb3d21ba5df",
         "charCount": 4545,
         "role": "primary_component"
       },
@@ -23,6 +23,36 @@
         "fingerprintSha256": "cb02b64ad4a9285f130dc318affbfa3679a5347c6afd67002d3d6bfef9d2f6c7",
         "charCount": 7025,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-16T21:47:08.071Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-16T21:47:08.071Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/MolesMolarityCalculator.tsx",
+          "src/utils/science/chemistryEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

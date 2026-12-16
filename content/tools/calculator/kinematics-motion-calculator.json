@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/KinematicsMotionCalculator.tsx",
-        "fingerprintSha256": "7f0c4e084f988f8540057138bd8a72bec1e27afe0fd763e60ab8491bee644988",
+        "fingerprintSha256": "749a143a2e3c7fce9307a154a27b3099da50fe21109a97534a0b1ae5901c7d0b",
         "charCount": 4386,
         "role": "primary_component"
       },
@@ -23,6 +23,36 @@
         "fingerprintSha256": "4d38c67ac4d9d912ec8b49006d4b4df48550f6bf11834f1aacfd74a3a7416cf1",
         "charCount": 5129,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-16T21:47:08.079Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-16T21:47:08.079Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/KinematicsMotionCalculator.tsx",
+          "src/utils/science/physicsEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

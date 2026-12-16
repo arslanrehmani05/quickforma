@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/WaveFrequencySpeedCalculator.tsx",
-        "fingerprintSha256": "56f3ee483758dbf5c468add5169dc8228bd3df80df1327de8c550233bc9150c7",
+        "fingerprintSha256": "d6678e94832fb83fa5b5d7f87f131f3203d9be1d345fec7d04c368c6ef110edd",
         "charCount": 4245,
         "role": "primary_component"
       },
@@ -23,6 +23,36 @@
         "fingerprintSha256": "4d38c67ac4d9d912ec8b49006d4b4df48550f6bf11834f1aacfd74a3a7416cf1",
         "charCount": 5129,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-16T21:47:08.087Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-16T21:47:08.087Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/WaveFrequencySpeedCalculator.tsx",
+          "src/utils/science/physicsEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

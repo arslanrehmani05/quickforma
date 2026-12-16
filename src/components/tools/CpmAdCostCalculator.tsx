@@ -50,7 +50,7 @@ export const CpmAdCostCalculator: React.FC = () => {
 
           <div className="p-6 rounded-2xl bg-indigo-600 text-white flex flex-col justify-between shadow-md">
             <div>
-              <span className="text-xs font-bold  text-indigo-200">Effective CPM</span>
+              <span className="text-xs font-bold  text-indigo-100">Effective CPM</span>
               <div className="my-4 text-4xl sm:text-5xl font-extrabold text-white tracking-tight">{usd(cpm)}</div>
             </div>
             <div className="pt-4 border-t border-indigo-500/80 flex justify-between text-xs text-indigo-100">

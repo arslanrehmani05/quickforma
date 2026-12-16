@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/WorkEnergyPowerCalculator.tsx",
-        "fingerprintSha256": "166e4e9a067acf29ae9a650952e100c6524ad8ad4f957d4ee5c8aa4061d920eb",
+        "fingerprintSha256": "c4c136b5210d4bf3772fd1b2ef9315a55147e6846b339f5ac29d4ace213b467d",
         "charCount": 5589,
         "role": "primary_component"
       },
@@ -23,6 +23,36 @@
         "fingerprintSha256": "4d38c67ac4d9d912ec8b49006d4b4df48550f6bf11834f1aacfd74a3a7416cf1",
         "charCount": 5129,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-16T21:47:08.083Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-16T21:47:08.083Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/WorkEnergyPowerCalculator.tsx",
+          "src/utils/science/physicsEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

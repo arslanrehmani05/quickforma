@@ -80,7 +80,7 @@ export const DeferredRevenueCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Ratable Monthly Run-Rate</span>
               <p className="text-3xl font-extrabold text-white mt-2">{usd(Math.round(monthlyRecognizedRevenue), 2)}</p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">Per month recognition</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">Per month recognition</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">

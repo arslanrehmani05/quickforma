@@ -104,7 +104,7 @@ export const TargetGpaPlannerCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
           <div className="bg-white/5 p-6 rounded-2xl border border-white/10 text-center">
-            <div className="text-xs text-indigo-200 mb-1">Required Remaining GPA</div>
+            <div className="text-xs text-indigo-100 mb-1">Required Remaining GPA</div>
             <div className="text-4xl sm:text-5xl font-extrabold text-white font-mono">
               {result.requiredGpa.toFixed(2)}
             </div>

@@ -59,7 +59,7 @@ export const PersonalCashFlowSavingsRateCalculator: React.FC = () => {
                   <div className={`text-4xl font-extrabold ${netSurplus >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
                     {usd(netSurplus, 0)}
                   </div>
-                  <div className="text-xs text-indigo-200 mt-1">
+                  <div className="text-xs text-indigo-100 mt-1">
                     Personal Savings Rate: <span className="font-bold text-white">{savingsRate.toFixed(1)}%</span>
                   </div>
                 </div>

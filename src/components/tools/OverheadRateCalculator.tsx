@@ -47,7 +47,7 @@ export const OverheadRateCalculator: React.FC = () => {
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Overhead per Direct Labor Hour</div>
                   <div className="text-4xl font-extrabold text-white">{usd(ratePerLaborHour)}/DLH</div>
-                  <div className="text-xs text-indigo-200 mt-1">
+                  <div className="text-xs text-indigo-100 mt-1">
                     Apply {usd(ratePerLaborHour)} to product costs for every worker labor hour
                   </div>
                 </div>

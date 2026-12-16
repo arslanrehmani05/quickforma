@@ -154,7 +154,7 @@ export const AssignmentWeightCalculator: React.FC = () => {
               <p className={`text-4xl font-extrabold mt-1 ${neededScoreOnRemaining <= 100 && neededScoreOnRemaining >= 0 ? "text-emerald-400" : "text-amber-400"}`}>
                 {neededScoreOnRemaining <= 0 ? "0.0%" : `${neededScoreOnRemaining.toFixed(1)}%`}
               </p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">On remaining {remainingWeight}% weight</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">On remaining {remainingWeight}% weight</span>
             </div>
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Feasibility</span>

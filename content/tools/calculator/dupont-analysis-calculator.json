@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/DupontAnalysisCalculator.tsx",
-        "fingerprintSha256": "b469a1c24d3816533f3aacffe7d95ffbeaa110b6eb2c7560071001b380924852",
+        "fingerprintSha256": "0cb214d03e73b5fe16208c6912ad35494adf6d8b64c440fb629ad7c33406bd9e",
         "charCount": 5015,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-16T21:47:08.304Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-16T21:47:08.304Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/DupontAnalysisCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

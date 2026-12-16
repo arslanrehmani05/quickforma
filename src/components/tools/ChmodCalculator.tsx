@@ -110,7 +110,7 @@ export const ChmodCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Symbolic Notation</span>
-              <p className="text-2xl font-mono font-extrabold text-indigo-200 mt-2">{symbolic}</p>
+              <p className="text-2xl font-mono font-extrabold text-indigo-100 mt-2">{symbolic}</p>
             </div>
           </div>
         </ResultCard>

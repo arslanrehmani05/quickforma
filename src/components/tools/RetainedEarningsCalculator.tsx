@@ -50,7 +50,7 @@ export const RetainedEarningsCalculator: React.FC = () => {
                   <div className="text-4xl font-extrabold text-white">
                     {usd(endingRetainedEarnings, 0)}
                   </div>
-                  <div className="text-xs text-indigo-200 mt-1">
+                  <div className="text-xs text-indigo-100 mt-1">
                     Internal Reinvestment Rate: <span className="font-bold text-white">{plowbackRatio.toFixed(1)}%</span>
                   </div>
                 </div>

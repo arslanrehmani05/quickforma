@@ -69,15 +69,15 @@ export const SignificantFiguresCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Sig Fig Count</div>
+            <div className="text-xs text-indigo-100 mb-1">Sig Fig Count</div>
             <div className="text-3xl font-extrabold text-white font-mono">{calculation.count}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Rounded to 2 Sig Figs</div>
+            <div className="text-xs text-indigo-100 mb-1">Rounded to 2 Sig Figs</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{calculation.rounded2Sig}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Scientific Notation</div>
+            <div className="text-xs text-indigo-100 mb-1">Scientific Notation</div>
             <div className="text-2xl font-extrabold text-indigo-300 font-mono">{calculation.sciNotation}</div>
           </div>
         </div>

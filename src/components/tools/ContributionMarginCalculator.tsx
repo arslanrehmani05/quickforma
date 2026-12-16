@@ -78,7 +78,7 @@ export const ContributionMarginCalculator: React.FC = () => {
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Contribution Margin Ratio</div>
                   <div className="text-4xl font-extrabold text-white">{cmRatio.toFixed(1)}%</div>
-                  <div className="text-xs text-indigo-200 mt-1">
+                  <div className="text-xs text-indigo-100 mt-1">
                     {usd((cmRatio / 100))} of every revenue dollar covers fixed costs and profit
                   </div>
                 </div>

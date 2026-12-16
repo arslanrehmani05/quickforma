@@ -70,7 +70,7 @@ export const UnixTimestampConverter: React.FC = () => {
               <div className="p-3 bg-white/5 rounded-xl border border-white/10 flex justify-between items-center">
                 <div>
                   <span className="text-slate-400">Local Browser Time:</span>
-                  <p className="text-indigo-200 font-mono text-sm mt-0.5">{dateObj.toString()}</p>
+                  <p className="text-indigo-100 font-mono text-sm mt-0.5">{dateObj.toString()}</p>
                 </div>
                 <CopyButton textToCopy={dateObj.toString()} variant="ghost" />
               </div>

@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PlagiarismSimilarityScoreTool.tsx",
-        "fingerprintSha256": "ca95b81593777c040fbe1f363b0e72e39cb89f622afab3faa90c6e28fc0f6708",
+        "fingerprintSha256": "af4d13073af6215f90897a735f9cb761b5347937552918786e325c92ee0428ab",
         "charCount": 6730,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-16T21:47:08.197Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-16T21:47:08.197Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PlagiarismSimilarityScoreTool.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

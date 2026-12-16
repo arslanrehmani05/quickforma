@@ -36,7 +36,7 @@ export const WorkedExample: React.FC<WorkedExampleProps> = ({ data }) => {
 
           {/* Final Output Result */}
           <div className="p-5 rounded-2xl bg-indigo-600 text-white flex flex-col justify-center items-center text-center shadow-sm min-w-0">
-            <span className="text-xs uppercase font-bold text-indigo-200 tracking-wider mb-1">{data.finalOutput.label}</span>
+            <span className="text-xs uppercase font-bold text-indigo-100 tracking-wider mb-1">{data.finalOutput.label}</span>
             <span className="text-3xl font-extrabold tracking-tight max-w-full [overflow-wrap:anywhere]">{data.finalOutput.value}</span>
           </div>
         </div>

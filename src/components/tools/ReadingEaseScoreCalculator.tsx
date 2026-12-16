@@ -52,7 +52,7 @@ export const ReadingEaseScoreCalculator: React.FC = () => {
     if (score >= 90) return { label: "Very Easy (5th Grade)", color: "text-emerald-400" };
     if (score >= 80) return { label: "Easy (6th Grade)", color: "text-emerald-300" };
     if (score >= 70) return { label: "Fairly Easy (7th Grade)", color: "text-emerald-200" };
-    if (score >= 60) return { label: "Standard / Plain English (8th–9th Grade)", color: "text-indigo-200" };
+    if (score >= 60) return { label: "Standard / Plain English (8th–9th Grade)", color: "text-indigo-100" };
     if (score >= 50) return { label: "Fairly Difficult (10th–12th Grade)", color: "text-amber-300" };
     if (score >= 30) return { label: "Difficult (College Level)", color: "text-rose-300" };
     return { label: "Very Confusing (Graduate / Academic)", color: "text-rose-400" };
@@ -112,7 +112,7 @@ export const ReadingEaseScoreCalculator: React.FC = () => {
               </div>
               <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                 <span className="text-slate-400">Avg Syllables/Word:</span>
-                <p className="text-indigo-200 font-bold text-base mt-0.5">
+                <p className="text-indigo-100 font-bold text-base mt-0.5">
                   {hasContent ? (totalSyllables / wordCount).toFixed(2) : "—"}
                 </p>
               </div>

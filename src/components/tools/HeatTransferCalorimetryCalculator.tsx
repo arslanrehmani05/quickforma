@@ -143,7 +143,7 @@ export const HeatTransferCalorimetryCalculator: React.FC = () => {
               <p className="text-4xl font-extrabold text-indigo-300 mt-1">
                 {isValid ? `${deltaT >= 0 ? '+' : ''}${deltaT.toFixed(1)} °C` : "—"}
               </p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">
+              <span className="text-[11px] text-indigo-100 mt-1 block">
                 {deltaT > 0 ? "Endothermic (Heated)" : deltaT < 0 ? "Exothermic (Cooled)" : "Isothermal (ΔT = 0)"}
               </span>
             </div>

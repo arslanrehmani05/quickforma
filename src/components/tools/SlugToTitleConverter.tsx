@@ -86,7 +86,7 @@ export const SlugToTitleConverter: React.FC = () => {
             </h3>
             <CopyButton textToCopy={convertedTitle} />
           </div>
-          <div className="p-4 bg-slate-900 text-indigo-200 rounded-2xl font-sans text-base sm:text-lg font-bold select-all">
+          <div className="p-4 bg-slate-900 text-indigo-100 rounded-2xl font-sans text-base sm:text-lg font-bold select-all">
             {convertedTitle || "Enter a slug to format..."}
           </div>
         </div>

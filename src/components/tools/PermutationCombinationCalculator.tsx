@@ -29,7 +29,7 @@ export const PermutationCombinationCalculator: React.FC = () => {
   const field = 'w-full bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm font-mono text-center outline-none focus:ring-2 focus:ring-indigo-600';
   const Card = ({ label, sub, v, color }: { label: string; sub: string; v: ReturnType<typeof fmtBig>; color: string }) => (
     <div className="bg-white/5 p-4 rounded-2xl border border-white/10 min-w-0">
-      <div className="text-xs text-indigo-200 mb-1">{label}</div>
+      <div className="text-xs text-indigo-100 mb-1">{label}</div>
       <div className={`${v.text.length > 16 ? 'text-lg' : 'text-3xl'} font-extrabold font-mono break-words ${color}`}>{v.text}</div>
       <div className="text-xs text-indigo-300 mt-1">{sub}{v.sci ? ` (${v.digits.toLocaleString('en-US')} digits)` : ''}</div>
     </div>
@@ -75,7 +75,7 @@ export const PermutationCombinationCalculator: React.FC = () => {
             <Card label={`Factorial (${n}!)`} sub={`Ways to arrange all ${n}`} v={res.nFact!} color="text-amber-300" />
             <Card label="Permutations with repetition (nʳ)" sub="Order matters, repeats allowed" v={res.permRep!} color="text-sky-300" />
             <Card label="Combinations with repetition" sub="(n + r − 1)Cr, repeats allowed" v={res.combRep!} color="text-pink-300" />
-            <Card label={`r! (${r}!)`} sub="nPr = nCr × r!" v={res.rFact!} color="text-indigo-200" />
+            <Card label={`r! (${r}!)`} sub="nPr = nCr × r!" v={res.rFact!} color="text-indigo-100" />
           </div>
         </div>
       )}

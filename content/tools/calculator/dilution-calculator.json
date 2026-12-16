@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/DilutionCalculator.tsx",
-        "fingerprintSha256": "b76049d3442d596ed3c8b12273364e93f744d69aa72f193c1d393c1796fcd83e",
+        "fingerprintSha256": "6877715b5c5a2fbcd2f4ef0f75f4ec7457c80527d72a0191a20fd42517b34aa6",
         "charCount": 4355,
         "role": "primary_component"
       },
@@ -23,6 +23,36 @@
         "fingerprintSha256": "cb02b64ad4a9285f130dc318affbfa3679a5347c6afd67002d3d6bfef9d2f6c7",
         "charCount": 7025,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-16T21:47:08.072Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-16T21:47:08.072Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/DilutionCalculator.tsx",
+          "src/utils/science/chemistryEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

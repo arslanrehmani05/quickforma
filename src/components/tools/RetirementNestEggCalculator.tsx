@@ -91,7 +91,7 @@ export const RetirementNestEggCalculator: React.FC = () => {
                   <div className="text-4xl font-extrabold text-white">
                     {usd(nominalNestEgg, 0)}
                   </div>
-                  <div className="text-xs text-indigo-200 mt-1">
+                  <div className="text-xs text-indigo-100 mt-1">
                     Inflation-adjusted purchasing power: <span className="font-bold text-white">{usd(realNestEgg, 0)}</span>
                   </div>
                 </div>

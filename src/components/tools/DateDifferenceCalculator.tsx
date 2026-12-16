@@ -114,7 +114,7 @@ export const DateDifferenceCalculator: React.FC = () => {
         ) : between && (
           <div className="space-y-4">
             <div className="p-6 rounded-2xl bg-indigo-600 text-white space-y-1">
-              <span className="text-xs font-bold text-indigo-200">{between.reversed ? 'The end date is before the start date. Difference' : 'Difference'}</span>
+              <span className="text-xs font-bold text-indigo-100">{between.reversed ? 'The end date is before the start date. Difference' : 'Difference'}</span>
               <div className="text-4xl font-extrabold">{plural(between.total, 'day')}</div>
               {(between.y.years > 0 || between.y.months > 0) && (
                 <p className="text-sm text-indigo-100">{[between.y.years && plural(between.y.years, 'year'), between.y.months && plural(between.y.months, 'month'), between.y.days && plural(between.y.days, 'day')].filter(Boolean).join(', ')}</p>
@@ -134,7 +134,7 @@ export const DateDifferenceCalculator: React.FC = () => {
           <p className="text-sm text-rose-600">Enter a valid start date.</p>
         ) : added !== null && (
           <div className="p-6 rounded-2xl bg-indigo-600 text-white space-y-1">
-            <span className="text-xs font-bold text-indigo-200">{amount.toLocaleString()} {unit === 'business' ? 'business days' : unit} {direction === 1 ? 'after' : 'before'} {formatDay(a)}</span>
+            <span className="text-xs font-bold text-indigo-100">{amount.toLocaleString()} {unit === 'business' ? 'business days' : unit} {direction === 1 ? 'after' : 'before'} {formatDay(a)}</span>
             <div className="text-3xl sm:text-4xl font-extrabold">{formatDay(added)}</div>
             <p className="text-sm text-indigo-100">{fromDay(added)}</p>
           </div>

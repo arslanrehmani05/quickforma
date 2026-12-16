@@ -133,7 +133,7 @@ export const CarLoanPaymentCalculator: React.FC = () => {
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Total Vehicle Cost:</span>
-                    <p className="text-indigo-200 font-bold text-sm mt-0.5">{usd(totalOutOfPocket, 0)}</p>
+                    <p className="text-indigo-100 font-bold text-sm mt-0.5">{usd(totalOutOfPocket, 0)}</p>
                   </div>
                 </div>
               </div>

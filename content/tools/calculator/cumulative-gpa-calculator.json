@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CumulativeGpaCalculator.tsx",
-        "fingerprintSha256": "cdcee2a59b86b238a4b5e996b244b6bd34861f50b5de40fd98c6f6ddb8058e85",
+        "fingerprintSha256": "84bae458287d3a5d8669f30982de20bedb026e0dc3056e77a6df0d665dfb5865",
         "charCount": 10078,
         "role": "primary_component"
       },
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:37.471Z",
+    "lastAdaptedAt": "2026-12-16T21:47:07.997Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:37.471Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CumulativeGpaCalculator.tsx",
+          "src/utils/math/gradeEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:07.997Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

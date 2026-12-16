@@ -91,7 +91,7 @@ export const GpaBoostCalculator: React.FC = () => {
                   <div className={`text-5xl font-extrabold ${!calculationValid ? "text-slate-400" : isAchievable ? "text-emerald-400" : "text-amber-400"}`}>
                     {!calculationValid ? "—" : requiredGpa <= 0 ? "0.00" : requiredGpa.toFixed(2)}
                   </div>
-                  <div className={`text-xs font-semibold mt-2 ${!calculationValid ? "text-slate-400" : isAchievable ? "text-indigo-200" : "text-rose-300"}`}>
+                  <div className={`text-xs font-semibold mt-2 ${!calculationValid ? "text-slate-400" : isAchievable ? "text-indigo-100" : "text-rose-300"}`}>
                     {!calculationValid
                       ? "Enter planned future credits (> 0) to compute requirement"
                       : isAlreadyMet

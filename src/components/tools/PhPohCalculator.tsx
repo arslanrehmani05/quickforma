@@ -57,19 +57,19 @@ export const PhPohCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">pH</div>
+            <div className="text-xs text-indigo-100 mb-1">pH</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.pH}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">pOH</div>
+            <div className="text-xs text-indigo-100 mb-1">pOH</div>
             <div className="text-3xl font-extrabold text-indigo-300 font-mono">{result.pOH}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">[H+] Conc. (M)</div>
+            <div className="text-xs text-indigo-100 mb-1">[H+] Conc. (M)</div>
             <div className="text-lg font-bold text-emerald-400 font-mono mt-1">{result.hConcentration.toExponential(2)}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">[OH-] Conc. (M)</div>
+            <div className="text-xs text-indigo-100 mb-1">[OH-] Conc. (M)</div>
             <div className="text-lg font-bold text-amber-300 font-mono mt-1">{result.ohConcentration.toExponential(2)}</div>
           </div>
         </div>

@@ -84,19 +84,19 @@ export const WorkEnergyPowerCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Kinetic Energy (KE)</div>
+            <div className="text-xs text-indigo-100 mb-1">Kinetic Energy (KE)</div>
             <div className="text-2xl font-extrabold text-white font-mono">{result.kineticEnergy_J} J</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Potential Energy (PE)</div>
+            <div className="text-xs text-indigo-100 mb-1">Potential Energy (PE)</div>
             <div className="text-2xl font-extrabold text-indigo-300 font-mono">{result.potentialEnergy_J} J</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Total Energy (E)</div>
+            <div className="text-xs text-indigo-100 mb-1">Total Energy (E)</div>
             <div className="text-2xl font-extrabold text-emerald-400 font-mono">{result.totalMechanicalEnergy_J} J</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Power (P)</div>
+            <div className="text-xs text-indigo-100 mb-1">Power (P)</div>
             <div className="text-2xl font-extrabold text-amber-300 font-mono">{result.power_W} W</div>
           </div>
         </div>

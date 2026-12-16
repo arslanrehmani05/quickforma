@@ -52,12 +52,12 @@ export const MolarMassCalculator: React.FC = () => {
           </div>
 
           <div className="text-center">
-            <div className="text-xs text-indigo-200 mb-1">Molar Mass for {result.data.formula}</div>
+            <div className="text-xs text-indigo-100 mb-1">Molar Mass for {result.data.formula}</div>
             <div className="text-4xl font-extrabold text-white font-mono">{result.data.molarMass} g/mol</div>
           </div>
 
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10 space-y-2">
-            <div className="text-xs font-bold text-indigo-200  mb-2">Mass Percent Composition</div>
+            <div className="text-xs font-bold text-indigo-100  mb-2">Mass Percent Composition</div>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               {result.data.composition.map((c) => (
                 <div key={c.element} className="bg-white/5 p-3 rounded-xl border border-white/10 text-center">

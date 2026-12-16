@@ -94,7 +94,7 @@ export const TTestCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Critical t (α=.05)</span>
               <p className="text-4xl font-extrabold text-indigo-300 mt-1">±{critT.toFixed(2)}</p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">Two-tailed threshold</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">Two-tailed threshold</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">

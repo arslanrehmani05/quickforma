@@ -152,7 +152,7 @@ export const SolutionConcentrationConverter: React.FC = () => {
               <p className="text-4xl font-extrabold text-indigo-300 mt-1">
                 {isPhysicallyValid ? massPercent.toFixed(2) + "%" : "—"}
               </p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">
+              <span className="text-[11px] text-indigo-100 mt-1 block">
                 {isPhysicallyValid ? `${soluteMassGrams}g / ${solutionMassGrams.toFixed(1)}g` : "Invalid ratio"}
               </span>
             </div>

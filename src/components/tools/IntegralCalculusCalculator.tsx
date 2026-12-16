@@ -86,7 +86,7 @@ export const IntegralCalculusCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Simpson's Approx</span>
               <p className="text-4xl font-extrabold text-white mt-1">{simpsonResult.toFixed(4)}</p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">n = 100 subintervals</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">n = 100 subintervals</span>
             </div>
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Antiderivative F(x)</span>

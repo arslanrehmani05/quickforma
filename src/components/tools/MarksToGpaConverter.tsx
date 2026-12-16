@@ -63,15 +63,15 @@ export const MarksToGpaConverter: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Percentage Score</div>
+            <div className="text-xs text-indigo-100 mb-1">Percentage Score</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.percentage}%</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Letter Grade</div>
+            <div className="text-xs text-indigo-100 mb-1">Letter Grade</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{result.letterGrade}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">4.0 GPA Equivalent</div>
+            <div className="text-xs text-indigo-100 mb-1">4.0 GPA Equivalent</div>
             <div className="text-3xl font-extrabold text-indigo-300 font-mono">{result.gpaPoint.toFixed(1)}</div>
           </div>
         </div>

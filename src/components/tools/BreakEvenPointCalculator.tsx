@@ -63,9 +63,9 @@ export const BreakEvenPointCalculator: React.FC = () => {
 
           <div className="p-6 rounded-2xl bg-indigo-600 text-white flex flex-col justify-between shadow-md">
             <div>
-              <span className="text-xs font-bold  text-indigo-200">Break-Even Units Required</span>
+              <span className="text-xs font-bold  text-indigo-100">Break-Even Units Required</span>
               <div className="my-4 text-4xl sm:text-5xl font-extrabold text-white tracking-tight">
-                {breakEvenUnits.toLocaleString()} <span className="text-base text-indigo-200 font-normal">units</span>
+                {breakEvenUnits.toLocaleString()} <span className="text-base text-indigo-100 font-normal">units</span>
               </div>
               <p className="text-indigo-100 text-xs leading-relaxed">
                 Profit margin per unit sold: <strong className="text-white">{usd(marginPerUnit)}</strong>

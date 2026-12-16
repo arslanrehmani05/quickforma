@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/ProbabilityChallengeGame.tsx",
-        "fingerprintSha256": "36bc64b681dd7c5d6e21b33525306d7b7470204fc8dd187b620e8a9167c20904",
-        "charCount": 14353,
+        "fingerprintSha256": "996deebdb78e613839709992f1ee6755e31faf6759aaa873530a1b992ea57623",
+        "charCount": 14495,
         "role": "primary_component"
       },
       {
@@ -31,7 +31,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T07:31:25.363Z",
+    "lastAdaptedAt": "2026-12-16T16:12:19.199Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.727Z",
@@ -122,6 +122,35 @@
       },
       {
         "adaptedAt": "2026-12-16T07:31:25.363Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/ProbabilityChallengeGame.tsx",
+          "src/utils/mindGenerators.ts",
+          "src/components/mind/SprintReviewPanel.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T16:12:19.199Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

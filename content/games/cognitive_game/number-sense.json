@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/NumberSenseGame.tsx",
-        "fingerprintSha256": "ec4098fda64ca3727cf0cd46ffbbfccd0479a456955517e844be841250b0d5d7",
-        "charCount": 14344,
+        "fingerprintSha256": "f5fe471b7be597daca05385368927fbfb9da57b48767143b3eff5d66d73a8a8a",
+        "charCount": 14486,
         "role": "primary_component"
       },
       {
@@ -31,7 +31,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T07:31:25.356Z",
+    "lastAdaptedAt": "2026-12-16T16:12:19.185Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.709Z",
@@ -122,6 +122,35 @@
       },
       {
         "adaptedAt": "2026-12-16T07:31:25.356Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/NumberSenseGame.tsx",
+          "src/utils/mindGenerators.ts",
+          "src/components/mind/SprintReviewPanel.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T16:12:19.185Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

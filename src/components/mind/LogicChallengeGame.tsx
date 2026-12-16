@@ -71,7 +71,8 @@ export const LogicChallengeGame: React.FC<LogicChallengeGameProps> = ({ onBack }
   }, [gameState]);
 
   const handleOptionClick = (index: number) => {
-    if (!currentQuestion || gameState !== 'playing') return;
+    // Ignore a second tap while the first answer's feedback is showing: it used to score the same question twice.
+    if (!currentQuestion || gameState !== 'playing' || selectedOption !== null) return;
 
     setSelectedOption(index);
     const isCorrect = index === currentQuestion.correctIndex;

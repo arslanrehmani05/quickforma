@@ -110,7 +110,8 @@ export const StroopGame: React.FC<StroopGameProps> = ({ onBack }) => {
   }, [gameState]);
 
   const handleOptionSelect = (selectedColorName: string) => {
-    if (!currentTrial || gameState !== 'playing') return;
+    // Ignore a second tap while the first answer's feedback is showing: it used to score the same question twice.
+    if (!currentTrial || gameState !== 'playing' || feedback !== null) return;
 
     const latency = performance.now() - trialStartTimeRef.current;
     const isCorrect = selectedColorName === currentTrial.colorName;

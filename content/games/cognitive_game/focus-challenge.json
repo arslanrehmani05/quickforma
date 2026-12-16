@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/FocusChallengeGame.tsx",
-        "fingerprintSha256": "efc84f93620a7addde23987db2e95ca166a31d6d8bb86a43f292cfd1716e1ec0",
-        "charCount": 15302,
+        "fingerprintSha256": "f034848e5bf63fd0758aeeb26014d769d652cba72085636ee0b39a93d4c3be88",
+        "charCount": 15444,
         "role": "primary_component"
       },
       {
@@ -31,7 +31,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T07:31:25.368Z",
+    "lastAdaptedAt": "2026-12-16T16:12:19.201Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.729Z",
@@ -122,6 +122,35 @@
       },
       {
         "adaptedAt": "2026-12-16T07:31:25.368Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/FocusChallengeGame.tsx",
+          "src/utils/mindGenerators.ts",
+          "src/components/mind/SprintReviewPanel.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T16:12:19.201Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

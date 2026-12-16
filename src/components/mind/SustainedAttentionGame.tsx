@@ -85,8 +85,8 @@ export const SustainedAttentionGame: React.FC<SustainedAttentionGameProps> = ({ 
     setFeedback(null);
     previousLetterRef.current = null;
     currentLetterRef.current = null;
-
-    nextLetter();
+    // The first letter is started by the effect below once the state is 'playing' (starting it here would schedule
+    // its timer before the effect's cleanup runs, and that cleanup clears it, leaving the first letter stuck).
   };
 
   const handleResponse = () => {
@@ -119,6 +119,7 @@ export const SustainedAttentionGame: React.FC<SustainedAttentionGameProps> = ({ 
 
   useEffect(() => {
     if (gameState === 'playing') {
+      nextLetter();
       gameTimerRef.current = setInterval(() => {
         setTimeLeft((prev) => {
           if (prev <= 1) {

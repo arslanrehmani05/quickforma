@@ -106,10 +106,9 @@ export const TowerOfHanoiGame: React.FC<TowerOfHanoiGameProps> = ({ onBack }) =>
     setErrorMessage(null);
   };
 
-  const getDiskWidth = (diskSize: number) => {
-    // Scale disk width based on size (1 to 5)
-    return 40 + diskSize * 26;
-  };
+  // Disk widths are a share of the peg column, so the largest disk always fits (a fixed pixel width spilled
+  // out of the column on phones, where each of the three columns is under 100px wide).
+  const getDiskWidthPercent = (diskSize: number) => 28 + (diskSize / numDisks) * 66;
 
   const getDiskColor = (diskSize: number) => {
     const colors = ['#6366f1', '#3b82f6', '#06b6d4', '#10b981', '#f59e0b'];
@@ -241,7 +240,7 @@ export const TowerOfHanoiGame: React.FC<TowerOfHanoiGameProps> = ({ onBack }) =>
                           <div
                             key={diskSize}
                             style={{
-                              width: `${getDiskWidth(diskSize)}px`,
+                              width: `${getDiskWidthPercent(diskSize)}%`,
                               backgroundColor: getDiskColor(diskSize),
                             }}
                             className={`h-6 sm:h-7 rounded-lg shadow-sm flex items-center justify-center font-black text-xs text-white transition-all ${

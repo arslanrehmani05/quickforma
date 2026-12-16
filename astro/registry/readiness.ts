@@ -34,6 +34,5 @@ export const metaFor = (id: string, catalog: { metaTitle: string; metaDescriptio
  * (enforce) they are noindex,follow; in the default "report" mode nothing changes.
  */
 export const THIN_CATEGORY_MIN = 3;
-// A category with a single article duplicates that article: always kept out of the index, whatever the gate mode.
 export const robotsForCategory = (articleCount: number): string | undefined =>
-  articleCount < 2 || (GATE_MODE === 'enforce' && articleCount < THIN_CATEGORY_MIN) ? 'noindex, follow' : undefined;
+  GATE_MODE === 'enforce' && articleCount < THIN_CATEGORY_MIN ? 'noindex, follow' : undefined;

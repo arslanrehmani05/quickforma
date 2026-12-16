@@ -79,9 +79,9 @@ export const PlanningConstraintsGame: React.FC<PlanningConstraintsGameProps> = (
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Planning Under Constraints
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Schedule operations and allocate limited shared resources across time slots (Morning, Afternoon, Evening)
               while satisfying multiple interacting constraints including precedence, resource conflicts, and availability.
@@ -90,11 +90,11 @@ export const PlanningConstraintsGame: React.FC<PlanningConstraintsGameProps> = (
 
           <div className="grid grid-cols-2 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Constraints</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Constraints</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Precedence &amp; Resources</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Puzzles</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Puzzles</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">{PUZZLES.length} Scheduling Scenarios</p>
             </div>
           </div>
@@ -136,7 +136,7 @@ export const PlanningConstraintsGame: React.FC<PlanningConstraintsGameProps> = (
 
             {/* Task Allocation Cards */}
             <div className="space-y-3">
-              <span className="text-xs font-extrabold text-slate-400 uppercase tracking-wider block text-center">
+              <span className="text-xs font-extrabold text-slate-500 uppercase tracking-wider block text-center">
                 Assign Each Task to a Time Slot:
               </span>
 
@@ -185,12 +185,12 @@ export const PlanningConstraintsGame: React.FC<PlanningConstraintsGameProps> = (
             {gameState === 'puzzle-solved' ? (
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-3">
                 <span className="text-sm font-extrabold text-emerald-800 flex items-center justify-center gap-1.5">
-                  <CheckCircle2 className="w-5 h-5 text-emerald-600" />
+                  <CheckCircle2 className="w-5 h-5 text-emerald-700" />
                   All Interacting Constraints Satisfied!
                 </span>
                 <button
                   onClick={handleNextPuzzle}
-                  className="px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
+                  className="px-6 py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
                 >
                   {puzzleIndex + 1 >= PUZZLES.length ? 'View Final Results' : 'Next Scenario →'}
                 </button>
@@ -222,11 +222,11 @@ export const PlanningConstraintsGame: React.FC<PlanningConstraintsGameProps> = (
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Scenarios Cleared</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Scenarios Cleared</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">{PUZZLES.length} / {PUZZLES.length}</p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Planning Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Planning Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
             </div>
           </div>

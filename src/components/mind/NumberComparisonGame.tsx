@@ -89,9 +89,9 @@ export const NumberComparisonGame: React.FC<NumberComparisonGameProps> = ({ onBa
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Number Comparison &amp; Estimation
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Test your approximate numerical magnitude intuition. Compare rational fractions, square roots, and percentages
               side-by-side to judge which expression yields the larger value.
@@ -100,15 +100,15 @@ export const NumberComparisonGame: React.FC<NumberComparisonGameProps> = ({ onBa
 
           <div className="grid grid-cols-3 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Duration</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Duration</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">60 Seconds</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Focus</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Focus</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Relative Magnitude</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Controls</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Controls</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">A vs B vs Equal</p>
             </div>
           </div>
@@ -134,7 +134,7 @@ export const NumberComparisonGame: React.FC<NumberComparisonGameProps> = ({ onBa
             </div>
             <div className="flex items-center gap-4">
               <span className="text-xs font-bold text-slate-600">Score: {score}</span>
-              <span className="text-xs font-bold text-emerald-600">✓ {correctCount}</span>
+              <span className="text-xs font-bold text-emerald-700">✓ {correctCount}</span>
             </div>
           </div>
 
@@ -142,7 +142,7 @@ export const NumberComparisonGame: React.FC<NumberComparisonGameProps> = ({ onBa
           <div className={`bg-white border-2 rounded-3xl p-6 sm:p-8 shadow-xs space-y-6 transition-all ${
             feedback === 'correct' ? 'border-emerald-400 bg-emerald-50/20' : feedback === 'incorrect' ? 'border-rose-400 bg-rose-50/20' : 'border-slate-200'
           }`}>
-            <span className="text-xs font-extrabold uppercase tracking-widest text-slate-400 text-center block">
+            <span className="text-xs font-extrabold uppercase tracking-widest text-slate-500 text-center block">
               Which expression is larger?
             </span>
 
@@ -152,7 +152,7 @@ export const NumberComparisonGame: React.FC<NumberComparisonGameProps> = ({ onBa
                 onClick={() => handleChoice('A')}
                 className="p-6 bg-slate-50 hover:bg-indigo-50 border border-slate-200 hover:border-indigo-300 rounded-2xl flex flex-col items-center justify-center space-y-2 transition-all active:scale-95 group text-center"
               >
-                <span className="text-xs font-extrabold uppercase text-slate-400 group-hover:text-indigo-600">
+                <span className="text-xs font-extrabold uppercase text-slate-500 group-hover:text-indigo-600">
                   Expression A
                 </span>
                 <span className="text-2xl sm:text-3xl font-black text-slate-900 group-hover:text-indigo-700">
@@ -165,7 +165,7 @@ export const NumberComparisonGame: React.FC<NumberComparisonGameProps> = ({ onBa
                 onClick={() => handleChoice('B')}
                 className="p-6 bg-slate-50 hover:bg-indigo-50 border border-slate-200 hover:border-indigo-300 rounded-2xl flex flex-col items-center justify-center space-y-2 transition-all active:scale-95 group text-center"
               >
-                <span className="text-xs font-extrabold uppercase text-slate-400 group-hover:text-indigo-600">
+                <span className="text-xs font-extrabold uppercase text-slate-500 group-hover:text-indigo-600">
                   Expression B
                 </span>
                 <span className="text-2xl sm:text-3xl font-black text-slate-900 group-hover:text-indigo-700">
@@ -202,12 +202,12 @@ export const NumberComparisonGame: React.FC<NumberComparisonGameProps> = ({ onBa
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Correct Comparisons</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Correct Comparisons</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">{correctCount}</p>
               <span className="text-xs text-slate-500">{correctCount + incorrectCount} trials attempted</span>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
               <span className="text-xs text-slate-500">points accumulated</span>
             </div>

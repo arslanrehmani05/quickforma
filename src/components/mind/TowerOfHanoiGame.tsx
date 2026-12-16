@@ -127,9 +127,9 @@ export const TowerOfHanoiGame: React.FC<TowerOfHanoiGameProps> = ({ onBack }) =>
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Tower of Hanoi Strategy
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Transfer the stack of disks from Peg A to Peg C.
               You may move only one disk at a time, and <strong>never place a larger disk onto a smaller disk</strong>.
@@ -203,13 +203,13 @@ export const TowerOfHanoiGame: React.FC<TowerOfHanoiGameProps> = ({ onBack }) =>
           <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xs space-y-6">
             <div className="text-center h-6">
               {errorMessage ? (
-                <span className="text-xs font-bold text-rose-600 animate-pulse">{errorMessage}</span>
+                <span className="text-xs font-bold text-rose-700 animate-pulse">{errorMessage}</span>
               ) : selectedPeg !== null ? (
                 <span className="text-xs font-extrabold uppercase tracking-widest text-indigo-600">
                   Disk selected from Peg {String.fromCharCode(65 + selectedPeg)}. Tap target peg to move!
                 </span>
               ) : (
-                <span className="text-xs font-extrabold uppercase tracking-widest text-slate-400">
+                <span className="text-xs font-extrabold uppercase tracking-widest text-slate-500">
                   Tap peg to select top disk, then tap destination peg
                 </span>
               )}
@@ -255,7 +255,7 @@ export const TowerOfHanoiGame: React.FC<TowerOfHanoiGameProps> = ({ onBack }) =>
                       })}
                     </div>
 
-                    <span className="text-xs font-extrabold uppercase text-slate-400 mt-3 relative z-10">
+                    <span className="text-xs font-extrabold uppercase text-slate-500 mt-3 relative z-10">
                       Peg {String.fromCharCode(65 + pegIdx)} {pegIdx === 2 ? '(Goal)' : ''}
                     </span>
                   </button>
@@ -268,7 +268,7 @@ export const TowerOfHanoiGame: React.FC<TowerOfHanoiGameProps> = ({ onBack }) =>
               <div className="p-6 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-4">
                 <div className="space-y-1">
                   <h3 className="text-xl font-black text-emerald-900 flex items-center justify-center gap-2">
-                    <CheckCircle2 className="w-6 h-6 text-emerald-600" />
+                    <CheckCircle2 className="w-6 h-6 text-emerald-700" />
                     Tower Transferred Successfully!
                   </h3>
                   <p className="text-xs text-slate-600">
@@ -281,7 +281,7 @@ export const TowerOfHanoiGame: React.FC<TowerOfHanoiGameProps> = ({ onBack }) =>
                 <div className="flex justify-center gap-3">
                   <button
                     onClick={handleStartGame}
-                    className="px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
+                    className="px-6 py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
                   >
                     Play Again
                   </button>

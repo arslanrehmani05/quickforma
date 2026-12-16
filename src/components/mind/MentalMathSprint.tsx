@@ -156,9 +156,9 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
             </div>
 
             <div className="space-y-3 max-w-xl mx-auto">
-              <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
                 Mental Math Sprint
-              </h1>
+              </h2>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
                 60 seconds. Solve mental arithmetic questions as fast and accurately as you can.
               </p>
@@ -166,7 +166,7 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
 
             {/* Difficulty Selector Framework */}
             <div className="space-y-3 max-w-lg mx-auto pt-2">
-              <div className="text-xs font-extrabold uppercase tracking-wider text-slate-400">
+              <div className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
                 Select Difficulty Level
               </div>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
@@ -184,7 +184,7 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
                       }`}
                     >
                       <span className="capitalize">{cfg.name}</span>
-                      <span className={`text-[10px] ${isSelected ? 'text-indigo-100' : 'text-slate-400'}`}>
+                      <span className={`text-[10px] ${isSelected ? 'text-indigo-100' : 'text-slate-600'}`}>
                         {cfg.multiplier}× pts
                       </span>
                     </button>
@@ -211,7 +211,7 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
           {/* Sprint Highlights Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2">
-              <div className="w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center">
+              <div className="w-8 h-8 rounded-lg bg-amber-50 text-amber-700 flex items-center justify-center">
                 <Clock className="w-4 h-4" />
               </div>
               <h3 className="text-sm font-bold text-slate-900">60-Second Timed Sprint</h3>
@@ -227,7 +227,7 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
             </div>
 
             <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2">
-              <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
+              <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center">
                 <Flame className="w-4 h-4" />
               </div>
               <h3 className="text-sm font-bold text-slate-900">Correctness-First Scoring</h3>
@@ -246,16 +246,16 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
             <div className={`p-4 rounded-2xl border transition-all ${
               timeLeft <= 10 ? 'bg-amber-50 border-amber-200 text-amber-700 animate-pulse' : 'bg-white border-slate-200 text-slate-900'
             }`}>
-              <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">Time Left</div>
+              <div className="text-[10px] font-bold uppercase tracking-wider text-slate-600">Time Left</div>
               <div className="text-2xl sm:text-3xl font-extrabold tracking-tight flex items-center justify-center gap-1">
-                <Clock className="w-5 h-5 text-amber-500 inline" />
+                <Clock className="w-5 h-5 text-amber-700 inline" />
                 {timeLeft}s
               </div>
             </div>
 
             {/* Score Card */}
             <div className="p-4 rounded-2xl bg-white border border-slate-200 text-slate-900">
-              <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">Score</div>
+              <div className="text-[10px] font-bold uppercase tracking-wider text-slate-600">Score</div>
               <div className="text-2xl sm:text-3xl font-extrabold tracking-tight text-indigo-600">
                 {score}
               </div>
@@ -263,7 +263,7 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
 
             {/* Difficulty Badge Card */}
             <div className="p-4 rounded-2xl bg-white border border-slate-200 text-slate-900">
-              <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">Difficulty</div>
+              <div className="text-[10px] font-bold uppercase tracking-wider text-slate-600">Difficulty</div>
               <div className="text-sm sm:text-base font-extrabold tracking-tight text-slate-700 capitalize mt-1">
                 <span className="bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded-full border border-indigo-100">
                   {MIND_DIFFICULTIES[difficulty].name} ({MIND_DIFFICULTIES[difficulty].multiplier}×)
@@ -273,8 +273,8 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
 
             {/* Streak Card */}
             <div className="p-4 rounded-2xl bg-white border border-slate-200 text-slate-900">
-              <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">Streak</div>
-              <div className="text-2xl sm:text-3xl font-extrabold tracking-tight text-emerald-600 flex items-center justify-center gap-1">
+              <div className="text-[10px] font-bold uppercase tracking-wider text-slate-600">Streak</div>
+              <div className="text-2xl sm:text-3xl font-extrabold tracking-tight text-emerald-700 flex items-center justify-center gap-1">
                 <Flame className="w-5 h-5 text-emerald-500 fill-emerald-500 inline" />
                 {currentStreak}
               </div>
@@ -299,7 +299,7 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
               ? 'border-rose-300 ring-2 ring-rose-200'
               : 'border-slate-200 shadow-xs'
           }`}>
-            <div className="flex items-center justify-center gap-2 text-xs font-bold text-slate-400 uppercase tracking-widest">
+            <div className="flex items-center justify-center gap-2 text-xs font-bold text-slate-500 uppercase tracking-widest">
               Calculate Solution
               {currentQuestion.isShortcut && (
                 <span className="text-[10px] font-extrabold uppercase bg-amber-50 text-amber-700 px-2 py-0.5 rounded-full border border-amber-200 flex items-center gap-1">
@@ -353,7 +353,7 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
 
             {/* Primary Score Callout */}
             <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 max-w-sm mx-auto space-y-1">
-              <div className="text-xs font-bold text-slate-400 uppercase tracking-wider">Final Score</div>
+              <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">Final Score</div>
               <div className="text-5xl font-black text-indigo-600 tracking-tight">
                 {score}
               </div>
@@ -364,25 +364,25 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
               <div className="p-4 rounded-2xl bg-white border border-slate-200 text-center space-y-1">
                 <CheckCircle2 className="w-5 h-5 text-emerald-500 mx-auto" />
                 <div className="text-xl font-black text-slate-900">{correctCount}</div>
-                <div className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Correct</div>
+                <div className="text-[10px] font-bold text-slate-600 uppercase tracking-wider">Correct</div>
               </div>
 
               <div className="p-4 rounded-2xl bg-white border border-slate-200 text-center space-y-1">
-                <XCircle className="w-5 h-5 text-rose-500 mx-auto" />
+                <XCircle className="w-5 h-5 text-rose-700 mx-auto" />
                 <div className="text-xl font-black text-slate-900">{incorrectCount}</div>
-                <div className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Incorrect</div>
+                <div className="text-[10px] font-bold text-slate-600 uppercase tracking-wider">Incorrect</div>
               </div>
 
               <div className="p-4 rounded-2xl bg-white border border-slate-200 text-center space-y-1">
                 <Target className="w-5 h-5 text-indigo-500 mx-auto" />
                 <div className="text-xl font-black text-slate-900">{accuracyPercentage}%</div>
-                <div className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Accuracy</div>
+                <div className="text-[10px] font-bold text-slate-600 uppercase tracking-wider">Accuracy</div>
               </div>
 
               <div className="p-4 rounded-2xl bg-white border border-slate-200 text-center space-y-1">
                 <Flame className="w-5 h-5 text-emerald-500 fill-emerald-500 mx-auto" />
                 <div className="text-xl font-black text-slate-900">{bestStreak}</div>
-                <div className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Best Streak</div>
+                <div className="text-[10px] font-bold text-slate-600 uppercase tracking-wider">Best Streak</div>
               </div>
             </div>
 

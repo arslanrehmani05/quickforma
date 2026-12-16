@@ -94,9 +94,9 @@ export const SequenceOrderingGame: React.FC<SequenceOrderingGameProps> = ({ onBa
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Sequence Ordering &amp; Dependencies
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Based on temporal dependency graphs and topological sorting. Arrange operational steps into a valid sequential
               workflow that strictly satisfies all prerequisite constraints.
@@ -105,11 +105,11 @@ export const SequenceOrderingGame: React.FC<SequenceOrderingGameProps> = ({ onBa
 
           <div className="grid grid-cols-2 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Interaction</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Interaction</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Move Cards Up/Down</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Rule System</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Rule System</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Topological Precedence</p>
             </div>
           </div>
@@ -151,7 +151,7 @@ export const SequenceOrderingGame: React.FC<SequenceOrderingGameProps> = ({ onBa
 
             {/* Draggable / Movable Cards */}
             <div className="space-y-2.5">
-              <span className="text-xs font-extrabold text-slate-400 uppercase tracking-wider block text-center">
+              <span className="text-xs font-extrabold text-slate-500 uppercase tracking-wider block text-center">
                 Order from First (Top) to Last (Bottom):
               </span>
 
@@ -191,7 +191,7 @@ export const SequenceOrderingGame: React.FC<SequenceOrderingGameProps> = ({ onBa
               ))}
 
               {errorMessage && (
-                <p className="text-xs font-bold text-rose-600 text-center pt-1">{errorMessage}</p>
+                <p className="text-xs font-bold text-rose-700 text-center pt-1">{errorMessage}</p>
               )}
             </div>
 
@@ -199,12 +199,12 @@ export const SequenceOrderingGame: React.FC<SequenceOrderingGameProps> = ({ onBa
             {gameState === 'puzzle-solved' ? (
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-3">
                 <span className="text-sm font-extrabold text-emerald-800 flex items-center justify-center gap-1.5">
-                  <CheckCircle2 className="w-5 h-5 text-emerald-600" />
+                  <CheckCircle2 className="w-5 h-5 text-emerald-700" />
                   All Dependency Constraints Satisfied!
                 </span>
                 <button
                   onClick={handleNextPuzzle}
-                  className="px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
+                  className="px-6 py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
                 >
                   {puzzleIndex + 1 >= ORDERING_PUZZLES.length ? 'View Final Results' : 'Next Workflow →'}
                 </button>
@@ -236,11 +236,11 @@ export const SequenceOrderingGame: React.FC<SequenceOrderingGameProps> = ({ onBa
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Workflows Completed</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Workflows Completed</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">{ORDERING_PUZZLES.length} / {ORDERING_PUZZLES.length}</p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Total Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Total Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
             </div>
           </div>

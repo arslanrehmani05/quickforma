@@ -47,7 +47,7 @@ export const GoNoGoGame: React.FC<GoNoGoGameProps> = ({ onBack }) => {
     // 75% Go (Green Circle), 25% No-Go (Red Square)
     const isGo = Math.random() < 0.75;
     const stim: Stimulus = isGo
-      ? { id: Date.now(), type: 'go', color: '#10b981', shape: 'circle', label: 'GO!' }
+      ? { id: Date.now(), type: 'go', color: '#047857', shape: 'circle', label: 'GO!' }
       : { id: Date.now(), type: 'no-go', color: '#ef4444', shape: 'square', label: 'NO-GO' };
 
     currentTrialRef.current = { stimulus: stim, responded: false };
@@ -170,9 +170,9 @@ export const GoNoGoGame: React.FC<GoNoGoGameProps> = ({ onBack }) => {
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Go / No-Go Challenge
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Test your motor impulse control and response inhibition.
               React quickly to frequent <strong>Green Circles</strong> (GO), but strictly <strong>WITHHOLD</strong> on <strong>Red Squares</strong> (NO-GO).
@@ -211,8 +211,8 @@ export const GoNoGoGame: React.FC<GoNoGoGameProps> = ({ onBack }) => {
             </div>
             <div className="flex items-center gap-4">
               <span className="text-xs font-bold text-slate-600">Score: {score}</span>
-              <span className="text-xs font-bold text-emerald-600">Hits: {hits}</span>
-              <span className="text-xs font-bold text-rose-600">FA: {falseAlarms}</span>
+              <span className="text-xs font-bold text-emerald-700">Hits: {hits}</span>
+              <span className="text-xs font-bold text-rose-700">FA: {falseAlarms}</span>
             </div>
           </div>
 
@@ -221,6 +221,7 @@ export const GoNoGoGame: React.FC<GoNoGoGameProps> = ({ onBack }) => {
             onClick={handleResponse}
             className="w-full h-80 bg-white border-2 border-slate-200 hover:border-indigo-300 rounded-3xl p-8 shadow-xs flex flex-col items-center justify-center space-y-4 transition-all active:scale-98 cursor-pointer select-none"
           >
+            <span className="sr-only">Response area: tap here or press Space when a green circle appears, and do nothing for a red square. </span>
             {stimulusVisible && currentStimulus ? (
               <div className="flex flex-col items-center gap-4 animate-scale">
                 <div
@@ -233,7 +234,7 @@ export const GoNoGoGame: React.FC<GoNoGoGameProps> = ({ onBack }) => {
                     {currentStimulus.label}
                   </span>
                 </div>
-                <span className="text-xs font-bold text-slate-400">
+                <span className="text-xs font-bold text-slate-500">
                   {currentStimulus.type === 'go' ? 'TAP / SPACE' : 'DO NOT TAP!'}
                 </span>
               </div>
@@ -243,8 +244,8 @@ export const GoNoGoGame: React.FC<GoNoGoGameProps> = ({ onBack }) => {
 
             {feedback && (
               <div className="text-xs font-black uppercase tracking-widest">
-                {feedback === 'hit' && <span className="text-emerald-600">Good Hit!</span>}
-                {feedback === 'false-alarm' && <span className="text-rose-600">False Alarm (-200)!</span>}
+                {feedback === 'hit' && <span className="text-emerald-700">Good Hit!</span>}
+                {feedback === 'false-alarm' && <span className="text-rose-700">False Alarm (-200)!</span>}
               </div>
             )}
           </button>
@@ -266,19 +267,19 @@ export const GoNoGoGame: React.FC<GoNoGoGameProps> = ({ onBack }) => {
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Correct Hits</span>
-              <p className="text-2xl font-black text-emerald-600 mt-1">{hits}</p>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Correct Hits</span>
+              <p className="text-2xl font-black text-emerald-700 mt-1">{hits}</p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">False Alarms</span>
-              <p className="text-2xl font-black text-rose-600 mt-1">{falseAlarms}</p>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">False Alarms</span>
+              <p className="text-2xl font-black text-rose-700 mt-1">{falseAlarms}</p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Withheld</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Withheld</span>
               <p className="text-2xl font-black text-indigo-600 mt-1">{correctRejections}</p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Mean RT</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Mean RT</span>
               <p className="text-2xl font-black text-slate-900 mt-1">{avgReactionTime}ms</p>
             </div>
           </div>

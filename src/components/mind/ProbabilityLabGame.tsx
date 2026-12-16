@@ -108,6 +108,8 @@ export const ProbabilityLabGame: React.FC<ProbabilityLabGameProps> = ({ onBack }
                 </div>
                 <input
                   type="range"
+                  aria-label="Your probability prediction, in percent"
+                  aria-valuetext={`${userPrediction} percent`}
                   min="0"
                   max="100"
                   step="0.5"
@@ -132,12 +134,12 @@ export const ProbabilityLabGame: React.FC<ProbabilityLabGameProps> = ({ onBack }
               {/* Progress Counters */}
               <div className="grid grid-cols-2 gap-4">
                 <div className="bg-white border border-slate-200 rounded-xl p-4 text-center">
-                  <span className="text-[10px] font-extrabold text-slate-400 uppercase">Simulated Trials</span>
+                  <span className="text-[10px] font-extrabold text-slate-600 uppercase">Simulated Trials</span>
                   <p className="text-2xl font-black text-slate-900 mt-0.5">{simCount} / 1,000</p>
                 </div>
                 <div className="bg-white border border-slate-200 rounded-xl p-4 text-center">
-                  <span className="text-[10px] font-extrabold text-slate-400 uppercase">Observed Frequency</span>
-                  <p className="text-2xl font-black text-emerald-600 mt-0.5">{empiricalPct}%</p>
+                  <span className="text-[10px] font-extrabold text-slate-600 uppercase">Observed Frequency</span>
+                  <p className="text-2xl font-black text-emerald-700 mt-0.5">{empiricalPct}%</p>
                 </div>
               </div>
 
@@ -145,11 +147,11 @@ export const ProbabilityLabGame: React.FC<ProbabilityLabGameProps> = ({ onBack }
                 <div className="space-y-4 pt-2 border-t border-slate-200">
                   <div className="grid grid-cols-2 gap-3 text-xs">
                     <div className="p-3 bg-white rounded-xl border border-slate-200">
-                      <span className="text-slate-400 block font-bold uppercase text-[10px]">Theoretical Exact</span>
+                      <span className="text-slate-600 block font-bold uppercase text-[10px]">Theoretical Exact</span>
                       <strong className="text-indigo-600 text-base">{currentExp.theoreticalPct}%</strong>
                     </div>
                     <div className="p-3 bg-white rounded-xl border border-slate-200">
-                      <span className="text-slate-400 block font-bold uppercase text-[10px]">Your Prediction</span>
+                      <span className="text-slate-600 block font-bold uppercase text-[10px]">Your Prediction</span>
                       <strong className="text-slate-800 text-base">{userPrediction}%</strong>
                     </div>
                   </div>
@@ -157,7 +159,7 @@ export const ProbabilityLabGame: React.FC<ProbabilityLabGameProps> = ({ onBack }
                   <div className="p-4 bg-indigo-50/70 border border-indigo-200 rounded-xl text-xs space-y-1 text-slate-700">
                     <span className="font-extrabold text-indigo-900 block">Law of Large Numbers:</span>
                     <p>{currentExp.explanation}</p>
-                    <p className="text-[11px] text-slate-500 pt-1">
+                    <p className="text-[11px] text-slate-600 pt-1">
                       * As sample size increases toward infinity, empirical trial frequencies converge upon the theoretical probability.
                     </p>
                   </div>

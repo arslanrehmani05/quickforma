@@ -84,9 +84,9 @@ export const RuleDiscoveryGame: React.FC<RuleDiscoveryGameProps> = ({ onBack }) 
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Rule Discovery Challenge
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Based on the Wason 2-4-6 inductive concept formation paradigm. Inspect examples that follow an undisclosed rule
               and counter-examples that violate it. Deduce the governing rule and predict whether a new test candidate fits.
@@ -95,11 +95,11 @@ export const RuleDiscoveryGame: React.FC<RuleDiscoveryGameProps> = ({ onBack }) 
 
           <div className="grid grid-cols-2 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Method</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Method</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Inductive Inference</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Session</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Session</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">{TOTAL_ROUNDS} Concept Trials</p>
             </div>
           </div>
@@ -133,7 +133,7 @@ export const RuleDiscoveryGame: React.FC<RuleDiscoveryGameProps> = ({ onBack }) 
               {/* Positive Examples */}
               <div className="bg-emerald-50/60 border border-emerald-200 rounded-2xl p-5 space-y-3">
                 <span className="text-xs font-black uppercase text-emerald-800 flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600" /> Satisfies Hidden Rule:
+                  <CheckCircle2 className="w-4 h-4 text-emerald-700" /> Satisfies Hidden Rule:
                 </span>
                 <ul className="space-y-1.5 text-xs font-bold text-slate-800">
                   {currentTrial.positiveExamples.map((ex, i) => (
@@ -147,7 +147,7 @@ export const RuleDiscoveryGame: React.FC<RuleDiscoveryGameProps> = ({ onBack }) 
               {/* Negative Examples */}
               <div className="bg-rose-50/60 border border-rose-200 rounded-2xl p-5 space-y-3">
                 <span className="text-xs font-black uppercase text-rose-800 flex items-center gap-1.5">
-                  <XCircle className="w-4 h-4 text-rose-600" /> Violates Hidden Rule:
+                  <XCircle className="w-4 h-4 text-rose-700" /> Violates Hidden Rule:
                 </span>
                 <ul className="space-y-1.5 text-xs font-bold text-slate-800">
                   {currentTrial.negativeExamples.map((ex, i) => (
@@ -161,7 +161,7 @@ export const RuleDiscoveryGame: React.FC<RuleDiscoveryGameProps> = ({ onBack }) 
 
             {/* Test Candidate */}
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center space-y-3">
-              <span className="text-[10px] font-extrabold uppercase text-slate-400 tracking-wider">
+              <span className="text-[10px] font-extrabold uppercase text-slate-600 tracking-wider">
                 Does this new candidate satisfy the hidden rule?
               </span>
               <div className="text-2xl font-black text-indigo-700 tracking-wide">
@@ -183,7 +183,7 @@ export const RuleDiscoveryGame: React.FC<RuleDiscoveryGameProps> = ({ onBack }) 
               <button
                 disabled={gameState !== 'playing'}
                 onClick={() => handleAnswer(true)}
-                className="py-4 px-4 rounded-2xl border border-emerald-600 bg-emerald-600 hover:bg-emerald-700 font-bold text-sm text-white transition-all active:scale-95 disabled:opacity-40 shadow-sm"
+                className="py-4 px-4 rounded-2xl border border-emerald-700 bg-emerald-700 hover:bg-emerald-800 font-bold text-sm text-white transition-all active:scale-95 disabled:opacity-40 shadow-sm"
               >
                 Yes, Satisfies Rule
               </button>
@@ -215,14 +215,14 @@ export const RuleDiscoveryGame: React.FC<RuleDiscoveryGameProps> = ({ onBack }) 
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Accuracy</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Accuracy</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">
                 {correctCount} / {TOTAL_ROUNDS}
               </p>
               <span className="text-xs text-slate-500">{Math.round((correctCount / TOTAL_ROUNDS) * 100)}% correct</span>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
               <span className="text-xs text-slate-500">points</span>
             </div>

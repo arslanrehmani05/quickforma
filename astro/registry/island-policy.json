@@ -1,5 +1,5 @@
 {
-  "_comment": "Hydration policy. Tools: default/overrides. Games: gamesDefault/gameOverrides. load = SSR + hydrate immediately; visible = SSR + hydrate when scrolled into view; only = no SSR, client render only. toolsWithOwnH1 / gamesWithOwnH1: components that render their own <h1> (measured by tests/astro/ssrSmoke.test.ts); the page shell adds a hidden <h1> only for the others.",
+  "_comment": "Hydration policy. Tools: default/overrides. Games: gamesDefault/gameOverrides. load = SSR + hydrate immediately; visible = SSR + hydrate when scrolled into view; only = no SSR, client render only. toolsWithOwnH1 / gamesWithOwnH1: components that render their own <h1> (measured by tests/astro/ssrSmoke.test.ts); the page shell adds a hidden <h1> only for the others. Game components use an <h2> for their start-screen title so the page always has exactly one <h1>, in every game state (it used to disappear once play began).",
   "default": "load",
   "overrides": {
     "unix-timestamp-converter": "only",
@@ -18,38 +18,6 @@
     "receipt-generator",
     "rent-receipt-generator"
   ],
-  "gamesWithOwnH1": [
-    "change-detection",
-    "codebreaker",
-    "dual-n-back",
-    "evidence-update",
-    "focus-challenge",
-    "go-no-go",
-    "logic-challenge",
-    "logic-grid",
-    "math-sprint",
-    "matrix-reasoning",
-    "mental-arithmetic-strategies",
-    "mental-rotation",
-    "nonogram-logic",
-    "number-comparison",
-    "number-sense",
-    "paper-folding",
-    "pathfinding",
-    "pattern-challenge",
-    "peg-solitaire",
-    "planning-constraints",
-    "probability-challenge",
-    "rule-discovery",
-    "sequence-ordering",
-    "sequence-recall",
-    "spatial-sequence",
-    "stroop-challenge",
-    "sustained-attention",
-    "tactical-planner",
-    "task-switch",
-    "tower-of-hanoi",
-    "visual-search"
-  ],
+  "gamesWithOwnH1": [],
   "_notes": "overrides: unix-timestamp-converter and meta-description-length-tool were measured throwing React hydration errors (#418/#423/#425) in a real-browser smoke test of all 511 pages (render depends on the current time/browser), so they render client-only."
 }

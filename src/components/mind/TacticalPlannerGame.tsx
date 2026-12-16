@@ -108,9 +108,9 @@ export const TacticalPlannerGame: React.FC<TacticalPlannerGameProps> = ({ onBack
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Tactical Knight Planner
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Exercise multi-step forward look-ahead. Command a chess Knight (moving in standard L-shapes) to capture targets
               while evading hazards within strict move limits.
@@ -119,15 +119,15 @@ export const TacticalPlannerGame: React.FC<TacticalPlannerGameProps> = ({ onBack
 
           <div className="grid grid-cols-3 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Movement</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Movement</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Classic L-Shape</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Rules</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Rules</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Deterministic Grid</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Puzzles</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Puzzles</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">{TACTICAL_LEVELS.length} Tactical Levels</p>
             </div>
           </div>
@@ -171,9 +171,9 @@ export const TacticalPlannerGame: React.FC<TacticalPlannerGameProps> = ({ onBack
           <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xs space-y-6">
             <div className="text-center h-6">
               {errorMessage ? (
-                <span className="text-xs font-bold text-rose-600 animate-pulse">{errorMessage}</span>
+                <span className="text-xs font-bold text-rose-700 animate-pulse">{errorMessage}</span>
               ) : (
-                <span className="text-xs font-extrabold uppercase tracking-widest text-slate-400">
+                <span className="text-xs font-extrabold uppercase tracking-widest text-slate-500">
                   Tap an L-shaped move destination for the Knight (♞)
                 </span>
               )}
@@ -203,6 +203,7 @@ export const TacticalPlannerGame: React.FC<TacticalPlannerGameProps> = ({ onBack
                     <button
                       key={`${r}-${c}`}
                       disabled={gameState !== 'playing'}
+                      aria-label={`Row ${r + 1}, column ${c + 1}: ${isKnight ? 'knight' : isTarget ? 'target' : isHazard ? 'hazard' : isLegalNext ? 'legal knight move' : 'empty square'}`}
                       onClick={() => handleSquareClick(r, c)}
                       className={`rounded-2xl border flex items-center justify-center text-sm font-black transition-all ${cellBg}`}
                     >
@@ -217,12 +218,12 @@ export const TacticalPlannerGame: React.FC<TacticalPlannerGameProps> = ({ onBack
             {gameState === 'puzzle-solved' && (
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-3">
                 <span className="text-sm font-extrabold text-emerald-800 flex items-center justify-center gap-1.5">
-                  <CheckCircle2 className="w-5 h-5 text-emerald-600" />
+                  <CheckCircle2 className="w-5 h-5 text-emerald-700" />
                   Target Acquired in {movesUsed} Moves!
                 </span>
                 <button
                   onClick={handleNextLevel}
-                  className="px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
+                  className="px-6 py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
                 >
                   {levelIndex + 1 >= TACTICAL_LEVELS.length ? 'View Final Results' : 'Next Tactical Level →'}
                 </button>
@@ -247,11 +248,11 @@ export const TacticalPlannerGame: React.FC<TacticalPlannerGameProps> = ({ onBack
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Levels Cleared</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Levels Cleared</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">{TACTICAL_LEVELS.length} / {TACTICAL_LEVELS.length}</p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Total Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Total Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
             </div>
           </div>

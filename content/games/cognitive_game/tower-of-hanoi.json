@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/TowerOfHanoiGame.tsx",
-        "fingerprintSha256": "3ddaf4ad1ec4ef9702b3bfd4c0f50dee6545ed8d84c6d510def2513d021ef123",
+        "fingerprintSha256": "a985b3748a1897d58435c4b4b14867cb2074d5de007cec06ec7c4ca0b9d12e21",
         "charCount": 12830,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T07:31:25.402Z",
+    "lastAdaptedAt": "2026-12-16T18:06:35.737Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.757Z",
@@ -77,6 +77,60 @@
       },
       {
         "adaptedAt": "2026-12-16T07:31:25.402Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/TowerOfHanoiGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T17:55:59.014Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/TowerOfHanoiGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T18:06:35.737Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -278,14 +332,12 @@
     },
     "skillsExercised": [
       {
-        "skill": "Recursive Thinking",
-        "cognitiveDomain": "Algorithmic Logic",
-        "realWorldApplication": "Designing recursive algorithms and divide-and-conquer software systems."
+        "skillName": "Recursive Thinking",
+        "description": "Moving a tall stack is the same problem as moving a shorter stack, repeated. Seeing that pattern is the heart of recursion and divide-and-conquer methods used in programming."
       },
       {
-        "skill": "Lookahead Planning",
-        "cognitiveDomain": "Executive Function",
-        "realWorldApplication": "Anticipating project dependency bottlenecks several steps in advance."
+        "skillName": "Lookahead Planning",
+        "description": "Every move changes which moves are legal next, so you must think several moves ahead, much like anticipating bottlenecks in a project with dependencies."
       }
     ],
     "educationalBackground": "Invented in 1883 by French mathematician Édouard Lucas, Tower of Hanoi is a staple textbook example of recursion in computer science, used to teach mathematical induction and call stacks.",

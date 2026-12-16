@@ -99,9 +99,9 @@ export const NonogramGame: React.FC<NonogramGameProps> = ({ onBack }) => {
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Nonogram (Picross) Deduction
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Based on Japanese picture logic puzzles. Use number clues along rows and columns to deduce which cells to fill
               and which to cross out. Every puzzle is new and can be solved by logic alone.
@@ -110,11 +110,11 @@ export const NonogramGame: React.FC<NonogramGameProps> = ({ onBack }) => {
 
           <div className="grid grid-cols-2 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Tools</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Tools</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Fill Cell / Cross Out (✕)</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Clue Rules</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Clue Rules</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Consecutive Block Lengths</p>
             </div>
           </div>
@@ -199,12 +199,13 @@ export const NonogramGame: React.FC<NonogramGameProps> = ({ onBack }) => {
                     {row.map((cell, c) => {
                       let cellClass = 'bg-white border-slate-200 hover:bg-slate-50';
                       if (cell === 'filled') cellClass = 'bg-indigo-600 border-indigo-700 text-white shadow-xs';
-                      else if (cell === 'crossed') cellClass = 'bg-slate-100 border-slate-200 text-rose-500 font-black';
+                      else if (cell === 'crossed') cellClass = 'bg-slate-100 border-slate-200 text-rose-700 font-black';
 
                       return (
                         <button
                           key={c}
                           disabled={gameState !== 'playing'}
+                          aria-label={`Row ${r + 1}, column ${c + 1}: ${cell}`}
                           onClick={() => handleCellClick(r, c)}
                           className={`w-9 h-9 sm:w-12 sm:h-12 border-2 flex items-center justify-center text-sm font-black transition-all ${cellClass}`}
                         >
@@ -218,19 +219,19 @@ export const NonogramGame: React.FC<NonogramGameProps> = ({ onBack }) => {
             </div>
 
             {errorMessage && (
-              <p className="text-xs font-bold text-rose-600 text-center">{errorMessage}</p>
+              <p className="text-xs font-bold text-rose-700 text-center">{errorMessage}</p>
             )}
 
             {/* Action Bar */}
             {gameState === 'puzzle-solved' ? (
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-3">
                 <span className="text-sm font-extrabold text-emerald-800 flex items-center justify-center gap-1.5">
-                  <CheckCircle2 className="w-5 h-5 text-emerald-600" />
+                  <CheckCircle2 className="w-5 h-5 text-emerald-700" />
                   Nonogram Logic 100% Verified!
                 </span>
                 <button
                   onClick={handleNextPuzzle}
-                  className="px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
+                  className="px-6 py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
                 >
                   {puzzleIndex + 1 >= PUZZLES.length ? 'View Final Results' : 'Next Nonogram →'}
                 </button>
@@ -270,11 +271,11 @@ export const NonogramGame: React.FC<NonogramGameProps> = ({ onBack }) => {
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Puzzles Completed</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Puzzles Completed</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">{PUZZLES.length} / {PUZZLES.length}</p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Total Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Total Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
             </div>
           </div>

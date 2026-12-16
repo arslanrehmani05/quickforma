@@ -52,7 +52,7 @@ export const SprintReviewPanel: React.FC<SprintReviewPanelProps> = ({ history })
             className={`px-3 py-1.5 rounded-xl transition-all flex items-center gap-1 ${
               filter === 'incorrect'
                 ? 'bg-rose-600 text-white shadow-xs font-extrabold'
-                : 'text-rose-600 hover:bg-rose-50'
+                : 'text-rose-700 hover:bg-rose-50'
             }`}
           >
             <XCircle className="w-3.5 h-3.5" /> Incorrect ({incorrectItems.length})
@@ -61,7 +61,7 @@ export const SprintReviewPanel: React.FC<SprintReviewPanelProps> = ({ history })
             onClick={() => setFilter('correct')}
             className={`px-3 py-1.5 rounded-xl transition-all flex items-center gap-1 ${
               filter === 'correct'
-                ? 'bg-emerald-600 text-white shadow-xs font-extrabold'
+                ? 'bg-emerald-700 text-white shadow-xs font-extrabold'
                 : 'text-emerald-700 hover:bg-emerald-50'
             }`}
           >
@@ -73,7 +73,7 @@ export const SprintReviewPanel: React.FC<SprintReviewPanelProps> = ({ history })
       {/* Review List */}
       <div className="space-y-4 max-h-[600px] overflow-y-auto pr-1">
         {displayedItems.length === 0 ? (
-          <div className="py-8 text-center text-slate-400 text-sm italic">
+          <div className="py-8 text-center text-slate-500 text-sm italic">
             No questions match the selected filter tab.
           </div>
         ) : (
@@ -90,16 +90,16 @@ export const SprintReviewPanel: React.FC<SprintReviewPanelProps> = ({ history })
               >
                 {/* Card Header */}
                 <div className="flex items-center justify-between text-xs font-bold">
-                  <span className="text-slate-400 uppercase tracking-wider font-extrabold">
+                  <span className="text-slate-500 uppercase tracking-wider font-extrabold">
                     Question #{item.id}
                   </span>
                   {item.isCorrect ? (
                     <span className="bg-emerald-100 text-emerald-800 px-2.5 py-0.5 rounded-full flex items-center gap-1 text-[11px] font-extrabold border border-emerald-200">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" /> Correct
+                      <CheckCircle2 className="w-3.5 h-3.5 text-emerald-700" /> Correct
                     </span>
                   ) : (
                     <span className="bg-rose-100 text-rose-800 px-2.5 py-0.5 rounded-full flex items-center gap-1 text-[11px] font-extrabold border border-rose-200">
-                      <XCircle className="w-3.5 h-3.5 text-rose-600" /> Incorrect
+                      <XCircle className="w-3.5 h-3.5 text-rose-700" /> Incorrect
                     </span>
                   )}
                 </div>
@@ -112,17 +112,17 @@ export const SprintReviewPanel: React.FC<SprintReviewPanelProps> = ({ history })
                 {/* Answers Grid */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
                   <div className="p-2.5 rounded-xl bg-white/80 border border-slate-200/70 flex items-center justify-between">
-                    <span className="text-slate-400 font-medium">Your Answer:</span>
+                    <span className="text-slate-500 font-medium">Your Answer:</span>
                     <span
                       className={`font-extrabold ${
-                        item.isCorrect ? 'text-emerald-700' : 'text-rose-600 line-through'
+                        item.isCorrect ? 'text-emerald-700' : 'text-rose-700 line-through'
                       }`}
                     >
                       {item.userAnswer || 'No response'}
                     </span>
                   </div>
                   <div className="p-2.5 rounded-xl bg-white/80 border border-slate-200/70 flex items-center justify-between">
-                    <span className="text-slate-400 font-medium">Correct Answer:</span>
+                    <span className="text-slate-500 font-medium">Correct Answer:</span>
                     <span className="font-extrabold text-emerald-700">{item.correctAnswer}</span>
                   </div>
                 </div>

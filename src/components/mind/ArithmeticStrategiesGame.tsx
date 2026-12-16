@@ -74,9 +74,9 @@ export const ArithmeticStrategiesGame: React.FC<ArithmeticStrategiesGameProps> =
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Mental Arithmetic Strategies
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Master elegant mental decomposition techniques including rounding compensation, doubling/halving, difference of
               squares, and Vedic shortcut formulas.
@@ -85,11 +85,11 @@ export const ArithmeticStrategiesGame: React.FC<ArithmeticStrategiesGameProps> =
 
           <div className="grid grid-cols-2 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Focus</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Focus</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Decomposition &amp; Shortcuts</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Problems</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Problems</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">{STRATEGY_PROBLEMS.length} Strategic Drills</p>
             </div>
           </div>
@@ -198,11 +198,11 @@ export const ArithmeticStrategiesGame: React.FC<ArithmeticStrategiesGameProps> =
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Correct Drills</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Correct Drills</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">{correctCount} / {STRATEGY_PROBLEMS.length}</p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Total Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Total Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
             </div>
           </div>

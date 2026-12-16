@@ -138,9 +138,9 @@ export const SequenceRecallGame: React.FC<SequenceRecallGameProps> = ({ onBack }
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Sequential Digit Recall
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Exercise your phonological loop and numerical sequence capacity. Memorize digits flashed one by one,
               then enter the sequence in exact order using the keypad or number keys.
@@ -149,15 +149,15 @@ export const SequenceRecallGame: React.FC<SequenceRecallGameProps> = ({ onBack }
 
           <div className="grid grid-cols-3 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Initial Span</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Initial Span</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">4 Digits</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Input</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Input</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Keypad / Keyboard</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Lives</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Lives</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">3 Strikes</p>
             </div>
           </div>
@@ -185,7 +185,7 @@ export const SequenceRecallGame: React.FC<SequenceRecallGameProps> = ({ onBack }
             </span>
             <div className="flex items-center gap-3">
               <span className="text-xs font-bold text-slate-600">Score: {score}</span>
-              <span className="text-xs font-extrabold text-rose-500">Lives: {lives}</span>
+              <span className="text-xs font-extrabold text-rose-700">Lives: {lives}</span>
             </div>
           </div>
 
@@ -193,7 +193,7 @@ export const SequenceRecallGame: React.FC<SequenceRecallGameProps> = ({ onBack }
           <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xs text-center space-y-6">
             <div className="h-6">
               {phase === 'memorizing' && (
-                <span className="text-xs font-extrabold uppercase tracking-widest text-indigo-600 animate-pulse">
+                <span className="text-xs font-extrabold uppercase tracking-widest text-indigo-600">
                   Memorize Digits...
                 </span>
               )}
@@ -203,12 +203,12 @@ export const SequenceRecallGame: React.FC<SequenceRecallGameProps> = ({ onBack }
                 </span>
               )}
               {phase === 'success' && (
-                <span className="text-xs font-extrabold uppercase tracking-widest text-emerald-600 flex items-center justify-center gap-1">
+                <span className="text-xs font-extrabold uppercase tracking-widest text-emerald-700 flex items-center justify-center gap-1">
                   <CheckCircle2 className="w-4 h-4" /> Correct Sequence!
                 </span>
               )}
               {phase === 'failure' && (
-                <span className="text-xs font-extrabold uppercase tracking-widest text-rose-600">
+                <span className="text-xs font-extrabold uppercase tracking-widest text-rose-700">
                   Target: {activeSequence.join(' ')}
                 </span>
               )}
@@ -254,6 +254,7 @@ export const SequenceRecallGame: React.FC<SequenceRecallGameProps> = ({ onBack }
               <button
                 disabled={phase !== 'entering' || enteredSequence.length === 0}
                 onClick={handleBackspace}
+                aria-label="Delete last digit"
                 className="py-3.5 rounded-2xl bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-600 flex items-center justify-center transition-all disabled:opacity-40"
               >
                 <Delete className="w-5 h-5" />
@@ -286,12 +287,12 @@ export const SequenceRecallGame: React.FC<SequenceRecallGameProps> = ({ onBack }
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Max Digit Span</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Max Digit Span</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">{maxSpanAchieved}</p>
               <span className="text-xs text-slate-500">digits reproduced</span>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Final Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Final Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
               <span className="text-xs text-slate-500">points</span>
             </div>

@@ -35,7 +35,7 @@ const { default: GameIsland } = await (islands[`../../game-islands/${game}.astro
   <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'QuickForma Mind', href: '/mind' }, { name: meta.title }]} />
   <div class="space-y-8 py-4 max-w-5xl mx-auto">
     {!entry.ownH1 && <h1 class="sr-only">{meta.title}</h1>}
-    <div data-game-island={game}><GameIsland /></div>
+    <div data-game-island={game} tabindex="-1" class="outline-none"><GameIsland /></div>
     <AdSlot name="belowGame" />
     <GameEducationalSection gameId={game} canonicalUrl={`https://www.quickforma.com/mind/${game}`} />
     <section class="space-y-6" aria-labelledby="more-games-h">
@@ -51,4 +51,20 @@ const { default: GameIsland } = await (islands[`../../game-islands/${game}.astro
       <p><a href="/mind" class="inline-flex items-center min-h-11 text-sm font-semibold text-indigo-600 hover:underline">See all {MIND_GAMES_CATALOG.length} challenges</a></p>
     </section>
   </div>
+  <script is:inline>
+    // Keyboard and screen-reader users: pressing Start, Next or Play Again removes the button that had focus, which
+    // drops focus to the top of the page. When that happens, put focus back on the game area, so the next Tab goes to the
+    // first control of the new screen.
+    (function () {
+      var island = document.querySelector('[data-game-island]');
+      if (!island) return;
+      island.addEventListener('click', function (e) {
+        if (!(e.target instanceof Element) || !e.target.closest('button')) return;
+        setTimeout(function () {
+          var a = document.activeElement;
+          if (!a || a === document.body) island.focus({ preventScroll: true });
+        }, 60);
+      });
+    })();
+  </script>
 </BaseLayout>

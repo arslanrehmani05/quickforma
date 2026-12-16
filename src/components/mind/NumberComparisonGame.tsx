@@ -1,21 +1,13 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
 import { ArrowLeft, Play, RotateCcw, Scale, Clock, CheckCircle2, Award } from 'lucide-react';
+import { generateComparisonTrial, type ComparisonTrial } from '../../utils/mind/comparisonGenerator';
 
 interface NumberComparisonGameProps {
   onBack: () => void;
 }
 
 type GameState = 'idle' | 'playing' | 'results';
-
-interface ComparisonTrial {
-  exprA: string;
-  valA: number;
-  exprB: string;
-  valB: number;
-  correctAnswer: 'A' | 'B' | 'equal';
-  explanation: string;
-}
 
 export const NumberComparisonGame: React.FC<NumberComparisonGameProps> = ({ onBack }) => {
   const [gameState, setGameState] = useState<GameState>('idle');
@@ -29,80 +21,7 @@ export const NumberComparisonGame: React.FC<NumberComparisonGameProps> = ({ onBa
 
   const timerRef = useRef<NodeJS.Timeout | null>(null);
 
-  const generateTrial = (): ComparisonTrial => {
-    const type = Math.floor(Math.random() * 4);
-    let exprA = '';
-    let valA = 0;
-    let exprB = '';
-    let valB = 0;
-    let explanation = '';
-
-    if (type === 0) {
-      // Fraction comparison: a/b vs c/d
-      const b = 5 + Math.floor(Math.random() * 15);
-      const a = Math.floor(Math.random() * (b - 2)) + 1;
-      const d = b + (Math.random() < 0.5 ? 2 : -2);
-      const c = Math.round(a * (d / b)) + (Math.random() < 0.5 ? 1 : -1);
-
-      valA = a / b;
-      valB = c / d;
-      exprA = `${a} / ${b}`;
-      exprB = `${c} / ${d}`;
-      explanation = `${exprA} = ${valA.toFixed(3)}, ${exprB} = ${valB.toFixed(3)}`;
-    } else if (type === 1) {
-      // Percentage comparison: P1% of N1 vs P2% of N2
-      const p1 = (10 + Math.floor(Math.random() * 8) * 5); // 10% to 50%
-      const n1 = 60 + Math.floor(Math.random() * 10) * 10;
-      const p2 = p1 + (Math.random() < 0.5 ? 10 : -10);
-      const n2 = Math.round((p1 * n1) / p2) + (Math.random() < 0.5 ? 10 : -10);
-
-      valA = (p1 / 100) * n1;
-      valB = (p2 / 100) * n2;
-      exprA = `${p1}% of ${n1}`;
-      exprB = `${p2}% of ${n2}`;
-      explanation = `${exprA} = ${valA.toFixed(1)}, ${exprB} = ${valB.toFixed(1)}`;
-    } else if (type === 2) {
-      // Multiplication vs Addition/Power
-      const n = 12 + Math.floor(Math.random() * 15);
-      const mult = 15 + Math.floor(Math.random() * 10);
-      valA = n * mult;
-      exprA = `${n} × ${mult}`;
-
-      const target = valA + (Math.floor(Math.random() * 30) - 15);
-      const n2 = Math.round(target / 10) * 10;
-      valB = n2;
-      exprB = `${n2}`;
-      explanation = `${exprA} = ${valA}, compare to ${valB}`;
-    } else {
-      // Square Root vs Decimal
-      const sq = 30 + Math.floor(Math.random() * 60);
-      valA = Math.sqrt(sq);
-      exprA = `√${sq}`;
-
-      const approx = (Math.round(valA * 10) / 10) + (Math.random() < 0.5 ? 0.3 : -0.3);
-      valB = approx;
-      exprB = `${approx.toFixed(1)}`;
-      explanation = `√${sq} ≈ ${valA.toFixed(2)}, compare to ${valB.toFixed(2)}`;
-    }
-
-    let correctAnswer: 'A' | 'B' | 'equal';
-    if (Math.abs(valA - valB) < 0.001) {
-      correctAnswer = 'equal';
-    } else if (valA > valB) {
-      correctAnswer = 'A';
-    } else {
-      correctAnswer = 'B';
-    }
-
-    return {
-      exprA,
-      valA,
-      exprB,
-      valB,
-      correctAnswer,
-      explanation,
-    };
-  };
+  const generateTrial = (): ComparisonTrial => generateComparisonTrial();
 
   const handleStartGame = () => {
     setGameState('playing');
@@ -137,7 +56,8 @@ export const NumberComparisonGame: React.FC<NumberComparisonGameProps> = ({ onBa
   }, [gameState]);
 
   const handleChoice = (choice: 'A' | 'B' | 'equal') => {
-    if (!currentTrial || gameState !== 'playing') return;
+    // Ignore taps while the previous answer's feedback is showing, so a double tap cannot score the same pair twice.
+    if (!currentTrial || gameState !== 'playing' || feedback !== null) return;
 
     const isCorrect = choice === currentTrial.correctAnswer;
 

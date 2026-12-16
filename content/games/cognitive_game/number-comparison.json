@@ -14,12 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/NumberComparisonGame.tsx",
-        "fingerprintSha256": "ddbb07844fb213b52803556570c0704c5bb9a5ea2d08aa02a7854aa35a84f963",
-        "charCount": 12679,
+        "fingerprintSha256": "e6a9f09eac36f5a87be0313fc0d637b39b6b33ab67a0675bc56a0f7cb179d50c",
+        "charCount": 10417,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mind/comparisonGenerator.ts",
+        "fingerprintSha256": "7635db7c3aee1001ba4a9dd4d8b2c11e1ba59e366cee8bbdd1754009b680d21a",
+        "charCount": 3749,
+        "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T06:46:14.769Z",
+    "lastAdaptedAt": "2026-12-16T06:37:42.615Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.769Z",
@@ -28,6 +34,34 @@
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
         "modifiedFiles": [
           "src/components/mind/NumberComparisonGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T06:37:42.615Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/NumberComparisonGame.tsx",
+          "src/utils/mind/comparisonGenerator.ts"
         ],
         "adaptedSections": [],
         "preservedSections": [

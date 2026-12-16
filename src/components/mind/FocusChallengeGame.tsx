@@ -72,7 +72,8 @@ export const FocusChallengeGame: React.FC<FocusChallengeGameProps> = ({ onBack }
   }, [gameState]);
 
   const handleOptionClick = (index: number) => {
-    if (!currentQuestion || gameState !== 'playing') return;
+    // Ignore a second tap while the first answer's feedback is showing: it used to score the same question twice.
+    if (!currentQuestion || gameState !== 'playing' || selectedOption !== null) return;
 
     // Response latency measured from exact stimulus activation
     const responseLatencyMs = performance.now() - questionStartTimeRef.current;

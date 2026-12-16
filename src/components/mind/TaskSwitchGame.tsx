@@ -118,7 +118,8 @@ export const TaskSwitchGame: React.FC<TaskSwitchGameProps> = ({ onBack }) => {
   }, [gameState]);
 
   const handleAnswer = (choice: 'left' | 'right') => {
-    if (!currentTrial || gameState !== 'playing') return;
+    // Ignore a second tap while the first answer's feedback is showing: it used to score the same question twice.
+    if (!currentTrial || gameState !== 'playing' || feedback !== null) return;
 
     const latency = performance.now() - trialStartTimeRef.current;
     const isCorrect = choice === currentTrial.correctAnswer;

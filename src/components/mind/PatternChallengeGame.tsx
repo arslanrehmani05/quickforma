@@ -71,7 +71,8 @@ export const PatternChallengeGame: React.FC<PatternChallengeGameProps> = ({ onBa
   }, [gameState]);
 
   const handleOptionClick = (val: number) => {
-    if (!currentQuestion || gameState !== 'playing') return;
+    // Ignore a second tap while the first answer's feedback is showing: it used to score the same question twice.
+    if (!currentQuestion || gameState !== 'playing' || selectedOption !== null) return;
 
     setSelectedOption(val);
     const isCorrect = val === currentQuestion.answer;

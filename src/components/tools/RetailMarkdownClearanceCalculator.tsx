@@ -101,7 +101,7 @@ export const RetailMarkdownClearanceCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Liquidation Breakeven</h4>
+        <h3 className="font-semibold text-slate-800">Liquidation Breakeven</h3>
         <p className="text-slate-600">
           Your cost breakeven markdown limit is <strong className="text-slate-800">{originalPrice > 0 ? `${((1 - (costOfGoods / originalPrice)) * 100).toFixed(1)}%` : "\u2013"}</strong>. Liquidating at {markdownPercent}% preserves a gross profit of <strong className="text-slate-800">{usd(grossProfitPerUnit)}</strong> per unit while liberating <strong className="text-slate-800">${totalCashRecovered.toLocaleString()}</strong> in liquid working capital.
         </p>

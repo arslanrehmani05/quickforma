@@ -102,7 +102,7 @@ export const LineBalancingEfficiencyCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Assembly Line Optimization</h4>
+        <h3 className="font-semibold text-slate-800">Assembly Line Optimization</h3>
         <p className="text-slate-600">
           The line runs at <strong className="text-slate-800">{balanceEfficiencyPercent.toFixed(1)}% efficiency</strong>. Due to workstation imbalance, workers accumulate <strong className="text-slate-800">{idleTimePerUnitSeconds} seconds</strong> of wasted idle time on every single finished unit. Re-allocating tasks away from the bottleneck station will reduce balance delay and increase throughput.
         </p>

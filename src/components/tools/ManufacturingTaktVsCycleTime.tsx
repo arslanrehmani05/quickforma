@@ -101,7 +101,7 @@ export const ManufacturingTaktVsCycleTime: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Lean Line Pacing Verdict</h4>
+        <h3 className="font-semibold text-slate-800">Lean Line Pacing Verdict</h3>
         <p className="text-slate-600">
           Customer demand requires 1 completed unit every <strong className="text-slate-800">{taktTimeSeconds.toFixed(1)} seconds</strong>. Because your line produces at <strong className="text-slate-800">{actualCycleTimeSeconds.toFixed(1)} seconds</strong>, {isPaceSatisfied ? "the line comfortably delivers daily quotas within regular shift hours." : "the line falls short by " + productionGapUnits + " units per shift, requiring overtime or bottleneck elimination."}
         </p>

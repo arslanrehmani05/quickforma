@@ -63,7 +63,7 @@ export const BusinessNameGenerator: React.FC = () => {
                 className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 hover:border-indigo-600 text-slate-900 font-bold text-xs text-center transition-all flex items-center justify-between group shadow-xs hover:bg-indigo-50/50"
               >
                 <span>{n}</span>
-                {copied === n ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5 text-slate-400 group-hover:text-indigo-600" />}
+                {copied === n ? <Check className="w-3.5 h-3.5 text-emerald-700" /> : <Copy className="w-3.5 h-3.5 text-slate-400 group-hover:text-indigo-600" />}
               </button>
             ))}
           </div>

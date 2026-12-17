@@ -90,7 +90,7 @@ export const GrossRentMultiplierGrm: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Real Estate Valuation Insight</h4>
+        <h3 className="font-semibold text-slate-800">Real Estate Valuation Insight</h3>
         <p className="text-slate-600">
           Lower GRM numbers indicate higher relative rental income per dollar invested. At a GRM of <strong className="text-slate-800">{calculatedGrm.toFixed(2)}x</strong> compared to the neighborhood benchmark of {targetMarketGrm}x, this property is {calculatedGrm <= targetMarketGrm ? "an attractive cash-flow deal priced below standard market multiples." : "trading at an above-average multiple, requiring low operating expenses to justify the purchase price."}
         </p>

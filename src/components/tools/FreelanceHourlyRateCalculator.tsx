@@ -163,7 +163,7 @@ export const FreelanceHourlyRateCalculator: React.FC = () => {
               <div className="flex justify-between"><span>Annual Billable Hours:</span><span className="font-bold text-slate-900">{Math.round(annualBillableHours)} hrs</span></div>
               <div className="flex justify-between"><span>Working Weeks / Year:</span><span className="font-bold text-slate-900">{workingWeeksPerYear} weeks</span></div>
               <div className="flex justify-between"><span>Taxable Profit Needed:</span><span className="font-bold text-slate-900">{usd(Math.round(taxableProfitNeeded), 2)}</span></div>
-              <p className="text-[11px] text-slate-400 pt-2 leading-relaxed">
+              <p className="text-[11px] text-slate-500 pt-2 leading-relaxed">
                 * Business expenses ($5,000) are deductible pre-tax under US tax rules, so tax is applied only to net business profit, not gross revenue.
               </p>
             </div>

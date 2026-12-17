@@ -28,7 +28,7 @@ export const HowItWorks: React.FC<HowItWorksProps> = ({ data }) => {
         )}
 
         {data.codeSnippet && (
-          <pre className="p-4 rounded-2xl bg-slate-900 text-indigo-300 font-mono text-xs overflow-x-auto">
+          <pre tabIndex={0} aria-label="Code example (scrollable)" className="p-4 rounded-2xl bg-slate-900 text-indigo-300 font-mono text-xs overflow-x-auto">
             {data.codeSnippet}
           </pre>
         )}

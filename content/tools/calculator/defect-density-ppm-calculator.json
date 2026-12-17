@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/DefectDensityPpmCalculator.tsx",
-        "fingerprintSha256": "af6640223a5630a2f4be4a3cdf92d59bba0a60deb2f7ae8bfefdce924e5f7e74",
+        "fingerprintSha256": "dfbfa57a7e6e03602f9a93b1834f518b7af9bfe09b410e71df581bcc3deaa934",
         "charCount": 4519,
         "role": "primary_component"
       },
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T18:38:46.332Z",
+    "lastAdaptedAt": "2026-12-17T06:49:22.700Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T18:38:46.332Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/DefectDensityPpmCalculator.tsx",
+          "src/utils/math/distributions.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-17T06:49:22.700Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

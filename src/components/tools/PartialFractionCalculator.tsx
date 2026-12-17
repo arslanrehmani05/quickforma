@@ -93,7 +93,7 @@ export const PartialFractionCalculator: React.FC = () => {
         </div>
 
         <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2 text-xs">
-          <h4 className="font-bold text-slate-800 uppercase tracking-wider">Partial Fraction Expansion</h4>
+          <h3 className="font-bold text-slate-800 uppercase tracking-wider">Partial Fraction Expansion</h3>
           <div className="font-mono text-sm text-indigo-600 bg-white p-3 rounded-xl border border-slate-200 font-bold">
             f(x) = {decompositionStr}
           </div>

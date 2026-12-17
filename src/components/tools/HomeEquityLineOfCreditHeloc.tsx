@@ -122,7 +122,7 @@ export const HomeEquityLineOfCreditHeloc: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Payment Shock Warning</h4>
+        <h3 className="font-semibold text-slate-800">Payment Shock Warning</h3>
         <p className="text-slate-600">
           Borrowing {usd(actualDraw, 2)} requires only <strong className="text-slate-800">{usd(monthlyInterestOnlyPayment)} monthly</strong> during the 10-year draw period. Once the draw period closes and repayment begins, monthly payments jump by <strong className="text-slate-800">{usd((monthlyPrincipalAndInterest - monthlyInterestOnlyPayment))}/mo</strong> to satisfy mandatory 20-year principal amortization.
         </p>

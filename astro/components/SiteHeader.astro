@@ -58,8 +58,9 @@ const off = 'text-slate-600 hover:text-slate-900 hover:bg-slate-100';
     </nav>
 
     <div class="ml-auto flex items-center gap-2">
-      <a href="/#all-tools" data-search-trigger aria-label={`Search ${total} tools`} class="flex items-center justify-center lg:justify-start gap-2.5 h-11 w-11 lg:w-64 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-sm text-slate-500 lg:px-3.5 transition-colors">
+      <a href="/#all-tools" data-search-trigger class="flex items-center justify-center lg:justify-start gap-2.5 h-11 w-11 lg:w-64 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-sm text-slate-500 lg:px-3.5 transition-colors">
         <svg viewBox="0 0 24 24" class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m21 21-4.3-4.3" /></svg>
+        <span class="lg:hidden sr-only">Search {total} tools</span>
         <span class="hidden lg:inline truncate">Search {total} tools</span>
         <kbd class="hidden lg:inline ml-auto px-1.5 py-0.5 rounded bg-white border border-slate-200 text-[10px] font-mono text-slate-500">⌘K</kbd>
       </a>

@@ -93,7 +93,7 @@ export const OmnichannelChannelMarginCompare: React.FC = () => {
           return (
             <div key={c.name} className={`bg-white rounded-xl p-5 shadow-xs space-y-3 ${best ? 'border-2 border-indigo-300' : 'border border-slate-200'}`}>
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <h4 className="font-bold text-slate-900">{c.name}</h4>
+                <h3 className="font-bold text-slate-900">{c.name}</h3>
                 {best && <span className="text-xs font-semibold px-2 py-0.5 bg-indigo-50 text-indigo-700 rounded">Most profit per unit</span>}
               </div>
               <div className={`text-2xl font-bold ${c.profit < 0 ? 'text-rose-600' : best ? 'text-indigo-600' : 'text-slate-900'}`}>{usd(c.profit)}</div>

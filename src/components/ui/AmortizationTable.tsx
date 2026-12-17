@@ -45,7 +45,7 @@ export const AmortizationTable: React.FC<Props> = ({ rows, startMonth, startYear
           </button>
         </div>
       </div>
-      <div className="max-h-96 overflow-auto rounded-2xl border border-slate-200 bg-white">
+      <div tabIndex={0} role="region" aria-label="Payment schedule (scrollable table)" className="max-h-96 overflow-auto rounded-2xl border border-slate-200 bg-white">
         <table className="w-full text-sm tabular-nums">
           <thead className="sticky top-0 bg-slate-50 text-xs text-slate-500">
             <tr>

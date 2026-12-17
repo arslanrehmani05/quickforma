@@ -375,7 +375,7 @@ export const FinalGradeCalculator: React.FC = () => {
             {neededCalc.remainingWeight <= 0 ? (
               neededCalc.isCompleteAndAchieved ? (
                 <div className="p-6 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 space-y-2 flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-5 h-5 text-emerald-700 shrink-0 mt-0.5" />
                   <div>
                     <h4 className="font-bold text-sm">TARGET ACHIEVED!</h4>
                     <p className="text-xs text-emerald-800 leading-relaxed mt-1">
@@ -458,12 +458,12 @@ export const FinalGradeCalculator: React.FC = () => {
                         onChange={(e) => updateComponent(c.id, 'weight', Number(e.target.value), 'whatif')}
                         className="w-full text-xs text-slate-900 font-mono focus:outline-none"
                       />
-                      <span className="text-[10px] text-slate-400 font-bold">%</span>
+                      <span className="text-[10px] text-slate-500 font-bold">%</span>
                     </div>
 
                     <div className="col-span-5 sm:col-span-5 grid grid-cols-2 gap-1.5">
                       <div>
-                        <span className="text-[10px] text-slate-400 font-bold block uppercase">Current</span>
+                        <span className="text-[10px] text-slate-500 font-bold block uppercase">Current</span>
                         <input aria-label="Current"
                           type="number"
                           min="0"
@@ -511,7 +511,7 @@ export const FinalGradeCalculator: React.FC = () => {
             <div className="p-6 rounded-2xl bg-indigo-50/60 border border-indigo-100 space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div>
-                  <span className="text-xs font-semibold text-slate-500 uppercase">Current Final Grade</span>
+                  <span className="text-xs font-semibold text-slate-600 uppercase">Current Final Grade</span>
                   <div className="text-2xl font-bold text-slate-800 mt-0.5">{whatIfCalc.currentGrade.toFixed(2)}%</div>
                 </div>
 
@@ -521,8 +521,8 @@ export const FinalGradeCalculator: React.FC = () => {
                 </div>
 
                 <div>
-                  <span className="text-xs font-semibold text-slate-500 uppercase">Grade Change</span>
-                  <div className={`text-2xl font-bold mt-0.5 ${whatIfCalc.difference >= 0 ? 'text-emerald-600' : 'text-rose-600'}`}>
+                  <span className="text-xs font-semibold text-slate-600 uppercase">Grade Change</span>
+                  <div className={`text-2xl font-bold mt-0.5 ${whatIfCalc.difference >= 0 ? 'text-emerald-700' : 'text-rose-600'}`}>
                     {whatIfCalc.difference >= 0 ? `+${whatIfCalc.difference.toFixed(2)}` : whatIfCalc.difference.toFixed(2)}%
                   </div>
                 </div>

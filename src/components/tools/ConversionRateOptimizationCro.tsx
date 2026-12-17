@@ -107,7 +107,7 @@ export const ConversionRateOptimizationCro: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">What the change is worth</h4>
+        <h3 className="font-semibold text-slate-800">What the change is worth</h3>
         <p className="text-slate-600">
           {targetConversionRate > baselineConversionRate ? (
             <>Raising the conversion rate from {baselineConversionRate}% to {targetConversionRate}% (<strong className="text-slate-800">{(targetConversionRate - baselineConversionRate).toFixed(2)} percentage points</strong>) adds about <strong className="text-slate-800">{Math.round(additionalOrdersMonthly).toLocaleString()} orders and {usd(incrementalRevenueMonthly, 0)} a month ({usd(annualizedRevenueLift, 0)} a year)</strong> from the same traffic, with no extra ad spend.</>

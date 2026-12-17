@@ -115,7 +115,7 @@ export const EcommerceCustomerRetentionRevenue: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Retention Multiplier Insight</h4>
+        <h3 className="font-semibold text-slate-800">Retention Multiplier Insight</h3>
         <p className="text-slate-600">
           {targetRepeatRate > currentRepeatRate ? <>Boosting repeat purchase rate by <strong className="text-slate-800">{(targetRepeatRate - currentRepeatRate).toFixed(0)} percentage points</strong> activates <strong className="text-slate-800">{Math.round(incrementalReturningCustomers).toLocaleString()}</strong> existing customers who spend an additional <strong className="text-slate-800">{usd(incrementalAnnualRevenue, 2)}</strong> annually with zero customer acquisition ad spend (CAC).</> : <>Set a target repeat purchase rate above your current {currentRepeatRate}% to see the extra customers and revenue.</>}
         </p>

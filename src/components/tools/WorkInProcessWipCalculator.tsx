@@ -112,7 +112,7 @@ export const WorkInProcessWipCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Working Capital Impact</h4>
+        <h3 className="font-semibold text-slate-800">Working Capital Impact</h3>
         <p className="text-slate-600">
           Unfinished parts waiting on the factory floor tie up <strong className="text-slate-800">{usd(totalWipValuation, 2)}</strong> in unliquidated capital. Trimming WIP cycle time by half frees <strong className="text-slate-800">{usd((totalWipValuation * 0.5), 2)}</strong> in liquid cash flow while accelerating plant customer response times.
         </p>

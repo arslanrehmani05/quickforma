@@ -47,7 +47,7 @@ export const SlugGenerator: React.FC = () => {
           <div className="p-4 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-between font-mono text-sm text-indigo-900 font-bold">
             <span>{slug || 'your-slug-here'}</span>
             <button onClick={handleCopy} className="hover:text-indigo-600 flex items-center gap-1 text-xs font-sans">
-              {copied ? <Check className="w-4 h-4 text-emerald-600" /> : <Copy className="w-4 h-4" />}
+              {copied ? <Check className="w-4 h-4 text-emerald-700" /> : <Copy className="w-4 h-4" />}
               <span>{copied ? 'Copied' : 'Copy'}</span>
             </button>
           </div>

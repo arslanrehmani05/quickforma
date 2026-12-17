@@ -123,7 +123,7 @@ export const TitleInsuranceClosingCostCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Closing Settlement Overview</h4>
+        <h3 className="font-semibold text-slate-800">Closing Settlement Overview</h3>
         <p className="text-slate-600">
           Total title and settlement fees amount to <strong className="text-slate-800">{usd(totalTitleAndEscrowCost, 2)}</strong>. Purchasing the Owner's Policy simultaneously with the Lender's Policy saves approximately $800 in standalone reissue premiums while shielding the property title against unrecorded liens and boundary disputes.
         </p>

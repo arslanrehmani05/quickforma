@@ -57,7 +57,7 @@ export const InputField: React.FC<InputFieldProps> = ({
 
       <div className="relative flex items-center rounded-xl shadow-xs">
         {prefix && (
-          <div className="absolute left-3.5 inset-y-0 flex items-center pointer-events-none text-slate-400 text-sm">
+          <div className="absolute left-3.5 inset-y-0 flex items-center pointer-events-none text-slate-500 text-sm">
             {prefix}
           </div>
         )}
@@ -92,7 +92,7 @@ export const InputField: React.FC<InputFieldProps> = ({
         />
 
         {suffix && (
-          <div className="absolute right-3.5 inset-y-0 flex items-center pointer-events-none text-slate-400 text-xs font-semibold">
+          <div className="absolute right-3.5 inset-y-0 flex items-center pointer-events-none text-slate-500 text-xs font-semibold">
             {suffix}
           </div>
         )}

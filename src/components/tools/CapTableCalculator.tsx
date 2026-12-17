@@ -133,7 +133,7 @@ export const CapTableCalculator: React.FC = () => {
                   <div className="col-span-2 text-center text-xs font-semibold text-slate-600">
                     {currentPct.toFixed(1)}% pre
                   </div>
-                  <div className="col-span-2 text-center text-xs font-bold text-emerald-600">
+                  <div className="col-span-2 text-center text-xs font-bold text-emerald-700">
                     {postPct.toFixed(1)}% post
                   </div>
                   <div className="col-span-1 flex justify-center">

@@ -105,7 +105,7 @@ export const RealEstateAppreciationCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Mortgage Leverage Multiplier</h4>
+        <h3 className="font-semibold text-slate-800">Mortgage Leverage Multiplier</h3>
         <p className="text-slate-600">
           Because mortgage leverage controls a {usd(purchasePrice, 2)} asset with only {usd(initialEquity, 2)} down, a moderate {annualAppreciationPercent}% annual property growth produces an outsized <strong className="text-slate-800">{annualizedLeveragedRoe.toFixed(1)}% annualized return</strong> on your original invested cash equity.
         </p>

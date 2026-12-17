@@ -292,13 +292,13 @@ export const InvoiceGenerator: React.FC = () => {
             {/* Parties Info */}
             <div className="grid grid-cols-2 gap-6 text-xs border-b border-slate-200 pb-6">
               <div>
-                <span className="font-bold text-slate-400  block mb-1">From</span>
+                <span className="font-bold text-slate-500  block mb-1">From</span>
                 <p className="font-bold text-slate-900">{data.senderName || 'Your Business Name'}</p>
                 <p className="text-slate-600 whitespace-pre-line">{data.senderAddress}</p>
                 <p className="text-slate-600">{data.senderEmail}</p>
               </div>
               <div>
-                <span className="font-bold text-slate-400  block mb-1">Billed To</span>
+                <span className="font-bold text-slate-500  block mb-1">Billed To</span>
                 <p className="font-bold text-slate-900">{data.clientName || 'Client Business Name'}</p>
                 <p className="text-slate-600 whitespace-pre-line">{data.clientAddress}</p>
                 <p className="text-slate-600">{data.clientEmail}</p>
@@ -335,7 +335,7 @@ export const InvoiceGenerator: React.FC = () => {
                   <span className="font-medium text-slate-900">{data.currency}{subtotal.toFixed(2)}</span>
                 </div>
                 {data.discountPercent > 0 && (
-                  <div className="flex justify-between text-emerald-600">
+                  <div className="flex justify-between text-emerald-700">
                     <span>Discount ({data.discountPercent}%):</span>
                     <span>-{data.currency}{discountAmount.toFixed(2)}</span>
                   </div>

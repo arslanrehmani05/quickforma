@@ -119,7 +119,7 @@ export const IpRangeCalculator: React.FC = () => {
         </div>
 
         <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-          <h4 className="text-xs font-bold text-slate-700 uppercase tracking-wider">Usable Gateway & Host Range</h4>
+          <h3 className="text-xs font-bold text-slate-700 uppercase tracking-wider">Usable Gateway & Host Range</h3>
           <div className="font-mono text-xs sm:text-sm text-slate-900 bg-white p-3 rounded-xl border border-slate-200 flex items-center justify-between">
             <span className="font-semibold text-indigo-600">{firstUsableIp}</span>
             <ArrowRight className="w-4 h-4 text-slate-400" />

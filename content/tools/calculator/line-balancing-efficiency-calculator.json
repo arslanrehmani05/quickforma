@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/LineBalancingEfficiencyCalculator.tsx",
-        "fingerprintSha256": "172c7894b7c87ab95980466d5f61a244e4c06c2aa75beeeb8234d10423354ff2",
+        "fingerprintSha256": "c79b17adaaa9d57be121f4e37231b5cd7ff475ddda9a8595bd3e79b4ae55c1cd",
         "charCount": 4819,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-17T06:49:22.702Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-17T06:49:22.702Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/LineBalancingEfficiencyCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

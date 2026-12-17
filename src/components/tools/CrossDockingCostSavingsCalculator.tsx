@@ -110,7 +110,7 @@ export const CrossDockingCostSavingsCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Supply Chain Velocity Dividend</h4>
+        <h3 className="font-semibold text-slate-800">Supply Chain Velocity Dividend</h3>
         <p className="text-slate-600">
           Transferring incoming freight directly from receiving to shipping docks eliminates putaway and racking rent, saving <strong className="text-slate-800">{usd(netAnnualSavings, 2)} annually</strong> while speeding delivery to retail stores by <strong className="text-slate-800">{transitDaysSaved} full days</strong>.
         </p>

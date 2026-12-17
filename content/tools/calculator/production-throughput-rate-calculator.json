@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ProductionThroughputRateCalculator.tsx",
-        "fingerprintSha256": "68f3600a2ce12dfd40dac470e7c80d6adeefd605634d889c2768edcf631dc60b",
+        "fingerprintSha256": "78de87a563a986f8899e8d1015f33534a10e9a868bd51fd6c6ad97019da48407",
         "charCount": 4153,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-17T06:49:22.718Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-17T06:49:22.718Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ProductionThroughputRateCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

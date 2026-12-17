@@ -100,7 +100,7 @@ export const StandardCostVarianceCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Variance Accounting Audit</h4>
+        <h3 className="font-semibold text-slate-800">Variance Accounting Audit</h3>
         <p className="text-slate-600">
           The total cost overrun of <strong className="text-slate-800">{usd(totalVariance)}</strong> is driven by two independent factors: paying <strong className="text-slate-800">{usd(priceVariance)}</strong> more due to price increases ($${actualPricePaid} vs $${standardPrice}) and wasting <strong className="text-slate-800">{usd(quantityVariance)}</strong> in excess material consumption ({actualQuantityUsed} vs {standardQuantity} units).
         </p>

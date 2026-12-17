@@ -102,7 +102,7 @@ export const MinimumAdvertisedPriceMapCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Brand Governance Insight</h4>
+        <h3 className="font-semibold text-slate-800">Brand Governance Insight</h3>
         <p className="text-slate-600">
           {isCompliant
             ? `The reseller's listing of ${usd(currentListedPrice, 2)} respects your brand floor policy of ${usd(minimumAdvertisedPrice, 2)} and protects wholesale distribution integrity.`

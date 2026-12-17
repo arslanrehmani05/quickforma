@@ -116,7 +116,7 @@ export const MultiChannelInventoryAllocation: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Against your {targetDaysBuffer}-day target</h4>
+        <h3 className="font-semibold text-slate-800">Against your {targetDaysBuffer}-day target</h3>
         <p className="text-slate-600">
           Covering {targetDaysBuffer} days at {totalDailyVelocity.toLocaleString()} units a day takes <strong className="text-slate-800">{unitsForTarget.toLocaleString()} units</strong>.{' '}
           {totalDailyVelocity <= 0

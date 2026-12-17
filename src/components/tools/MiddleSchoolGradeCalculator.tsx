@@ -132,7 +132,7 @@ export const MiddleSchoolGradeCalculator: React.FC = () => {
         </div>
 
         <div className="flex justify-between items-center pt-2">
-          <span className={`text-xs font-medium ${Math.abs(totalWeight - 100) < 0.01 ? "text-emerald-600" : "text-amber-600"}`}>
+          <span className={`text-xs font-medium ${Math.abs(totalWeight - 100) < 0.01 ? "text-emerald-700" : "text-amber-600"}`}>
             Total Weight: {totalWeight.toFixed(0)}% {Math.abs(totalWeight - 100) > 0.01 && "(Weights normalized)"}
           </span>
           <ResetButton onReset={handleReset} />

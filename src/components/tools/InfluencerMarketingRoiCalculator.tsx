@@ -109,7 +109,7 @@ export const InfluencerMarketingRoiCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Creator Collaboration Performance</h4>
+        <h3 className="font-semibold text-slate-800">Creator Collaboration Performance</h3>
         <p className="text-slate-600">
           The creator achieved a <strong className="text-slate-800">{engagementRatePercent.toFixed(2)}% engagement rate</strong> with a Cost Per Engagement of {usd(costPerEngagement)}. The campaign delivered a <strong className="text-slate-800">{directRoas.toFixed(2)}x direct return</strong>, netting <strong className="text-slate-800">{usd(netCampaignProfit, 2)}</strong> in profit plus permanent brand impression equity.
         </p>

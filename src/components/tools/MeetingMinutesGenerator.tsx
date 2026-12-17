@@ -48,11 +48,11 @@ export const MeetingMinutesGenerator: React.FC = () => {
           <p className="text-xs text-slate-500 font-medium">Date: {new Date().toISOString().split('T')[0]}</p>
         </div>
         <div>
-          <h3 className="text-xs font-bold  text-slate-500 mb-1">Attendees</h3>
+          <h2 className="text-xs font-bold  text-slate-500 mb-1">Attendees</h2>
           <p className="text-slate-800 font-medium">{attendees}</p>
         </div>
         <div>
-          <h3 className="text-xs font-bold  text-slate-500 mb-1">Key Decisions & Notes</h3>
+          <h2 className="text-xs font-bold  text-slate-500 mb-1">Key Decisions & Notes</h2>
           <p className="text-slate-800 whitespace-pre-wrap">{keyDecisions}</p>
         </div>
       </div>

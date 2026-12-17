@@ -116,7 +116,7 @@ export const OrderPickingRouteTimeCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Routing Optimization Opportunity</h4>
+        <h3 className="font-semibold text-slate-800">Routing Optimization Opportunity</h3>
         <p className="text-slate-600">
           Pickers spend <strong className="text-slate-800">{walkingSharePercent.toFixed(1)}% of their workday walking</strong> instead of picking. Transitioning from random routing to batch/wave picking typically reduces travel distance by 35%, cutting walking time by <strong className="text-slate-800">{(totalWalkingHours * 0.35).toFixed(1)} hours per shift</strong>.
         </p>

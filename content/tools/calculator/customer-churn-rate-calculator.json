@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CustomerChurnRateCalculator.tsx",
-        "fingerprintSha256": "3fff95d8a8d5cbb2811b6f115b9e4816795fdae1924b6905304b425a9d42e791",
+        "fingerprintSha256": "c7e16424139ee813deade01c66aeda30270cce1f0ee42629afbf9d87deddbe61",
         "charCount": 4482,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:41.407Z",
+    "lastAdaptedAt": "2026-12-17T06:49:22.885Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T04:32:57.399Z",
@@ -49,6 +49,32 @@
       },
       {
         "adaptedAt": "2026-12-09T05:39:41.407Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CustomerChurnRateCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-17T06:49:22.885Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

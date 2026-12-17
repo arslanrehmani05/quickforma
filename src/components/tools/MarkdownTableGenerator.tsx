@@ -135,7 +135,7 @@ export const MarkdownTableGenerator: React.FC = () => {
                     </div>
                   </th>
                 ))}
-                <th className="w-8"></th>
+                <th className="w-8"><span className="sr-only">Row actions</span></th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200">

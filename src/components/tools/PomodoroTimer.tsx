@@ -59,7 +59,7 @@ export const PomodoroTimer: React.FC = () => {
             </button>
             <button
               onClick={() => { setMode('break'); setSecondsLeft(5 * 60); setIsActive(false); }}
-              className={`px-4 py-1.5 rounded-lg font-bold ${mode === 'break' ? 'bg-emerald-600 text-white' : 'text-slate-600'}`}
+              className={`px-4 py-1.5 rounded-lg font-bold ${mode === 'break' ? 'bg-emerald-700 text-white' : 'text-slate-600'}`}
             >
               5 Min Break
             </button>

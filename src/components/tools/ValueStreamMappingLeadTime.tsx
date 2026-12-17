@@ -95,7 +95,7 @@ export const ValueStreamMappingLeadTime: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Lean VSM Assessment</h4>
+        <h3 className="font-semibold text-slate-800">Lean VSM Assessment</h3>
         <p className="text-slate-600">
           In typical manufacturing environments, Process Cycle Efficiency is below 5%. Here, pure value-adding work takes only <strong className="text-slate-800">{valueAddMinutes} minutes</strong>, yet the order spends <strong className="text-slate-800">{queueTimeDays} days</strong> waiting in batch queues. Eliminating WIP queue delays by half slashes lead time to <strong className="text-slate-800">{leadTimeDaysHalfQueue.toFixed(1)} days</strong> without adding equipment.
         </p>

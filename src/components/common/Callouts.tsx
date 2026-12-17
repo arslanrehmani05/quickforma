@@ -29,7 +29,7 @@ export const WarningBox: React.FC<CalloutProps> = ({ title, children, className 
 
 export const TipBox: React.FC<CalloutProps> = ({ title, children, className = '' }) => (
   <div className={`p-4 sm:p-5 rounded-2xl bg-emerald-50/80 border border-emerald-200 text-emerald-950 flex items-start gap-3 text-xs sm:text-sm ${className}`}>
-    <Lightbulb className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+    <Lightbulb className="w-5 h-5 text-emerald-700 shrink-0 mt-0.5" />
     <div className="space-y-1">
       {title && <h4 className="font-bold text-emerald-900">{title}</h4>}
       <div className="leading-relaxed text-emerald-900/90">{children}</div>

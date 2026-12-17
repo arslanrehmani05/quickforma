@@ -453,7 +453,7 @@ export const FractionCalculator: React.FC = () => {
                 <label className="block text-slate-700 text-xs font-semibold ">First Fraction</label>
                 <div className="grid grid-cols-3 gap-2 items-center">
                   <div>
-                    <span className="text-[10px] text-slate-400 font-bold block mb-1">WHOLE</span>
+                    <span className="text-[10px] text-slate-500 font-bold block mb-1">WHOLE</span>
                     <input aria-label="Whole number"
                       type="number"
                       value={f1W}
@@ -462,7 +462,7 @@ export const FractionCalculator: React.FC = () => {
                     />
                   </div>
                   <div>
-                    <span className="text-[10px] text-slate-400 font-bold block mb-1">NUMERATOR</span>
+                    <span className="text-[10px] text-slate-500 font-bold block mb-1">NUMERATOR</span>
                     <input aria-label="Numerator"
                       type="number"
                       value={f1N}
@@ -471,7 +471,7 @@ export const FractionCalculator: React.FC = () => {
                     />
                   </div>
                   <div>
-                    <span className="text-[10px] text-slate-400 font-bold block mb-1">DENOMINATOR</span>
+                    <span className="text-[10px] text-slate-500 font-bold block mb-1">DENOMINATOR</span>
                     <input aria-label="Denominator"
                       type="number"
                       value={f1D}
@@ -487,7 +487,7 @@ export const FractionCalculator: React.FC = () => {
                 <label className="block text-slate-700 text-xs font-semibold ">Second Fraction</label>
                 <div className="grid grid-cols-3 gap-2 items-center">
                   <div>
-                    <span className="text-[10px] text-slate-400 font-bold block mb-1">WHOLE</span>
+                    <span className="text-[10px] text-slate-500 font-bold block mb-1">WHOLE</span>
                     <input aria-label="Whole number"
                       type="number"
                       value={f2W}
@@ -496,7 +496,7 @@ export const FractionCalculator: React.FC = () => {
                     />
                   </div>
                   <div>
-                    <span className="text-[10px] text-slate-400 font-bold block mb-1">NUMERATOR</span>
+                    <span className="text-[10px] text-slate-500 font-bold block mb-1">NUMERATOR</span>
                     <input aria-label="Numerator"
                       type="number"
                       value={f2N}
@@ -505,7 +505,7 @@ export const FractionCalculator: React.FC = () => {
                     />
                   </div>
                   <div>
-                    <span className="text-[10px] text-slate-400 font-bold block mb-1">DENOMINATOR</span>
+                    <span className="text-[10px] text-slate-500 font-bold block mb-1">DENOMINATOR</span>
                     <input aria-label="Denominator"
                       type="number"
                       value={f2D}
@@ -535,7 +535,7 @@ export const FractionCalculator: React.FC = () => {
                     </div>
 
                     <div>
-                      <span className="text-xs font-semibold text-slate-500 uppercase">Mixed Number</span>
+                      <span className="text-xs font-semibold text-slate-600 uppercase">Mixed Number</span>
                       <div className="text-2xl font-bold text-slate-900 mt-1 font-mono">
                         {calcMode1.mixed.whole !== 0 ? (
                           calcMode1.mixed.num !== 0 ? `${calcMode1.mixed.whole} ${calcMode1.mixed.num}/${calcMode1.mixed.den}` : calcMode1.mixed.whole
@@ -546,14 +546,14 @@ export const FractionCalculator: React.FC = () => {
                     </div>
 
                     <div>
-                      <span className="text-xs font-semibold text-slate-500 uppercase">Decimal</span>
+                      <span className="text-xs font-semibold text-slate-600 uppercase">Decimal</span>
                       <div className="text-2xl font-bold text-slate-900 mt-1 font-mono">
                         {calcMode1.decimal.toFixed(4)}
                       </div>
                     </div>
 
                     <div>
-                      <span className="text-xs font-semibold text-slate-500 uppercase">Percentage</span>
+                      <span className="text-xs font-semibold text-slate-600 uppercase">Percentage</span>
                       <div className="text-2xl font-bold text-slate-900 mt-1 font-mono">
                         {calcMode1.percentage.toFixed(2)}%
                       </div>
@@ -615,12 +615,12 @@ export const FractionCalculator: React.FC = () => {
                     </div>
 
                     <div>
-                      <span className="text-xs font-semibold text-slate-500 uppercase">Greatest Common Divisor (GCD)</span>
+                      <span className="text-xs font-semibold text-slate-600 uppercase">Greatest Common Divisor (GCD)</span>
                       <div className="text-2xl font-bold text-slate-900 mt-1 font-mono">{calcMode2.common}</div>
                     </div>
 
                     <div>
-                      <span className="text-xs font-semibold text-slate-500 uppercase">Decimal Value</span>
+                      <span className="text-xs font-semibold text-slate-600 uppercase">Decimal Value</span>
                       <div className="text-2xl font-bold text-slate-900 mt-1 font-mono">{calcMode2.decimal.toFixed(4)}</div>
                     </div>
                   </div>
@@ -1053,7 +1053,7 @@ export const FractionCalculator: React.FC = () => {
                     </div>
 
                     <div>
-                      <span className="text-xs font-semibold text-slate-500 uppercase">Mixed Number</span>
+                      <span className="text-xs font-semibold text-slate-600 uppercase">Mixed Number</span>
                       <div className="text-2xl font-bold text-slate-900 mt-1 font-mono">
                         {calcMode7.mixed.whole !== 0 ? (
                           calcMode7.mixed.num !== 0 ? `${calcMode7.mixed.whole} ${calcMode7.mixed.num}/${calcMode7.mixed.den}` : calcMode7.mixed.whole
@@ -1064,7 +1064,7 @@ export const FractionCalculator: React.FC = () => {
                     </div>
 
                     <div>
-                      <span className="text-xs font-semibold text-slate-500 uppercase">Decimal Value</span>
+                      <span className="text-xs font-semibold text-slate-600 uppercase">Decimal Value</span>
                       <div className="text-2xl font-bold text-slate-900 mt-1 font-mono">{calcMode7.decimal.toFixed(4)}</div>
                     </div>
                   </div>

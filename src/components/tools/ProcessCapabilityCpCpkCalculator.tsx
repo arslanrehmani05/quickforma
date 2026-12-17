@@ -110,7 +110,7 @@ export const ProcessCapabilityCpCpkCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Six Sigma Interpretation</h4>
+        <h3 className="font-semibold text-slate-800">Six Sigma Interpretation</h3>
         <p className="text-slate-600">
           Your potential capability is <strong className="text-slate-800">Cp = {cp.toFixed(2)}</strong>, but process centering brings actual capability to <strong className="text-slate-800">Cpk = {cpk.toFixed(2)}</strong>. {cpk >= 1.33 ? "The manufacturing process satisfies automotive / aerospace quality standards." : "The process produces defect scrap on the upper specification boundary and requires mechanical recalibration."}
         </p>

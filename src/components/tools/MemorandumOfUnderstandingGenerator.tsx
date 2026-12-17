@@ -84,7 +84,7 @@ Name/Title: __________________________
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div className="p-4 rounded-2xl bg-indigo-50/50 border border-indigo-100 space-y-3">
-            <h4 className="text-xs font-bold text-indigo-900 uppercase tracking-wider">Party A Information</h4>
+            <h3 className="text-xs font-bold text-indigo-900 uppercase tracking-wider">Party A Information</h3>
             <InputField
               label="Organization Name"
               type="text"
@@ -100,7 +100,7 @@ Name/Title: __________________________
           </div>
 
           <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
-            <h4 className="text-xs font-bold text-slate-800 uppercase tracking-wider">Party B Information</h4>
+            <h3 className="text-xs font-bold text-slate-800 uppercase tracking-wider">Party B Information</h3>
             <InputField
               label="Organization Name"
               type="text"
@@ -175,7 +175,7 @@ Name/Title: __________________________
               <CopyButton textToCopy={mouDocument} />
             </div>
           </div>
-          <div className="p-4 bg-slate-900 text-slate-100 rounded-2xl font-mono text-xs leading-relaxed max-h-80 overflow-y-auto whitespace-pre-wrap select-all">
+          <div tabIndex={0} role="region" aria-label="Generated text (scrollable)" className="p-4 bg-slate-900 text-slate-100 rounded-2xl font-mono text-xs leading-relaxed max-h-80 overflow-y-auto whitespace-pre-wrap select-all">
             {mouDocument}
           </div>
         </div>

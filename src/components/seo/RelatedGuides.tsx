@@ -34,7 +34,7 @@ export const RelatedGuides: React.FC<RelatedGuidesProps> = ({ guides, onSelectVi
             <div>
               <div className="flex items-center justify-between gap-2 mb-2 text-xs">
                 <span className="font-semibold text-indigo-600">{guide.category}</span>
-                <span className="text-[10px] text-slate-400 font-mono">Encyclopedia</span>
+                <span className="text-[10px] text-slate-500 font-mono">Encyclopedia</span>
               </div>
               <h3 className="text-slate-900 font-bold text-sm mb-1 group-hover:text-indigo-600 transition-colors">
                 {guide.title}

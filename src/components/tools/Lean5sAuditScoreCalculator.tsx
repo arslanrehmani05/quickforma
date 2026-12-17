@@ -112,7 +112,7 @@ export const Lean5sAuditScoreCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">5S Continuous Improvement Feedback</h4>
+        <h3 className="font-semibold text-slate-800">5S Continuous Improvement Feedback</h3>
         <p className="text-slate-600">
           Workstation cleanliness and organization scored <strong className="text-slate-800">{totalPoints} out of 25 ({percentageScore.toFixed(0)}%)</strong>. In lean manufacturing, the final pillar (Sustain / Shitsuke) is the hardest to maintain without daily 5-minute gemba walks and standardized visual shadow boards.
         </p>

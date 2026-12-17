@@ -126,7 +126,7 @@ export const CommercialRealEstateLeaseCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Commercial Tenant Budgeting</h4>
+        <h3 className="font-semibold text-slate-800">Commercial Tenant Budgeting</h3>
         <p className="text-slate-600">
           Under this {leaseType.toUpperCase()} lease structure, {rentableSqFt.toLocaleString()} sq ft requires <strong className="text-slate-800">{usd(totalMonthlyRent, 0)} monthly ({usd(totalAnnualRent, 2)}/year)</strong>. In Triple Net leases, NNN pass-throughs add <strong className="text-slate-800">{usd((annualPassThroughTotal / 12), 2)} per month</strong> on top of base rent.
         </p>

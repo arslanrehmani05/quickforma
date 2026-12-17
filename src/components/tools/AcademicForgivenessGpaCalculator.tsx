@@ -83,7 +83,7 @@ export const AcademicForgivenessGpaCalculator: React.FC = () => {
             <select id="academic-forgiveness-gpa-calculator-field-2"
               value={newGradePoints}
               onChange={(e) => setNewGradePoints(Number(e.target.value))}
-              className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl font-bold text-emerald-600"
+              className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl font-bold text-emerald-700"
             >
               <option value={4.0}>A (4.00)</option>
               <option value={3.7}>A- (3.70)</option>

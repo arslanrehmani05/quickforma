@@ -90,7 +90,7 @@ export const DebtServiceCoverageRatioRealEstate: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Commercial Mortgage Underwriting Verdict</h4>
+        <h3 className="font-semibold text-slate-800">Commercial Mortgage Underwriting Verdict</h3>
         <p className="text-slate-600">
           Generating ${netOperatingIncome.toLocaleString()} in NOI against ${annualDebtService.toLocaleString()} in annual loan payments yields a DSCR of <strong className="text-slate-800">{actualDscr.toFixed(2)}x</strong>. {isApproved ? `The property comfortably exceeds the lender's ${lenderMinimumDscr}x threshold with a ${usd(annualCashFlowAfterDebt, 2)} safety cushion.` : `Warning: Debt service exceeds underwriting thresholds by ${usd((annualDebtService - maxAllowableDebtService), 2)}/yr. Lower loan leverage or increase NOI.`}
         </p>

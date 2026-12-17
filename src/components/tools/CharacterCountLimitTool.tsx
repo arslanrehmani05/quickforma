@@ -59,7 +59,7 @@ export const CharacterCountLimitTool: React.FC = () => {
                 <div key={p.name} className="p-3 bg-slate-50 border border-slate-200 rounded-xl space-y-1.5">
                   <div className="flex justify-between items-center text-xs">
                     <span className="font-bold text-slate-800">{p.name}</span>
-                    <span className={`font-mono font-semibold ${isOver ? "text-rose-600" : "text-slate-500"}`}>
+                    <span className={`font-mono font-semibold ${isOver ? "text-rose-700" : "text-slate-500"}`}>
                       {charCount} / {p.limit} {isOver ? `(${remaining})` : `(+${remaining})`}
                     </span>
                   </div>

@@ -157,11 +157,11 @@ ${entries
         <div className="space-y-3">
           <div className="flex items-center justify-between">
             <h3 className="text-sm font-semibold text-slate-900 uppercase tracking-wider flex items-center gap-2">
-              <FileSpreadsheet className="w-4 h-4 text-emerald-600" /> Generated XML Output
+              <FileSpreadsheet className="w-4 h-4 text-emerald-700" /> Generated XML Output
             </h3>
             <CopyButton textToCopy={sitemapXml} />
           </div>
-          <div className="p-4 bg-slate-900 text-indigo-300 rounded-2xl font-mono text-xs max-h-72 overflow-y-auto whitespace-pre-wrap select-all">
+          <div tabIndex={0} role="region" aria-label="Generated text (scrollable)" className="p-4 bg-slate-900 text-indigo-300 rounded-2xl font-mono text-xs max-h-72 overflow-y-auto whitespace-pre-wrap select-all">
             {sitemapXml}
           </div>
         </div>

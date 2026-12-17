@@ -483,7 +483,7 @@ export const GpaCalculator: React.FC = () => {
             <div className="p-6 rounded-2xl bg-indigo-50/60 border border-indigo-100 space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div>
-                  <span className="text-xs font-semibold text-slate-500 uppercase">Current GPA</span>
+                  <span className="text-xs font-semibold text-slate-600 uppercase">Current GPA</span>
                   <div className="text-2xl font-bold text-slate-800 mt-0.5">{currentGpa.toFixed(2)}</div>
                 </div>
 
@@ -493,8 +493,8 @@ export const GpaCalculator: React.FC = () => {
                 </div>
 
                 <div>
-                  <span className="text-xs font-semibold text-slate-500 uppercase">GPA Change</span>
-                  <div className={`text-2xl font-bold mt-0.5 ${cumulativeCalc.gpaChange >= 0 ? 'text-emerald-600' : 'text-rose-600'}`}>
+                  <span className="text-xs font-semibold text-slate-600 uppercase">GPA Change</span>
+                  <div className={`text-2xl font-bold mt-0.5 ${cumulativeCalc.gpaChange >= 0 ? 'text-emerald-700' : 'text-rose-600'}`}>
                     {cumulativeCalc.gpaChange >= 0 ? `+${cumulativeCalc.gpaChange.toFixed(2)}` : cumulativeCalc.gpaChange.toFixed(2)}
                   </div>
                 </div>
@@ -577,7 +577,7 @@ export const GpaCalculator: React.FC = () => {
               </div>
             ) : targetCalc.isAlreadyAchieved ? (
               <div className="p-6 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 space-y-2 flex items-start gap-3">
-                <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 text-emerald-700 shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-bold text-sm">Target Already Achieved!</h4>
                   <p className="text-xs text-emerald-800 leading-relaxed">
@@ -635,7 +635,7 @@ export const GpaCalculator: React.FC = () => {
 
                     <div className="col-span-5 sm:col-span-5 grid grid-cols-2 gap-1.5">
                       <div>
-                        <span className="text-[10px] text-slate-400 font-bold block uppercase">Current</span>
+                        <span className="text-[10px] text-slate-500 font-bold block uppercase">Current</span>
                         <select aria-label="Current"
                           value={c.grade}
                           onChange={(e) => updateCourse(c.id, 'grade', e.target.value, 'whatif')}
@@ -685,7 +685,7 @@ export const GpaCalculator: React.FC = () => {
             <div className="p-6 rounded-2xl bg-indigo-50/60 border border-indigo-100 space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div>
-                  <span className="text-xs font-semibold text-slate-500 uppercase">Original Base GPA</span>
+                  <span className="text-xs font-semibold text-slate-600 uppercase">Original Base GPA</span>
                   <div className="text-2xl font-bold text-slate-800 mt-0.5">{whatIfCalc.originalGpa.toFixed(2)}</div>
                 </div>
 
@@ -695,8 +695,8 @@ export const GpaCalculator: React.FC = () => {
                 </div>
 
                 <div>
-                  <span className="text-xs font-semibold text-slate-500 uppercase">GPA Impact</span>
-                  <div className={`text-2xl font-bold mt-0.5 ${whatIfCalc.difference >= 0 ? 'text-emerald-600' : 'text-rose-600'}`}>
+                  <span className="text-xs font-semibold text-slate-600 uppercase">GPA Impact</span>
+                  <div className={`text-2xl font-bold mt-0.5 ${whatIfCalc.difference >= 0 ? 'text-emerald-700' : 'text-rose-600'}`}>
                     {whatIfCalc.difference >= 0 ? `+${whatIfCalc.difference.toFixed(2)}` : whatIfCalc.difference.toFixed(2)}
                   </div>
                 </div>

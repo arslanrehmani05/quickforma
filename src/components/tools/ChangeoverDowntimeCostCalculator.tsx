@@ -110,7 +110,7 @@ export const ChangeoverDowntimeCostCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">SMED Justification Insight</h4>
+        <h3 className="font-semibold text-slate-800">SMED Justification Insight</h3>
         <p className="text-slate-600">
           Spending {totalDowntimeHoursMonthly.toFixed(0)} hours each month swapping dies and fixtures drains <strong className="text-slate-800">{usd(totalChangeoverCostMonthly, 2)} in net profit</strong>. Cutting changeover duration by 50% through external pre-staging recovers <strong className="text-slate-800">{usd((annualizedLoss * 0.5), 2)}</strong> in bottom-line cash flow annually.
         </p>

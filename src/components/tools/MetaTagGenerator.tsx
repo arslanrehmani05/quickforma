@@ -86,7 +86,7 @@ export const MetaTagGenerator: React.FC = () => {
                   {copied ? "Copied HTML!" : "Copy Meta Tags"}
                 </Button>
               </div>
-              <pre className="p-3 bg-black/40 rounded-xl text-xs font-mono text-indigo-100 overflow-x-auto max-h-56 leading-relaxed">
+              <pre tabIndex={0} aria-label="Generated meta tags (scrollable code)" className="p-3 bg-black/40 rounded-xl text-xs font-mono text-indigo-100 overflow-x-auto max-h-56 leading-relaxed">
                 {metaHtml}
               </pre>
             </div>

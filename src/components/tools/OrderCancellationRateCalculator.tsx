@@ -130,6 +130,9 @@ export const OrderCancellationRateCalculator: React.FC = () => {
         <p className="text-slate-600">
           Your seller-fault cancellation rate is <strong className="text-slate-800">{sellerCancellationRate.toFixed(2)}%</strong>. {withinLimit ? `That is under the ${fmt(cancelLimitPct)}% limit you entered.` : `That is above the ${fmt(cancelLimitPct)}% limit you entered. Marketplaces can review or restrict accounts that stay above their limit, so reduce out-of-stock cancellations first.`}
         </p>
+        <p className="text-slate-600">
+          Counting buyer-requested cancellations as well, your <strong className="text-slate-800">total cancellation rate</strong> is <strong className="text-slate-800">{totalCancellationRate.toFixed(2)}%</strong> ({sellerCancelled + buyerCancelled} of {totalOrdersPlaced} orders). Only the seller-fault rate counts against the limit above.
+        </p>
       </div>
     </div>
   );

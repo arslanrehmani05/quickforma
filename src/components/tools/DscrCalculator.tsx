@@ -66,7 +66,7 @@ export const DscrCalculator: React.FC = () => {
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Max Debt Service @ {targetMinDscr}x:</span>
-                    <p className="text-indigo-200 font-bold text-sm mt-0.5">{usd(maxAllowableDebtService, 0)}</p>
+                    <p className="text-indigo-100 font-bold text-sm mt-0.5">{usd(maxAllowableDebtService, 0)}</p>
                   </div>
                 </div>
               </div>

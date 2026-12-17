@@ -57,7 +57,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
   return (
     <div className={`p-6 sm:p-8 rounded-2xl bg-indigo-600 text-white flex flex-col justify-between shadow-md shadow-indigo-600/10 ${className}`}>
       <div>
-        {title && <span className="text-xs font-bold uppercase tracking-wider text-indigo-200">{title}</span>}
+        {title && <span className="text-xs font-bold uppercase tracking-wider text-indigo-100">{title}</span>}
         {value && (
           <div className="my-3 text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
             {value}

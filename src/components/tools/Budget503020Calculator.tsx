@@ -78,21 +78,21 @@ export const Budget503020Calculator: React.FC = () => {
               <div className="space-y-4">
                 <div className="grid grid-cols-3 gap-2 text-center">
                   <div className="bg-white/10 p-3 rounded-xl border border-white/10">
-                    <span className="text-[10px] text-indigo-200 uppercase font-bold">50% Needs</span>
+                    <span className="text-[10px] text-indigo-100 uppercase font-bold">50% Needs</span>
                     <p className="text-xl font-extrabold text-white mt-1">{usd(targetNeeds, 0)}</p>
                     <span className={`text-[10px] font-semibold mt-1 block ${diffNeeds >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
                       {diffNeeds >= 0 ? `Under by ${usd(diffNeeds, 0)}` : `Over by ${usd(Math.abs(diffNeeds), 0)}`}
                     </span>
                   </div>
                   <div className="bg-white/10 p-3 rounded-xl border border-white/10">
-                    <span className="text-[10px] text-indigo-200 uppercase font-bold">30% Wants</span>
+                    <span className="text-[10px] text-indigo-100 uppercase font-bold">30% Wants</span>
                     <p className="text-xl font-extrabold text-white mt-1">{usd(targetWants, 0)}</p>
                     <span className={`text-[10px] font-semibold mt-1 block ${diffWants >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
                       {diffWants >= 0 ? `Under by ${usd(diffWants, 0)}` : `Over by ${usd(Math.abs(diffWants), 0)}`}
                     </span>
                   </div>
                   <div className="bg-white/10 p-3 rounded-xl border border-white/10">
-                    <span className="text-[10px] text-indigo-200 uppercase font-bold">20% Savings</span>
+                    <span className="text-[10px] text-indigo-100 uppercase font-bold">20% Savings</span>
                     <p className="text-xl font-extrabold text-white mt-1">{usd(targetSavings, 0)}</p>
                     <span className={`text-[10px] font-semibold mt-1 block ${diffSavings >= 0 ? "text-emerald-400" : "text-amber-400"}`}>
                       {diffSavings >= 0 ? `+ ${usd(diffSavings, 0)} ahead` : `${usd(Math.abs(diffSavings), 0)} short`}

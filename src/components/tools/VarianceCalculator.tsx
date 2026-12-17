@@ -95,7 +95,7 @@ export const VarianceCalculator: React.FC = () => {
               <p className="text-4xl font-extrabold text-indigo-300 mt-1">
                 {n > 0 ? sumSq.toFixed(1) : "—"}
               </p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">Σ (x - x̄)²</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">Σ (x - x̄)²</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">

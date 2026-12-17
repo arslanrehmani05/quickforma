@@ -50,7 +50,7 @@ export const StudentLoanPayoffCalculator: React.FC = () => {
           <>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <div className="p-5 rounded-2xl bg-indigo-600 text-white space-y-1">
-                <span className="text-xs font-bold text-indigo-200">Paid off in</span>
+                <span className="text-xs font-bold text-indigo-100">Paid off in</span>
                 <div className="text-3xl font-extrabold">{yrs(plan.months)}</div>
                 <p className="text-xs text-indigo-100">{plan.months} payments of {usd(v.payment + v.extra)}, last one {paymentDate(plan.months, start.year, start.month)}</p>
               </div>

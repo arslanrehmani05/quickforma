@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ForceFrictionMomentumCalculator.tsx",
-        "fingerprintSha256": "378e7adbe04fdf5af6fbbbc5aba13955a0ce2382c97a7b3ce52d30e7e2b1e542",
+        "fingerprintSha256": "6c354b5d0d654602a79b63ac8f954286a8264aaf1dc4e74bb7c0479de70590ba",
         "charCount": 4617,
         "role": "primary_component"
       },
@@ -23,6 +23,36 @@
         "fingerprintSha256": "4d38c67ac4d9d912ec8b49006d4b4df48550f6bf11834f1aacfd74a3a7416cf1",
         "charCount": 5129,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-16T21:47:08.081Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-16T21:47:08.081Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ForceFrictionMomentumCalculator.tsx",
+          "src/utils/science/physicsEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

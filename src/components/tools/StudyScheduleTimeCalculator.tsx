@@ -75,11 +75,11 @@ export const StudyScheduleTimeCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Weekly Study Time</div>
+            <div className="text-xs text-indigo-100 mb-1">Weekly Study Time</div>
             <div className="text-4xl font-extrabold text-white font-mono">{result.totalWeeklyStudyHours} hrs/week</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Daily Study Target</div>
+            <div className="text-xs text-indigo-100 mb-1">Daily Study Target</div>
             <div className="text-4xl font-extrabold text-emerald-400 font-mono">{result.dailyStudyHours} hrs/day</div>
           </div>
         </div>

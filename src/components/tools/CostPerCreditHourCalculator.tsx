@@ -91,15 +91,15 @@ export const CostPerCreditHourCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Cost Per Credit Hour</div>
+            <div className="text-xs text-indigo-100 mb-1">Cost Per Credit Hour</div>
             <div className="text-3xl font-extrabold text-white font-mono">{usd(result.costPerCreditHour)}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">3-Credit Course Cost</div>
+            <div className="text-xs text-indigo-100 mb-1">3-Credit Course Cost</div>
             <div className="text-3xl font-extrabold text-indigo-300 font-mono">{usd(result.targetCourseTuition)}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Cost Per Skipped Class</div>
+            <div className="text-xs text-indigo-100 mb-1">Cost Per Skipped Class</div>
             <div className="text-3xl font-extrabold text-rose-400 font-mono">{usd(result.financialLossPerSkippedClass)}</div>
           </div>
         </div>

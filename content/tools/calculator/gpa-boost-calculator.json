@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/GpaBoostCalculator.tsx",
-        "fingerprintSha256": "e189f957362ceaa6e0c1bc4bef21fefadd29e0001ef4a20a2c314aca216fb18a",
+        "fingerprintSha256": "3cdd12452768e5e50a30bccd127c3760a61eff12e635d584f043e1977ca2cbd1",
         "charCount": 5716,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-16T21:47:08.166Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-16T21:47:08.166Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/GpaBoostCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

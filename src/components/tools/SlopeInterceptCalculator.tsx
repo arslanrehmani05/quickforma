@@ -84,7 +84,7 @@ export const SlopeInterceptCalculator: React.FC = () => {
                  isHorizontal ? `y = ${y1}` :
                  `y = ${slope!.toFixed(2)}x ${interceptB! >= 0 ? `+ ${interceptB!.toFixed(2)}` : `- ${Math.abs(interceptB!).toFixed(2)}`}`}
               </p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">
+              <span className="text-[11px] text-indigo-100 mt-1 block">
                 y-intercept: {!isVertical && interceptB !== null ? interceptB.toFixed(2) : "None"}
               </span>
             </div>

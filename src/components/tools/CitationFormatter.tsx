@@ -139,12 +139,12 @@ export const CitationFormatter: React.FC = () => {
 
         <div className="space-y-4">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">In-Text Citation</div>
+            <div className="text-xs text-indigo-100 mb-1">In-Text Citation</div>
             <div className="text-lg font-mono font-bold text-emerald-400">{citation.inText}</div>
           </div>
 
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Full Bibliographic Reference</div>
+            <div className="text-xs text-indigo-100 mb-1">Full Bibliographic Reference</div>
             <div className="text-sm font-mono text-white leading-relaxed leading-relaxed">{citation.fullBibliographic}</div>
           </div>
         </div>

@@ -144,7 +144,7 @@ export const EmpiricalFormulaCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Molecular Formula</span>
               <p className="text-3xl font-mono font-extrabold text-white mt-2">{molecularFormula}</p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">n = {molecularN}× multiplier</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">n = {molecularN}× multiplier</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">

@@ -203,7 +203,7 @@ export const HonorsApIbGpaCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Weighted GPA</span>
               <p className="text-4xl font-extrabold text-emerald-400 mt-1">{weightedGpa.toFixed(2)}</p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">
+              <span className="text-[11px] text-indigo-100 mt-1 block">
                 Honors (+{getWeightBoost("honors")}) & AP/IB (+{getWeightBoost("ap")})
               </span>
             </div>

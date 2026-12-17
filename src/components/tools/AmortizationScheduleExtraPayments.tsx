@@ -59,7 +59,7 @@ export const AmortizationScheduleExtraPayments: React.FC = () => {
         {v.loan > 0 && (
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
             <div className="p-5 rounded-2xl bg-indigo-600 text-white space-y-1">
-              <span className="text-xs font-bold text-indigo-200">Monthly payment</span>
+              <span className="text-xs font-bold text-indigo-100">Monthly payment</span>
               <div className="text-3xl sm:text-4xl font-extrabold">{usd(plan.scheduledPayment)}</div>
               <p className="text-xs text-indigo-100">{v.extra > 0 ? `${usd(plan.scheduledPayment + v.extra)} with your ${usd(v.extra)} extra` : 'Principal and interest'}</p>
             </div>

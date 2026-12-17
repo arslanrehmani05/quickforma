@@ -48,22 +48,22 @@ export const AcademicReadabilityAnalyzer: React.FC = () => {
 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Flesch-Kincaid Grade</div>
+            <div className="text-xs text-indigo-100 mb-1">Flesch-Kincaid Grade</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.fleschKincaidGrade}</div>
             <div className="text-[11px] text-indigo-300 mt-1">Grade Level</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Flesch Reading Ease</div>
+            <div className="text-xs text-indigo-100 mb-1">Flesch Reading Ease</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{result.fleschReadingEase}</div>
             <div className="text-[11px] text-indigo-300 mt-1">out of 100</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Gunning Fog Index</div>
+            <div className="text-xs text-indigo-100 mb-1">Gunning Fog Index</div>
             <div className="text-3xl font-extrabold text-indigo-300 font-mono">{result.gunningFog}</div>
             <div className="text-[11px] text-indigo-300 mt-1">Complexity</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Coleman-Liau Index</div>
+            <div className="text-xs text-indigo-100 mb-1">Coleman-Liau Index</div>
             <div className="text-3xl font-extrabold text-amber-300 font-mono">{result.colemanLiau}</div>
             <div className="text-[11px] text-indigo-300 mt-1">Grade Score</div>
           </div>

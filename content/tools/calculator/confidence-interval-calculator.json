@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ConfidenceIntervalCalculator.tsx",
-        "fingerprintSha256": "849ace1d01412e69eb905bfba6586b3f6fc3859aa0c4dc714911fd1f57a17eca",
+        "fingerprintSha256": "34fa7e695614dc61fbc6b89a8c5e64047ccac4dcfd78f26bc3b4a4384db0a0ca",
         "charCount": 5652,
         "role": "primary_component"
       },
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T18:38:46.300Z",
+    "lastAdaptedAt": "2026-12-16T21:47:08.061Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T18:38:46.300Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ConfidenceIntervalCalculator.tsx",
+          "src/utils/math/statisticsEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:08.061Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

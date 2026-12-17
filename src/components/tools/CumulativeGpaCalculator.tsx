@@ -192,7 +192,7 @@ export const CumulativeGpaCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">New Cumulative GPA</div>
+            <div className="text-xs text-indigo-100 mb-1">New Cumulative GPA</div>
             <div className="text-3xl sm:text-4xl font-extrabold text-white font-mono">
               {calculation.cumulativeGpa.toFixed(2)}
             </div>
@@ -202,7 +202,7 @@ export const CumulativeGpaCalculator: React.FC = () => {
           </div>
 
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Semester GPA</div>
+            <div className="text-xs text-indigo-100 mb-1">Semester GPA</div>
             <div className="text-3xl sm:text-4xl font-extrabold text-indigo-300 font-mono">
               {calculation.currentSemesterGpa.toFixed(2)}
             </div>
@@ -212,7 +212,7 @@ export const CumulativeGpaCalculator: React.FC = () => {
           </div>
 
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Total Lifetime Credits</div>
+            <div className="text-xs text-indigo-100 mb-1">Total Lifetime Credits</div>
             <div className="text-3xl sm:text-4xl font-extrabold text-emerald-400 font-mono">
               {calculation.totalCredits}
             </div>

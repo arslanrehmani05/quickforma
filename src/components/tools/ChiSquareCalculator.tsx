@@ -146,7 +146,7 @@ export const ChiSquareCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Critical Value (α=.05)</span>
               <p className="text-4xl font-extrabold text-indigo-300 mt-1">{critVal.toFixed(3)}</p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">Threshold for reject</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">Threshold for reject</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">

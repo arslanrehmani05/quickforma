@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/HypothesisTestCalculator.tsx",
-        "fingerprintSha256": "c452c0980decc9d143bc1bc70310e99131e79e6f45b737cc80994c37c6c96b7c",
+        "fingerprintSha256": "4e8ea2b9771afa154a22220d615e0065db249dbf8852c255befa5c45a162dac4",
         "charCount": 5901,
         "role": "primary_component"
       },
@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T18:38:46.303Z",
+    "lastAdaptedAt": "2026-12-16T21:47:08.067Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T18:08:47.816Z",
@@ -56,6 +56,33 @@
       },
       {
         "adaptedAt": "2026-12-09T18:38:46.303Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/HypothesisTestCalculator.tsx",
+          "src/utils/math/distributions.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:08.067Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

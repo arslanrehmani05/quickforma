@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PdfPageCounter.tsx",
-        "fingerprintSha256": "72ee57e6590a36329e46f85b2bcc29c60ba6fa1f79686dc0aa4c13c7f38e5321",
+        "fingerprintSha256": "c39db0a72c9afd8deb084bf4a714141795645950aa97290a16e5820998c03227",
         "charCount": 4912,
         "role": "primary_component"
       },
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:37.463Z",
+    "lastAdaptedAt": "2026-12-16T21:47:07.987Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:37.463Z",
+        "model": "gemini-2.5-pro",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PdfPageCounter.tsx",
+          "src/utils/pdfPages.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:07.987Z",
         "model": "gemini-2.5-pro",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

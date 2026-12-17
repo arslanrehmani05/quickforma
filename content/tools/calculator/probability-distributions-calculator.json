@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ProbabilityDistributionsCalculator.tsx",
-        "fingerprintSha256": "150aef2bada618b660537b6f136da30d61c6f45bf2aad2cc5c49e2b5538bd12a",
+        "fingerprintSha256": "11782e1a2a35caf29704063fc991d8dc73d6e26832e5ab614c925514e7a69ba4",
         "charCount": 5013,
         "role": "primary_component"
       },
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T18:38:46.298Z",
+    "lastAdaptedAt": "2026-12-16T21:47:08.058Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T18:38:46.298Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ProbabilityDistributionsCalculator.tsx",
+          "src/utils/math/statisticsEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:08.058Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

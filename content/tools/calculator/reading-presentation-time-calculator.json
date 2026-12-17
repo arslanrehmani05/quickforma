@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ReadingPresentationTimeCalculator.tsx",
-        "fingerprintSha256": "06d1d15e3a2e01bc26991364031255cc4ca3e705a975352e676cc892b1b1c55f",
+        "fingerprintSha256": "7248d0e41b6351c4167895aabe458307c1f18b1c444b50edb51830c8523f4167",
         "charCount": 4065,
         "role": "primary_component"
       },
@@ -23,6 +23,36 @@
         "fingerprintSha256": "c70f090cd3a0e09f2eda6c51abf3fb8b0878e379ca5587bf096d912adf05c70f",
         "charCount": 7083,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-16T21:47:08.089Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-16T21:47:08.089Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ReadingPresentationTimeCalculator.tsx",
+          "src/utils/formatting/textEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

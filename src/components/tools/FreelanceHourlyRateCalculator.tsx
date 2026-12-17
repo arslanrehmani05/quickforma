@@ -133,9 +133,9 @@ export const FreelanceHourlyRateCalculator: React.FC = () => {
             <div className="space-y-4">
               <div className="p-5 rounded-2xl bg-indigo-600 text-white shadow-sm flex items-center justify-between">
                 <div>
-                  <span className="text-[10px] uppercase font-bold text-indigo-200 block mb-0.5">Minimum Hourly Rate</span>
+                  <span className="text-[10px] uppercase font-bold text-indigo-100 block mb-0.5">Minimum Hourly Rate</span>
                   <span className="text-3xl font-extrabold">{usd(requiredHourlyRate)}</span>
-                  <span className="text-xs text-indigo-200 block mt-0.5">/ hour</span>
+                  <span className="text-xs text-indigo-100 block mt-0.5">/ hour</span>
                 </div>
                 <CopyButton textToCopy={`${usd(requiredHourlyRate)}/hr`} variant="secondary" />
               </div>

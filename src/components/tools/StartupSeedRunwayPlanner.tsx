@@ -64,7 +64,7 @@ export const StartupSeedRunwayPlanner: React.FC = () => {
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Dynamic Scaling Runway</div>
                   <div className="text-4xl font-extrabold text-white">{isFinite(monthsDynamic) ? `${monthsDynamic.toFixed(1)} Months` : "Cash lasts indefinitely"}</div>
-                  <div className="text-xs text-indigo-200 mt-1">
+                  <div className="text-xs text-indigo-100 mt-1">
                     Accounting for {monthlyBurnGrowthPercent}% monthly headcount & overhead expansion
                   </div>
                 </div>

@@ -89,7 +89,7 @@ export const ThermodynamicsGibbsCalculator: React.FC = () => {
               <p className="text-2xl font-bold text-indigo-300 mt-2">
                 {tEqKelvin && tEqKelvin > 0 ? `${(tEqKelvin - 273.15).toFixed(1)} °C` : "None"}
               </p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">
+              <span className="text-[11px] text-indigo-100 mt-1 block">
                 {tEqKelvin && tEqKelvin > 0 ? `${tEqKelvin.toFixed(1)} K` : "All temperatures"}
               </span>
             </div>

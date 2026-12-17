@@ -57,11 +57,11 @@ export const PdfPageCounter: React.FC = () => {
             <div className="space-y-3">
               <div className="p-6 rounded-2xl bg-indigo-600 text-white flex justify-between items-center shadow-md gap-4">
                 <div className="min-w-0">
-                  <span className="text-xs text-indigo-200 font-bold block">{rows.length === 1 ? 'PDF file' : `${rows.length} PDF files`}</span>
+                  <span className="text-xs text-indigo-100 font-bold block">{rows.length === 1 ? 'PDF file' : `${rows.length} PDF files`}</span>
                   <span className="text-base font-bold text-white break-all">{rows.length === 1 ? rows[0].name : 'Combined total'}</span>
                 </div>
                 <div className="text-right shrink-0">
-                  <span className="text-xs text-indigo-200 font-bold block">Total pages</span>
+                  <span className="text-xs text-indigo-100 font-bold block">Total pages</span>
                   <span className="text-3xl font-extrabold text-white">{total.toLocaleString('en-US')}</span>
                 </div>
               </div>

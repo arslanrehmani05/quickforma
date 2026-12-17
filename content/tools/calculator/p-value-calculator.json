@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PValueCalculator.tsx",
-        "fingerprintSha256": "13169f2febf48f12fd971f973113e839413b13b7985f0197968abd63c9a46006",
+        "fingerprintSha256": "e121ac278c394f8abbbe4c827c85e9c10a77d070910dd61e8767dfca8ed4a686",
         "charCount": 4548,
         "role": "primary_component"
       },
@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T18:38:46.327Z",
+    "lastAdaptedAt": "2026-12-16T21:47:08.184Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T18:08:47.827Z",
@@ -56,6 +56,33 @@
       },
       {
         "adaptedAt": "2026-12-09T18:38:46.327Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PValueCalculator.tsx",
+          "src/utils/math/distributions.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:08.184Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

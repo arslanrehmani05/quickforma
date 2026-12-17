@@ -67,7 +67,7 @@ export const AttendanceCalculator: React.FC = () => {
         <ResultCard variant="dark" title="Attendance Status Result">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1 font-semibold">Current Attendance</div>
+              <div className="text-xs text-indigo-100 mb-1 font-semibold">Current Attendance</div>
               <div
                 className={`text-3xl sm:text-4xl font-extrabold font-mono ${
                   result.currentPct >= targetAttendancePct ? 'text-emerald-400' : 'text-rose-400'
@@ -79,7 +79,7 @@ export const AttendanceCalculator: React.FC = () => {
             </div>
 
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1 font-semibold">Classes You Can Skip</div>
+              <div className="text-xs text-indigo-100 mb-1 font-semibold">Classes You Can Skip</div>
               <div className="text-3xl sm:text-4xl font-extrabold text-indigo-300 font-mono">
                 {result.classesCanSkip}
               </div>
@@ -87,7 +87,7 @@ export const AttendanceCalculator: React.FC = () => {
             </div>
 
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1 font-semibold">Classes Needed to Recover</div>
+              <div className="text-xs text-indigo-100 mb-1 font-semibold">Classes Needed to Recover</div>
               <div className="text-3xl sm:text-4xl font-extrabold text-amber-400 font-mono">
                 {result.recoveryPossible ? result.classesNeededToAttend : '–'}
               </div>

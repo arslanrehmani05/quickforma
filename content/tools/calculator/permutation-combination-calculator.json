@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PermutationCombinationCalculator.tsx",
-        "fingerprintSha256": "248856162ad52ceb0ab53accfa763fede76a5133c934c317b9f0d5ffd6b0c310",
+        "fingerprintSha256": "5f8c963519c5fe4626822bfb765b0fe7c5da524a457300a15b00893fa2ef13f3",
         "charCount": 5118,
         "role": "primary_component"
       },
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:37.485Z",
+    "lastAdaptedAt": "2026-12-16T21:47:08.056Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:37.485Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PermutationCombinationCalculator.tsx",
+          "src/utils/calculators/bigMath.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:08.056Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

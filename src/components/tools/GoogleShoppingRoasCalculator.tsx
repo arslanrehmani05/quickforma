@@ -89,7 +89,7 @@ export const GoogleShoppingRoasCalculator: React.FC = () => {
               <p className="text-4xl font-extrabold text-white mt-1">
                 {spend > 0 ? `${poas.toFixed(2)}×` : "—"}
               </p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">
+              <span className="text-[11px] text-indigo-100 mt-1 block">
                 {spend > 0 ? (poas >= 1.0 ? "Profitable (POAS ≥ 1.0)" : "Losing Money (POAS < 1.0)") : "Gross Profit / Spend"}
               </span>
             </div>

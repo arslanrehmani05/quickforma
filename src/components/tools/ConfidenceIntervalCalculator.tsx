@@ -94,15 +94,15 @@ export const ConfidenceIntervalCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Lower Bound</div>
+            <div className="text-xs text-indigo-100 mb-1">Lower Bound</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.lowerBound}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Margin of Error (± E)</div>
+            <div className="text-xs text-indigo-100 mb-1">Margin of Error (± E)</div>
             <div className="text-3xl font-extrabold text-amber-300 font-mono font-mono">{result.marginOfError}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Upper Bound</div>
+            <div className="text-xs text-indigo-100 mb-1">Upper Bound</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{result.upperBound}</div>
           </div>
         </div>

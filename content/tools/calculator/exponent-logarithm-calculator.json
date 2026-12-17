@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ExponentLogarithmCalculator.tsx",
-        "fingerprintSha256": "65776a372c4b124ab02c555bc41f6342cce46a505c7079d954aba791b62ee3ba",
+        "fingerprintSha256": "95678da05febd50e29a200766d8a5bb36fef8a8de74b37a50f035ba9496abb45",
         "charCount": 4767,
         "role": "primary_component"
       },
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:37.483Z",
+    "lastAdaptedAt": "2026-12-16T21:47:08.020Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:37.483Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ExponentLogarithmCalculator.tsx",
+          "src/utils/calculators/bigMath.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:08.020Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

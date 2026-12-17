@@ -115,7 +115,7 @@ export const CapitalBudgetingPaybackCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Lifetime CapEx ROI</span>
               <p className="text-3xl font-extrabold text-indigo-300 mt-2">{capexRoiPct.toFixed(1)}%</p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">Over {assetUsefulLifeYears} years</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">Over {assetUsefulLifeYears} years</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">

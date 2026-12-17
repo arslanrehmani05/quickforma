@@ -114,7 +114,7 @@ export const FulfillmentCostPerOrderCalculator: React.FC = () => {
               <p className="text-2xl font-bold text-indigo-300 mt-2">
                 {totalFulfillmentCost > 0 ? `${postagePct.toFixed(0)}% Carrier` : "—"}
               </p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">
+              <span className="text-[11px] text-indigo-100 mt-1 block">
                 {totalFulfillmentCost > 0 ? `${handlingPct.toFixed(0)}% Warehouse ops` : "No costs entered"}
               </span>
             </div>

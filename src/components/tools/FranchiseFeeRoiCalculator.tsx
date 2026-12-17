@@ -122,7 +122,7 @@ export const FranchiseFeeRoiCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Payback Period</span>
               <p className="text-3xl font-extrabold text-white mt-2">{paybackYears > 0 ? `${paybackYears.toFixed(1)} yrs` : "—"}</p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">On {usd(totalInitialInvestment, 2)} capital</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">On {usd(totalInitialInvestment, 2)} capital</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">

@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/QuadraticFormulaCalculator.tsx",
-        "fingerprintSha256": "2c7fa77641486d39f29f130163fe52c2c1cf6d2676b3ddfe6ec9a268622f1e5b",
+        "fingerprintSha256": "333d987ae306bb03fa2cfc6ac3abddb89399ff60b2eb539164298213b44fbd3a",
         "charCount": 4767,
         "role": "primary_component"
       },
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:53.011Z",
+    "lastAdaptedAt": "2026-12-16T21:47:08.025Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T04:32:53.011Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/QuadraticFormulaCalculator.tsx",
+          "src/utils/math/mathEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:08.025Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/MarksToGpaConverter.tsx",
-        "fingerprintSha256": "b2e408c17e9ccc1d10075ad536677c88c0d05af71eb9ff5d9ca26f580e6c95ce",
+        "fingerprintSha256": "364b7d0ac509d75be0d315e91964cd7c39a7d947134392562724eb1f177cec94",
         "charCount": 3986,
         "role": "primary_component"
       },
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:37.505Z",
+    "lastAdaptedAt": "2026-12-16T21:47:08.120Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:37.505Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/MarksToGpaConverter.tsx",
+          "src/utils/math/gradeEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:08.120Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

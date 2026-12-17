@@ -83,7 +83,7 @@ export const CentripetalForceCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Lateral G-Force</span>
               <p className="text-4xl font-extrabold text-indigo-300 mt-1">{gForce.toFixed(2)} g</p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">Earth gravity multiple</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">Earth gravity multiple</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">

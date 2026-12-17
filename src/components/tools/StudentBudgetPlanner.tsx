@@ -121,15 +121,15 @@ export const StudentBudgetPlanner: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Total Income</div>
+            <div className="text-xs text-indigo-100 mb-1">Total Income</div>
             <div className="text-3xl font-extrabold text-white font-mono">{usd(result.totalIncome)}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Total Expenses</div>
+            <div className="text-xs text-indigo-100 mb-1">Total Expenses</div>
             <div className="text-3xl font-extrabold text-rose-300 font-mono">{usd(result.totalExpense)}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Net Monthly Surplus</div>
+            <div className="text-xs text-indigo-100 mb-1">Net Monthly Surplus</div>
             <div className={`text-3xl font-extrabold font-mono ${result.netSavings >= 0 ? 'text-emerald-400' : 'text-rose-400'}`}>
               {usd(result.netSavings)}
             </div>

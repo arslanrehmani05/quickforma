@@ -84,7 +84,7 @@ export const ThesisStatementGenerator: React.FC = () => {
             </h3>
             <CopyButton textToCopy={thesisText} />
           </div>
-          <div className="p-4 bg-slate-900 text-indigo-200 rounded-2xl font-sans text-sm sm:text-base leading-relaxed select-all">
+          <div className="p-4 bg-slate-900 text-indigo-100 rounded-2xl font-sans text-sm sm:text-base leading-relaxed select-all">
             "{thesisText}"
           </div>
         </div>

@@ -61,7 +61,7 @@ export const LoanPayoffCalculator: React.FC = () => {
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div className="p-5 rounded-2xl bg-indigo-600 text-white space-y-1">
-              <span className="text-xs font-bold text-indigo-200">{mode === 'payment' ? 'Paid off in' : 'Monthly payment needed'}</span>
+              <span className="text-xs font-bold text-indigo-100">{mode === 'payment' ? 'Paid off in' : 'Monthly payment needed'}</span>
               <div className="text-3xl font-extrabold">{mode === 'payment' ? `${plan.months} months` : usd(needed)}</div>
               <p className="text-xs text-indigo-100">{mode === 'payment' ? `${Math.floor(plan.months / 12)} yr ${plan.months % 12} mo, last payment ${paymentDate(plan.months, start.year, start.month)}` : `for ${v.targetMonths} months, last payment ${paymentDate(v.targetMonths, start.year, start.month)}`}</p>
             </div>

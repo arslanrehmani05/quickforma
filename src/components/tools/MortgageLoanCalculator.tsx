@@ -99,7 +99,7 @@ export const MortgageLoanCalculator: React.FC = () => {
 
           <div className="space-y-4">
             <div className="p-6 rounded-2xl bg-indigo-600 text-white shadow-md space-y-1">
-              <span className="text-xs font-bold text-indigo-200">Estimated monthly payment</span>
+              <span className="text-xs font-bold text-indigo-100">Estimated monthly payment</span>
               <div className="text-4xl sm:text-5xl font-extrabold tracking-tight">{usd(monthly)}</div>
               <p className="text-xs text-indigo-100">{usd(pi)} principal and interest{monthly - pi > 0.005 ? ` + ${usd(monthly - pi)} taxes, insurance${pmiMonthly ? ', PMI' : ''}${v.hoa ? ', HOA' : ''}` : ''}</p>
             </div>

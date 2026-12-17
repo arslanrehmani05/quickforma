@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/AttendanceCalculator.tsx",
-        "fingerprintSha256": "dc0d894181fd696a8fb130ca0e22334b2712c900af0546ffaacca799a5ade0d4",
+        "fingerprintSha256": "b35ce839c9fb08188330b796431ebd6dd4a945c3be79f51c4f2e7555361fe412",
         "charCount": 5245,
         "role": "primary_component"
       },
@@ -31,10 +31,38 @@
         "role": "template_dependency"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:37.478Z",
+    "lastAdaptedAt": "2026-12-16T21:47:08.007Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:37.478Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/AttendanceCalculator.tsx",
+          "src/utils/math/gradeEngine.ts",
+          "src/components/templates/ComplexDashboardTemplate.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:08.007Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

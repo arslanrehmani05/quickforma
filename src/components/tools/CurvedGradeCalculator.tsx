@@ -109,7 +109,7 @@ export const CurvedGradeCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Curve Boost</span>
               <p className="text-4xl font-extrabold text-indigo-300 mt-1">+{pointBoost.toFixed(1)} pts</p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">Net increase</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">Net increase</span>
             </div>
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Curve Formula</span>

@@ -86,7 +86,7 @@ export const DupontAnalysisCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">1. Net Margin</span>
               <p className="text-3xl font-extrabold text-indigo-300 mt-2">{netProfitMargin.toFixed(1)}%</p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">Operating efficiency</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">Operating efficiency</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">

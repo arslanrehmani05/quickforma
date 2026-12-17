@@ -113,7 +113,7 @@ export const MarginalCostRevenueCalculator: React.FC = () => {
               <p className={`text-3xl font-extrabold mt-2 ${marginalProfitPerUnit >= 0 ? "text-indigo-300" : "text-rose-400"}`}>
                 {usd(marginalProfitPerUnit)}
               </p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">MR minus MC</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">MR minus MC</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">

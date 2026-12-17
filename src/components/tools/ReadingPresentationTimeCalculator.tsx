@@ -52,22 +52,22 @@ export const ReadingPresentationTimeCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Avg Reading Time</div>
+            <div className="text-xs text-indigo-100 mb-1">Avg Reading Time</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.readingAvg} min</div>
             <div className="text-[11px] text-indigo-300 mt-1">225 wpm</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Slow Reading</div>
+            <div className="text-xs text-indigo-100 mb-1">Slow Reading</div>
             <div className="text-3xl font-extrabold text-indigo-300 font-mono">{result.readingSlow} min</div>
             <div className="text-[11px] text-indigo-300 mt-1">180 wpm</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Fast Reading</div>
+            <div className="text-xs text-indigo-100 mb-1">Fast Reading</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{result.readingFast} min</div>
             <div className="text-[11px] text-indigo-300 mt-1">300 wpm</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Speech Presentation</div>
+            <div className="text-xs text-indigo-100 mb-1">Speech Presentation</div>
             <div className="text-3xl font-extrabold text-amber-300 font-mono">{result.speakingAvg} min</div>
             <div className="text-[11px] text-indigo-300 mt-1">130 wpm speaking</div>
           </div>

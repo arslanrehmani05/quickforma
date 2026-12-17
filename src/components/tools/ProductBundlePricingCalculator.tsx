@@ -143,7 +143,7 @@ export const ProductBundlePricingCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Buyer Savings</span>
               <p className="text-4xl font-extrabold text-white mt-1">{usd(dollarSavings)}</p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">{bundleDiscountPct}% perceived discount</span>
+              <span className="text-[11px] text-indigo-100 mt-1 block">{bundleDiscountPct}% perceived discount</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">

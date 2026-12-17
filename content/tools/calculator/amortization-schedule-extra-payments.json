@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/AmortizationScheduleExtraPayments.tsx",
-        "fingerprintSha256": "00a96bfaf1ba7bb0d748b922246c5b9b8a2b396589253ab030313444757daac4",
+        "fingerprintSha256": "d613ed82dd81fa917d48998c6d64a8f0f982f7a9bd1374914743efe7b7d96c8d",
         "charCount": 6268,
         "role": "primary_component"
       },
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:37.579Z",
+    "lastAdaptedAt": "2026-12-16T21:47:08.125Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:37.579Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/AmortizationScheduleExtraPayments.tsx",
+          "src/utils/calculators/loanMath.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T21:47:08.125Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

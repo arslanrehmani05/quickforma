@@ -78,21 +78,21 @@ export const GpaScaleConverter: React.FC = () => {
         {/* Highlighted Letter Grade & US Percentage Curve */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
-            <div className="text-xs text-indigo-200 mb-1">Standard Letter Grade</div>
+            <div className="text-xs text-indigo-100 mb-1">Standard Letter Grade</div>
             <div className="text-4xl font-extrabold text-amber-300 font-mono">{result.letterGrade}</div>
-            <div className="text-[11px] text-indigo-200 mt-1">{result.academicClassification}</div>
+            <div className="text-[11px] text-indigo-100 mt-1">{result.academicClassification}</div>
           </div>
 
           <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
-            <div className="text-xs text-indigo-200 mb-1">US College Board Curve Range</div>
+            <div className="text-xs text-indigo-100 mb-1">US College Board Curve Range</div>
             <div className="text-2xl sm:text-3xl font-extrabold text-emerald-300 font-mono">{result.percentageRange}</div>
-            <div className="text-[11px] text-indigo-200 mt-1">Non-linear academic interval</div>
+            <div className="text-[11px] text-indigo-100 mt-1">Non-linear academic interval</div>
           </div>
 
           <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
-            <div className="text-xs text-indigo-200 mb-1">Unweighted 4.0 Equivalent</div>
+            <div className="text-xs text-indigo-100 mb-1">Unweighted 4.0 Equivalent</div>
             <div className="text-4xl font-extrabold text-white font-mono">{result.unweightedGpa4_0.toFixed(2)}</div>
-            <div className="text-[11px] text-indigo-200 mt-1">Max 4.0 baseline</div>
+            <div className="text-[11px] text-indigo-100 mt-1">Max 4.0 baseline</div>
           </div>
         </div>
 
@@ -103,15 +103,15 @@ export const GpaScaleConverter: React.FC = () => {
           </div>
           <div className="grid grid-cols-3 gap-3 text-center">
             <div className="bg-black/20 p-3 rounded-xl border border-white/5">
-              <div className="text-[11px] text-indigo-200 mb-0.5">4.33 Scale</div>
+              <div className="text-[11px] text-indigo-100 mb-0.5">4.33 Scale</div>
               <div className="text-lg font-bold font-mono text-white">{result.scale4_33.toFixed(2)}</div>
             </div>
             <div className="bg-black/20 p-3 rounded-xl border border-white/5">
-              <div className="text-[11px] text-indigo-200 mb-0.5">5.0 Scale (Weighted)</div>
+              <div className="text-[11px] text-indigo-100 mb-0.5">5.0 Scale (Weighted)</div>
               <div className="text-lg font-bold font-mono text-white">{result.scale5_0.toFixed(2)}</div>
             </div>
             <div className="bg-black/20 p-3 rounded-xl border border-white/5">
-              <div className="text-[11px] text-indigo-200 mb-0.5">Arithmetic Ratio</div>
+              <div className="text-[11px] text-indigo-100 mb-0.5">Arithmetic Ratio</div>
               <div className="text-lg font-bold font-mono text-indigo-300">{Number.isFinite(Number(result.proportionalPercentage)) ? `${result.proportionalPercentage}%` : "\u2013"}</div>
             </div>
           </div>

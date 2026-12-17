@@ -49,7 +49,7 @@ export const SalaryHourlyConverter: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div className="p-5 rounded-2xl bg-indigo-600 text-white space-y-1">
-            <span className="text-xs font-bold text-indigo-200">Hourly</span>
+            <span className="text-xs font-bold text-indigo-100">Hourly</span>
             <div className="text-3xl sm:text-4xl font-extrabold">{usd(r.unadjusted.hour)}</div>
             <p className="text-xs text-indigo-100">{v.hoursPerWeek} hours a week × 52 weeks = {Math.round(r.hoursPerYear).toLocaleString()} hours a year</p>
           </div>

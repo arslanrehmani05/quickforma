@@ -49,7 +49,7 @@ export const FreeCashFlowCalculator: React.FC = () => {
                   <div className="text-4xl font-extrabold text-white">
                     {usd(fcff, 0)}
                   </div>
-                  <div className="text-xs text-indigo-200 mt-1">
+                  <div className="text-xs text-indigo-100 mt-1">
                     Conversion Rate: <span className="font-bold text-white">{fcfConversionRatio.toFixed(1)}%</span> of GAAP Net Income
                   </div>
                 </div>

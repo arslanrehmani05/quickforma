@@ -37,11 +37,11 @@ export const WordCounter: React.FC = () => {
         <div className="space-y-6">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             <div className="p-4 rounded-2xl bg-indigo-600 text-white shadow-xs">
-              <span className="text-[10px] uppercase font-bold text-indigo-200 block">Words</span>
+              <span className="text-[10px] uppercase font-bold text-indigo-100 block">Words</span>
               <span className="text-2xl sm:text-3xl font-extrabold">{wordCount.toLocaleString()}</span>
             </div>
             <div className="p-4 rounded-2xl bg-indigo-600 text-white shadow-xs">
-              <span className="text-[10px] uppercase font-bold text-indigo-200 block">Characters</span>
+              <span className="text-[10px] uppercase font-bold text-indigo-100 block">Characters</span>
               <span className="text-2xl sm:text-3xl font-extrabold">{charCount.toLocaleString()}</span>
             </div>
             <div className="p-4 rounded-2xl bg-indigo-50 border border-indigo-100 text-indigo-900 shadow-xs">

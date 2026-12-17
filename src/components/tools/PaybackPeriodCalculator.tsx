@@ -57,7 +57,7 @@ export const PaybackPeriodCalculator: React.FC = () => {
                   <div className="text-4xl font-extrabold text-white">
                     {isFinite(simpleYears) ? `${simpleYears.toFixed(2)} Years` : "Never"}
                   </div>
-                  <div className="text-xs text-indigo-200 mt-1">
+                  <div className="text-xs text-indigo-100 mt-1">
                     {isFinite(simpleYears) ? `${Math.floor(simpleYears)} years, ${Math.round((simpleYears % 1) * 12)} months` : "Inflows are zero"}
                   </div>
                 </div>

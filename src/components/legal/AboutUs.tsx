@@ -35,7 +35,7 @@ export const AboutUs: React.FC = () => {
       </div>
 
       <div className="p-8 rounded-2xl bg-indigo-600 text-white shadow-md text-center">
-        <Heart className="w-10 h-10 text-indigo-200 mx-auto mb-4" />
+        <Heart className="w-10 h-10 text-indigo-100 mx-auto mb-4" />
         <h2 className="text-2xl font-bold text-white mb-3">100% Free Forever</h2>
         <p className="text-indigo-100 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">
           QuickForma is free to use and is supported by a small number of ads from Google, shown in marked spaces outside the tools. Ads never see what you type into a tool, and our Privacy page explains your ad choices. We promise to never put basic utilities behind email paywalls or mandatory subscriptions.

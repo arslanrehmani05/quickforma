@@ -82,9 +82,9 @@ export const UnitConverter: React.FC = () => {
             </div>
 
             <div className="p-4 rounded-2xl bg-indigo-600 text-white flex flex-col justify-center shadow-md">
-              <span className="text-xs text-indigo-200 font-bold uppercase mb-1">Converted Result</span>
+              <span className="text-xs text-indigo-100 font-bold uppercase mb-1">Converted Result</span>
               <div className="text-3xl font-extrabold text-white">
-                {convert().toFixed(2)} <span className="text-base text-indigo-200 uppercase font-normal">{unitTo}</span>
+                {convert().toFixed(2)} <span className="text-base text-indigo-100 uppercase font-normal">{unitTo}</span>
               </div>
             </div>
           </div>

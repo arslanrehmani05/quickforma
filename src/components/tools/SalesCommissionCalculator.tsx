@@ -63,7 +63,7 @@ export const SalesCommissionCalculator: React.FC = () => {
                   <div className="text-4xl font-extrabold text-emerald-400">
                     {usd(commission, 0)}
                   </div>
-                  <div className="text-xs text-indigo-200 mt-1">
+                  <div className="text-xs text-indigo-100 mt-1">
                     Quota Attainment: <span className="font-bold text-white">{quotaAttainment.toFixed(1)}%</span>
                   </div>
                 </div>
@@ -75,7 +75,7 @@ export const SalesCommissionCalculator: React.FC = () => {
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Effective Commission Rate:</span>
-                    <p className="text-indigo-200 font-bold text-sm mt-0.5">{effectiveRate.toFixed(2)}%</p>
+                    <p className="text-indigo-100 font-bold text-sm mt-0.5">{effectiveRate.toFixed(2)}%</p>
                   </div>
                 </div>
               </div>

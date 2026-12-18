@@ -10,6 +10,7 @@ check: the documented example only proves one set of inputs.
 | `grade-weighting-oracle.cjs` | weighted grade, middle school grade, transfer credit GPA, high school GPA | weight-normalized average; credit-weighted GPA; unweighted and weighted (+1.0 AP/IB, +0.5 honors) high school GPA |
 | `math-science-oracle.cjs` | quadratic, 2x2 system, 2x2 matrix, trigonometry, Ohm's law, vectors, sequences, Gibbs energy, boiling/freezing point, cubic integral, partial fractions, p-value | the textbook formula for each |
 | `finance-ops-oracle.cjs` | car loan, compound interest, net worth, dropshipping margin, restocking fee, order cancellation, CPM, bundle pricing, bin utilization, overhead allocation, aspect ratio | the standard formula for each |
+| `planning-oracle.cjs` | 50/30/20 budget, curved grade (square root), roommate rent split, chi-square goodness of fit | the budget targets and percentages; 10 times the square root of the score; rent shares weighted by square footage with a 15% private-bathroom uplift; the chi-square statistic, degrees of freedom and p-value (regularized incomplete gamma) |
 
 Run (from outside the repo: `npm install playwright-core`, serve the build with `npx astro preview --port 4329`):
 

@@ -100,7 +100,7 @@ export const ManufacturingYieldVarianceCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Yield Accounting Insight</h4>
+        <h3 className="font-semibold text-slate-800">Yield Accounting Insight</h3>
         <p className="text-slate-600">
           The batch yielded <strong className="text-slate-800">{actualYieldPercent.toFixed(1)}% usable parts</strong> compared to the standard expectation of {standardYieldPercent}%. This {Math.abs(yieldVarianceUnits)} unit difference results in a <strong className="text-slate-800">{isFavorable ? "favorable profit bonus of" : "unfavorable material loss of"} {usd(Math.abs(yieldVarianceDollars))}</strong> on standard cost sheets.
         </p>

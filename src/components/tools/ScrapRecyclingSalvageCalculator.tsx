@@ -103,7 +103,7 @@ export const ScrapRecyclingSalvageCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Scrap Monetization Summary</h4>
+        <h3 className="font-semibold text-slate-800">Scrap Monetization Summary</h3>
         <p className="text-slate-600">
           Recycling {scrapWeightLbs.toLocaleString()} lbs of offcuts converts waste into <strong className="text-slate-800">{usd(netSalvageRevenue, 2)} in liquid cash</strong>, recouping <strong className="text-slate-800">{materialCostRecoveryPercent.toFixed(1)}%</strong> of your original {usd(originalPurchaseValue, 2)} raw material expenditure.
         </p>

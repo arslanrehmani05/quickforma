@@ -92,7 +92,7 @@ export const CustomerChurnRateCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Subscription Health Assessment</h4>
+        <h3 className="font-semibold text-slate-800">Subscription Health Assessment</h3>
         <p className="text-slate-600">
           At a monthly churn of <strong className="text-slate-800">{monthlyChurnRatePercent.toFixed(2)}%</strong>, your business replaces its entire customer base every <strong className="text-slate-800">{(customerLifetimeMonths / 12).toFixed(1)} years</strong>. Cutting churn by just 1% recovers <strong className="text-slate-800">{usd((startingCustomers * 0.01 * averageMonthlyRevenuePerUser * 12), 2)}</strong> in preserved annual recurring revenue.
         </p>

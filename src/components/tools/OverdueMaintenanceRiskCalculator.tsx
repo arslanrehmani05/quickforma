@@ -124,7 +124,7 @@ export const OverdueMaintenanceRiskCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Reliability Engineering Directive</h4>
+        <h3 className="font-semibold text-slate-800">Reliability Engineering Directive</h3>
         <p className="text-slate-600">
           Running {hoursOverdue} hours past the manufacturer service interval elevates breakdown probability to <strong className="text-slate-800">{failureProbabilityPercent.toFixed(1)}%</strong>, exposing the business to <strong className="text-slate-800">{usd(expectedMonetaryValueLoss, 2)} in expected failure costs</strong>. Schedule service within 24 hours to avert an unbudgeted {usd(totalExposureCost, 2)} breakdown.
         </p>

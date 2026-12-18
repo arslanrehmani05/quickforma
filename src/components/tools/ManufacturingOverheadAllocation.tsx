@@ -124,7 +124,7 @@ export const ManufacturingOverheadAllocation: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Job Costing Summary</h4>
+        <h3 className="font-semibold text-slate-800">Job Costing Summary</h3>
         <p className="text-slate-600">
           Using a predetermined rate of <strong className="text-slate-800">{usd(pohrRate)} per hour</strong>, this job absorbs <strong className="text-slate-800">{usd(jobAllocatedOverhead, 2)}</strong> in facility indirect expenses on top of <strong className="text-slate-800">{usd((jobDirectMaterialCost + jobDirectLaborCost), 2)}</strong> in direct prime costs, bringing full inventory cost to <strong className="text-slate-800">{usd(jobTotalCost, 2)}</strong>.
         </p>

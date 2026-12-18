@@ -98,7 +98,7 @@ export const EmailMarketingRoiCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Email Marketing Benchmark</h4>
+        <h3 className="font-semibold text-slate-800">Email Marketing Benchmark</h3>
         <p className="text-slate-600">
           Generating <strong className="text-slate-800">{usd((campaignRevenue / (totalEspSoftwareAndCopyCost || 1)), 1)} for every $1.00 spent</strong> aligns with the direct marketing industry standard of 36:1 to 42:1 email ROI, monetizing each subscriber at <strong className="text-slate-800">{usd(revenuePerSubscriber)} per send</strong>.
         </p>

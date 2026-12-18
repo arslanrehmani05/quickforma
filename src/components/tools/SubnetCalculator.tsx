@@ -78,7 +78,7 @@ export const SubnetCalculator: React.FC = () => {
                 onChange={(e) => setCidr(Number(e.target.value))}
                 className="w-full accent-indigo-600"
               />
-              <div className="flex justify-between text-[11px] text-slate-400 font-mono">
+              <div className="flex justify-between text-[11px] text-slate-500 font-mono">
                 <span>/1</span>
                 <span>/8</span>
                 <span>/16</span>

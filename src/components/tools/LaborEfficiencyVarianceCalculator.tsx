@@ -91,7 +91,7 @@ export const LaborEfficiencyVarianceCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Cost Accounting Interpretation</h4>
+        <h3 className="font-semibold text-slate-800">Cost Accounting Interpretation</h3>
         <p className="text-slate-600">
           Working {actualHoursWorked} hours instead of the standard {standardHoursAllowed} hours creates a <strong className="text-slate-800">{Math.abs(hoursVariance)} hour discrepancy</strong>, resulting in a <strong className="text-slate-800">{isFavorable ? "favorable savings of" : "unfavorable cost overrun of"} {usd(Math.abs(laborEfficiencyVariance))}</strong> at standard wage rates.
         </p>

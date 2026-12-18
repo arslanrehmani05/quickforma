@@ -106,7 +106,7 @@ export const BatchSizeEconomicProduction: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Production Lot Feasibility</h4>
+        <h3 className="font-semibold text-slate-800">Production Lot Feasibility</h3>
         <p className="text-slate-600">
           Producing in runs of <strong className="text-slate-800">{optimalBatchUnits.toLocaleString()} units</strong> perfectly balances setup changeovers (${usd(annualSetupCosts, 2)}/yr) with warehouse carrying costs (${usd(annualHoldingCosts, 2)}/yr), saving money compared to smaller or larger lot sizes.
         </p>

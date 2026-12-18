@@ -114,7 +114,7 @@ export const ShareSection: React.FC<ShareSectionProps> = ({
   return (
     <div className={`no-print py-4 my-2 border-y border-slate-100/80 ${className}`}>
       <div className={`flex flex-wrap items-center gap-3 ${alignmentClass}`}>
-        <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-500 uppercase tracking-wider pr-1">
+        <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-600 uppercase tracking-wider pr-1">
           <Share2 className="w-3.5 h-3.5 text-indigo-600 shrink-0" />
           <span>{label}</span>
         </div>

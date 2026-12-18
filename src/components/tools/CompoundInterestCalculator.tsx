@@ -111,7 +111,7 @@ export const CompoundInterestCalculator: React.FC = () => {
             <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-sm bg-indigo-500" /> Money put in</span>
             <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-sm bg-emerald-500" /> Interest</span>
           </div>
-          <div className="max-h-96 overflow-auto rounded-2xl border border-slate-200">
+          <div tabIndex={0} role="region" aria-label="Year-by-year growth (scrollable table)" className="max-h-96 overflow-auto rounded-2xl border border-slate-200">
             <table className="w-full text-sm tabular-nums">
               <thead className="sticky top-0 bg-slate-50 text-xs text-slate-500">
                 <tr>

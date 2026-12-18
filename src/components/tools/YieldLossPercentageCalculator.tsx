@@ -91,7 +91,7 @@ export const YieldLossPercentageCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Processing Yield Insight</h4>
+        <h3 className="font-semibold text-slate-800">Processing Yield Insight</h3>
         <p className="text-slate-600">
           Losing {lossMassKg.toFixed(1)} kg ({yieldLossPercent.toFixed(1)}%) through evaporation, filtration, or residue inflates the real unit cost of your finished output from <strong className="text-slate-800">{usd(rawMaterialCostPerKg)} to {usd(effectiveCostPerFinishedKg)} per kg</strong>. Tightening batch recovery by 2% saves <strong className="text-slate-800">{usd((startingMassKg * 0.02 * rawMaterialCostPerKg), 0)}</strong> on every single production run.
         </p>

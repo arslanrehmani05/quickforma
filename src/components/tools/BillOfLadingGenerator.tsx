@@ -53,7 +53,7 @@ export const BillOfLadingGenerator: React.FC = () => {
             <h1 className="text-xl font-extrabold text-slate-900 uppercase tracking-tight">STRAIGHT BILL OF LADING</h1>
             <p className="text-xs text-slate-500">Non-Negotiable Freight Manifest</p>
           </div>
-          <span className="text-xs font-mono font-bold text-slate-400">BOL-881923</span>
+          <span className="text-xs font-mono font-bold text-slate-500">BOL-881923</span>
         </div>
         <div className="grid grid-cols-2 gap-4 text-xs">
           <div><p className="font-bold text-slate-500 uppercase">Shipper:</p><p className="font-semibold text-slate-900">{shipper}</p></div>

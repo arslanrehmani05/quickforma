@@ -92,7 +92,7 @@ export const BreakEvenRevenueCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Financial Breakdown</h4>
+        <h3 className="font-semibold text-slate-800">Financial Breakdown</h3>
         <p className="text-slate-600">
           At break-even revenue of <strong className="text-slate-800">{usd(breakEvenRevenue, 0)}</strong>, your variable costs will absorb <strong className="text-slate-800">{usd(variableCostsAtBreakeven, 0)}</strong> and your fixed costs of <strong className="text-slate-800">{usd(fixedCosts, 2)}</strong> are 100% covered.
         </p>

@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CompoundInterestCalculator.tsx",
-        "fingerprintSha256": "591b888ed5670a3f299056b6548a0bdb75b6aa399b3bf482614ef78ec1a5615c",
-        "charCount": 9691,
+        "fingerprintSha256": "afa046b59fd8f90bec0200416b35616c47696897313ee79b28a9f2aaef8ad561",
+        "charCount": 9770,
         "role": "primary_component"
       },
       {
@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T21:47:07.966Z",
+    "lastAdaptedAt": "2026-12-17T06:49:22.451Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:16.390Z",
@@ -161,6 +161,33 @@
       },
       {
         "adaptedAt": "2026-12-16T21:47:07.966Z",
+        "model": "gemini-2.5-pro",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CompoundInterestCalculator.tsx",
+          "src/utils/calculators/compoundMath.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-17T06:49:22.451Z",
         "model": "gemini-2.5-pro",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

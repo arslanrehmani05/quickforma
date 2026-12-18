@@ -115,7 +115,7 @@ export const RealEstateCommissionSplitCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Split Breakdown</h4>
+        <h3 className="font-semibold text-slate-800">Split Breakdown</h3>
         <p className="text-slate-600">
           On this {usd(homeSalePrice, 2)} closing, the gross {totalCommissionPercent}% commission pool is {usd(totalGrossCommission, 2)}. After splitting 50/50 with cooperating broker (${usd(sideGrossCommission, 2)}) and applying your {agentSplitPercent}/{100 - agentSplitPercent} desk split, your net commission check is <strong className="text-slate-800">{usd(agentNetTakeHome, 2)}</strong>.
         </p>

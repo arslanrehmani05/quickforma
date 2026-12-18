@@ -82,7 +82,7 @@ export const PriceToRentRatioCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Economic Guidance</h4>
+        <h3 className="font-semibold text-slate-800">Economic Guidance</h3>
         <p className="text-slate-600">
           A Price-to-Rent ratio of <strong className="text-slate-800">{priceToRentRatio.toFixed(1)}</strong> indicates that home purchase prices are {priceToRentRatio >= 21 ? "inflated relative to local rents, making renting and investing surplus cash the mathematically superior choice." : priceToRentRatio <= 15 ? "bargain-priced relative to rent, making homeownership a strong equity-building investment." : "balanced, with decision depending on holding timeline and tax deductions."}
         </p>

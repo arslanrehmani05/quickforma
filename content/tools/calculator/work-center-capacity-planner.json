@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/WorkCenterCapacityPlanner.tsx",
-        "fingerprintSha256": "1b691d382956abb1797765906500fff41e50e063c0f8fb605f547efe41e2f59e",
+        "fingerprintSha256": "4e6671a4ac6e0fd19032839768f666559588ffb9c3f7e701e131eba9aa24964a",
         "charCount": 5599,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-17T06:49:22.737Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-17T06:49:22.737Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/WorkCenterCapacityPlanner.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

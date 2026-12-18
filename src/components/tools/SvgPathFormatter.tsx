@@ -60,7 +60,7 @@ export const SvgPathFormatter: React.FC = () => {
           </div>
           <div className="text-xs font-mono text-slate-600">
             Length: <span className="line-through">{originalLen}</span> &rarr; <strong>{optimizedLen}</strong> chars
-            <span className="ml-2 font-bold text-emerald-600">(-{reductionPct}%)</span>
+            <span className="ml-2 font-bold text-emerald-700">(-{reductionPct}%)</span>
           </div>
         </div>
 
@@ -86,7 +86,7 @@ export const SvgPathFormatter: React.FC = () => {
         </div>
 
         <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-          <h4 className="text-xs font-bold text-slate-700 uppercase tracking-wider">Visual Path Render Preview</h4>
+          <h3 className="text-xs font-bold text-slate-700 uppercase tracking-wider">Visual Path Render Preview</h3>
           <div className="h-28 bg-white border border-slate-200 rounded-xl flex items-center justify-center p-2">
             <svg viewBox="0 0 200 100" className="h-full w-auto stroke-indigo-600 fill-none stroke-2">
               {pathValid && <path d={optimizedPath} />}

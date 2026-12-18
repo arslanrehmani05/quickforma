@@ -103,7 +103,7 @@ export const WeightedGradeCalculator: React.FC = () => {
                 className="grid grid-cols-12 gap-2 items-center bg-slate-50/60 p-3 rounded-2xl border border-slate-200/60"
               >
                 <div className="col-span-5 sm:col-span-6">
-                  <label htmlFor={`weighted-grade-calculator-field-1-${qfRow}`} className="block text-[10px] uppercase font-bold text-slate-400 mb-0.5">Category Name</label>
+                  <label htmlFor={`weighted-grade-calculator-field-1-${qfRow}`} className="block text-[10px] uppercase font-bold text-slate-500 mb-0.5">Category Name</label>
                   <input id={`weighted-grade-calculator-field-1-${qfRow}`}
                     type="text"
                     value={cat.name}
@@ -112,7 +112,7 @@ export const WeightedGradeCalculator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-3 sm:col-span-2">
-                  <label htmlFor={`weighted-grade-calculator-field-2-${qfRow}`} className="block text-[10px] uppercase font-bold text-slate-400 mb-0.5">Weight (%)</label>
+                  <label htmlFor={`weighted-grade-calculator-field-2-${qfRow}`} className="block text-[10px] uppercase font-bold text-slate-500 mb-0.5">Weight (%)</label>
                   <input id={`weighted-grade-calculator-field-2-${qfRow}`}
                     type="number"
                     min="0"
@@ -123,7 +123,7 @@ export const WeightedGradeCalculator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-3">
-                  <label htmlFor={`weighted-grade-calculator-field-3-${qfRow}`} className="block text-[10px] uppercase font-bold text-slate-400 mb-0.5">Score (%)</label>
+                  <label htmlFor={`weighted-grade-calculator-field-3-${qfRow}`} className="block text-[10px] uppercase font-bold text-slate-500 mb-0.5">Score (%)</label>
                   <input id={`weighted-grade-calculator-field-3-${qfRow}`}
                     type="number"
                     min="0"

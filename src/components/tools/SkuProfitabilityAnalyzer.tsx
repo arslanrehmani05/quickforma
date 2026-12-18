@@ -92,7 +92,7 @@ export const SkuProfitabilityAnalyzer: React.FC = () => {
                     onChange={(e) => updateSku(s.id, "unitsSold", Math.max(0, Number(e.target.value)))}
                     className="w-full text-xs font-semibold px-2 py-1.5 rounded-lg border border-slate-200 bg-white"
                   />
-                  <span className="text-[10px] text-slate-400 block text-center">Units Sold</span>
+                  <span className="text-[10px] text-slate-500 block text-center">Units Sold</span>
                 </div>
                 <div className="col-span-2">
                   <input aria-label="Price"
@@ -104,7 +104,7 @@ export const SkuProfitabilityAnalyzer: React.FC = () => {
                     onChange={(e) => updateSku(s.id, "price", Math.max(0, Number(e.target.value)))}
                     className="w-full text-xs font-semibold px-2 py-1.5 rounded-lg border border-slate-200 bg-white"
                   />
-                  <span className="text-[10px] text-slate-400 block text-center">Price ($)</span>
+                  <span className="text-[10px] text-slate-500 block text-center">Price ($)</span>
                 </div>
                 <div className="col-span-3">
                   <input aria-label="COGS"
@@ -116,7 +116,7 @@ export const SkuProfitabilityAnalyzer: React.FC = () => {
                     onChange={(e) => updateSku(s.id, "cogs", Math.max(0, Number(e.target.value)))}
                     className="w-full text-xs font-semibold px-2 py-1.5 rounded-lg border border-slate-200 bg-white"
                   />
-                  <span className="text-[10px] text-slate-400 block text-center">Unit COGS ($)</span>
+                  <span className="text-[10px] text-slate-500 block text-center">Unit COGS ($)</span>
                 </div>
                 <div className="col-span-1 flex justify-center">
                   <button aria-label="Remove sku" title="Remove sku" onClick={() => removeSku(s.id)} className="text-slate-400 hover:text-rose-600">

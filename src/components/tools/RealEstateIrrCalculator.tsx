@@ -120,7 +120,7 @@ export const RealEstateIrrCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Investment Hurdle Comparison</h4>
+        <h3 className="font-semibold text-slate-800">Investment Hurdle Comparison</h3>
         <p className="text-slate-600">
           {Number.isFinite(irrPercent) ? (
             <>

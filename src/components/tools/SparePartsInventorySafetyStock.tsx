@@ -117,7 +117,7 @@ export const SparePartsInventorySafetyStock: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">MRO Inventory Rule</h4>
+        <h3 className="font-semibold text-slate-800">MRO Inventory Rule</h3>
         <p className="text-slate-600">
           When inventory drops to <strong className="text-slate-800">{reorderPoint} units</strong>, trigger a replenishment order. This guarantees the machine will not suffer catastrophic line downtime during the {leadTimeMonths}-month supplier procurement cycle.
         </p>

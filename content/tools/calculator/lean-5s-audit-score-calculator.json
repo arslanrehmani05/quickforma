@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/Lean5sAuditScoreCalculator.tsx",
-        "fingerprintSha256": "c730c2ab47ca6d29b5e7efa573afdf0783e20c2d7ca7527fe7d9354a7833b116",
+        "fingerprintSha256": "b5c161c64d49bac88d58665549280445fe6af25f680c996490fbc5d67654a556",
         "charCount": 4846,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-17T06:49:22.715Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-17T06:49:22.715Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/Lean5sAuditScoreCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

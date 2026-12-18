@@ -124,7 +124,7 @@ export const QuoteGenerator: React.FC = () => {
           <div className="text-right space-y-1">
             <div className="text-xs text-slate-500">Gross Subtotal: <span className="font-bold text-slate-900">{usd(subtotal, 2)}</span></div>
             {discountAmount > 0 && (
-              <div className="text-xs text-emerald-600">Discount Savings: -{usd(discountAmount, 2)}</div>
+              <div className="text-xs text-emerald-700">Discount Savings: -{usd(discountAmount, 2)}</div>
             )}
             <div className="text-xl font-extrabold text-indigo-600">Total Quote: {usd(quoteTotal, 2)}</div>
           </div>

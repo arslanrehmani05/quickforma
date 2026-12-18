@@ -100,7 +100,7 @@ export const FactoryFloorSpaceProductivity: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Shop Floor Density Benchmark</h4>
+        <h3 className="font-semibold text-slate-800">Shop Floor Density Benchmark</h3>
         <p className="text-slate-600">
           Generating <strong className="text-slate-800">{usd(revenuePerSqFt)} in revenue per square foot</strong> against an occupancy cost of {usd(rentAndFacilityCostSqFt)}/sq ft represents a healthy <strong className="text-slate-800">{(revenuePerSqFt / (rentAndFacilityCostSqFt || 1)).toFixed(1)}x multiple</strong> on facility space overhead. Cellular manufacturing layouts typically boost revenue density by 20–35% by eliminating dead aisle footprint.
         </p>

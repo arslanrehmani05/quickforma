@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/RatioProportionCalculator.tsx",
-        "fingerprintSha256": "aff9747a57ebbdaa2a0afa3a10a02bba9f5d6c51f4429e1b36679206fcb9f7e1",
+        "fingerprintSha256": "748f1868b0cfb91228494e99973ad2d71bb97ecae872c7d16c96377e4d47dc80",
         "charCount": 5599,
         "role": "primary_component"
       },
@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T21:47:08.013Z",
+    "lastAdaptedAt": "2026-12-17T06:49:22.504Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T04:32:52.979Z",
@@ -56,6 +56,33 @@
       },
       {
         "adaptedAt": "2026-12-16T21:47:08.013Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/RatioProportionCalculator.tsx",
+          "src/utils/math/mathEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-17T06:49:22.504Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

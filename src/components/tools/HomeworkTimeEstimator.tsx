@@ -99,7 +99,7 @@ export const HomeworkTimeEstimator: React.FC = () => {
                     onChange={(e) => updateTask(t.id, "readingPages", Number(e.target.value))}
                     className="w-full text-xs font-semibold px-2 py-1.5 rounded-lg border border-slate-200 bg-white"
                   />
-                  <span className="text-[10px] text-slate-400 block text-center">Pages (3m)</span>
+                  <span className="text-[10px] text-slate-500 block text-center">Pages (3m)</span>
                 </div>
                 <div className="col-span-2">
                   <input aria-label="Problems"
@@ -110,7 +110,7 @@ export const HomeworkTimeEstimator: React.FC = () => {
                     onChange={(e) => updateTask(t.id, "problemSets", Number(e.target.value))}
                     className="w-full text-xs font-semibold px-2 py-1.5 rounded-lg border border-slate-200 bg-white"
                   />
-                  <span className="text-[10px] text-slate-400 block text-center">Problems (6m)</span>
+                  <span className="text-[10px] text-slate-500 block text-center">Problems (6m)</span>
                 </div>
                 <div className="col-span-3">
                   <input aria-label="Words"
@@ -121,7 +121,7 @@ export const HomeworkTimeEstimator: React.FC = () => {
                     onChange={(e) => updateTask(t.id, "writingWords", Number(e.target.value))}
                     className="w-full text-xs font-semibold px-2 py-1.5 rounded-lg border border-slate-200 bg-white"
                   />
-                  <span className="text-[10px] text-slate-400 block text-center">Words written</span>
+                  <span className="text-[10px] text-slate-500 block text-center">Words written</span>
                 </div>
                 <div className="col-span-1 flex justify-center">
                   <button aria-label="Remove task" title="Remove task" onClick={() => removeTask(t.id)} className="text-slate-400 hover:text-rose-600">

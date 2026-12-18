@@ -101,7 +101,7 @@ export const VacancyRateLossCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Underwriting Assessment</h4>
+        <h3 className="font-semibold text-slate-800">Underwriting Assessment</h3>
         <p className="text-slate-600">
           At an economic vacancy of <strong className="text-slate-800">{economicVacancyRatePercent.toFixed(1)}%</strong>, the building loses <strong className="text-slate-800">{usd(totalEconomicLoss, 2)} annually</strong> from physical empty days and uncollected bad debt, delivering <strong className="text-slate-800">{usd(effectiveGrossIncome, 2)} in Effective Gross Income</strong> into operations.
         </p>

@@ -119,7 +119,7 @@ export const SchemaMarkupGenerator: React.FC = () => {
                   {copied ? "Copied Script!" : "Copy JSON-LD"}
                 </Button>
               </div>
-              <pre className="p-3 bg-black/40 rounded-xl text-xs font-mono text-emerald-300 overflow-x-auto max-h-56 leading-relaxed">
+              <pre tabIndex={0} aria-label="Generated schema markup (scrollable code)" className="p-3 bg-black/40 rounded-xl text-xs font-mono text-emerald-300 overflow-x-auto max-h-56 leading-relaxed">
                 {jsonLdString}
               </pre>
             </div>

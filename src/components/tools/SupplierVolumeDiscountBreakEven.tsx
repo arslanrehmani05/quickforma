@@ -126,7 +126,7 @@ export const SupplierVolumeDiscountBreakEven: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Purchasing Feasibility Verdict</h4>
+        <h3 className="font-semibold text-slate-800">Purchasing Feasibility Verdict</h3>
         <p className="text-slate-600">
           {netAnnualSavings > 0
             ? `Taking the supplier's volume discount yields an extra ${usd(netAnnualSavings, 2)} in net profit per year after factoring in insurance, storage, and financing costs. ${extraCapitalRequired > 0 ? `It delivers a ${roiOnExtraCapital.toFixed(1)}% return on the extra ${usd(extraCapitalRequired, 2)} tied up in stock.` : 'It does not tie up any extra cash in stock.'}`

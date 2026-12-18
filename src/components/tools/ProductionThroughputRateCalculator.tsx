@@ -91,7 +91,7 @@ export const ProductionThroughputRateCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Production Rate Dynamics</h4>
+        <h3 className="font-semibold text-slate-800">Production Rate Dynamics</h3>
         <p className="text-slate-600">
           The assembly line finishes 1 good unit every <strong className="text-slate-800">{secondsPerUnit.toFixed(1)} seconds</strong> during active operation. Because of {downtimeHours * 60} minutes of downtime, the blended gross rate drops from <strong className="text-slate-800">{Math.round(throughputPerHourNet)} to {Math.round(throughputPerHourGross)} units/hr</strong>.
         </p>

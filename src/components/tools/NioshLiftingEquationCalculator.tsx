@@ -130,7 +130,7 @@ export const NioshLiftingEquationCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">NIOSH Ergonomic Compliance</h4>
+        <h3 className="font-semibold text-slate-800">NIOSH Ergonomic Compliance</h3>
         <p className="text-slate-600">
           At this lifting posture, the NIOSH Recommended Weight Limit is <strong className="text-slate-800">{rwlLbs.toFixed(1)} lbs</strong>. Lifting {actualLoadLbs} lbs produces a Lifting Index of <strong className="text-slate-800">{liftingIndex.toFixed(2)}</strong> ({riskTier}). Bringing the box closer to the torso reduces reach penalty and protects worker spinal discs.
         </p>

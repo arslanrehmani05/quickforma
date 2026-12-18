@@ -93,7 +93,7 @@ export const RealEstateDebtYieldCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Commercial Underwriting Rule</h4>
+        <h3 className="font-semibold text-slate-800">Commercial Underwriting Rule</h3>
         <p className="text-slate-600">
           Unlike DSCR which depends on loan interest rates and amortization, Debt Yield measures pure property cash flow against loan size independent of interest rates. At <strong className="text-slate-800">{debtYieldPercent.toFixed(2)}% Debt Yield</strong>, this property {isApproved ? `satisfies the lender's ${lenderMinimumDebtYieldPercent}% standard, supporting up to ${usd(maxSupportableLoan, 2)} in commercial debt.` : `falls short of the lender's ${lenderMinimumDebtYieldPercent}% hurdle, requiring an equity paydown of ${usd(Math.abs(loanDifference), 2)} to qualify.`}
         </p>

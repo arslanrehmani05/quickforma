@@ -118,7 +118,7 @@ export const SqcXBarRControlChart: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">SPC Chart Analysis</h4>
+        <h3 className="font-semibold text-slate-800">SPC Chart Analysis</h3>
         <p className="text-slate-600">
           The natural 3-sigma variation limits span from <strong className="text-slate-800">{lclX.toFixed(3)} to {uclX.toFixed(3)}</strong>. The latest subgroup reading of {latestSampleXBar} {isInControl ? "lies safely within control boundaries." : "violates the control boundary! Halt line and audit machine tool wear."}
         </p>

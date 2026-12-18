@@ -109,7 +109,7 @@ export const AnchorTextRatioPlanner: React.FC = () => {
         <div className={`p-4 rounded-2xl border text-sm flex items-start gap-3 ${isHealthyProfile ? "bg-emerald-50 border-emerald-200 text-emerald-900" : "bg-amber-50 border-amber-200 text-amber-900"}`}>
           {isHealthyProfile ? (
             <>
-              <CheckCircle className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+              <CheckCircle className="w-5 h-5 text-emerald-700 shrink-0 mt-0.5" />
               <div>
                 <strong className="block font-semibold">Natural Link Profile Verified:</strong>
                 Your exact match ratio is below 10% and branded anchor density dominates, closely mirroring white-hat commercial domain profiles.

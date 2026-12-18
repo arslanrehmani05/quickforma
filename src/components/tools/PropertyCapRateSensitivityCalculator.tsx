@@ -87,32 +87,32 @@ export const PropertyCapRateSensitivityCalculator: React.FC = () => {
       </div>
 
       <div className="bg-white border border-slate-200 rounded-xl p-5 shadow-xs">
-        <h4 className="font-semibold text-slate-800 mb-3 text-sm">Cap Rate Valuation Matrix</h4>
+        <h3 className="font-semibold text-slate-800 mb-3 text-sm">Cap Rate Valuation Matrix</h3>
         <div className="grid grid-cols-5 gap-2 text-center text-xs">
           <div className="p-2.5 bg-emerald-50 rounded-lg border border-emerald-200">
             <div className="font-bold text-emerald-800">{capMinus1.toFixed(1)}% Cap</div>
             <div className="font-semibold text-slate-900 mt-1">{usd((getValuation(capMinus1) / 1000), 0)}k</div>
-            <div className="text-[10px] text-emerald-600 mt-0.5">{baselineValuation > 0 ? "+" : ""}{baselineValuation > 0 ? `${((getValuation(capMinus1)/baselineValuation - 1)*100).toFixed(0)}%` : "\u2013"}</div>
+            <div className="text-[10px] text-emerald-700 mt-0.5">{baselineValuation > 0 ? "+" : ""}{baselineValuation > 0 ? `${((getValuation(capMinus1)/baselineValuation - 1)*100).toFixed(0)}%` : "\u2013"}</div>
           </div>
           <div className="p-2.5 bg-emerald-50/60 rounded-lg border border-emerald-100">
             <div className="font-bold text-emerald-700">{capMinus05.toFixed(1)}% Cap</div>
             <div className="font-semibold text-slate-900 mt-1">{usd((getValuation(capMinus05) / 1000), 0)}k</div>
-            <div className="text-[10px] text-emerald-600 mt-0.5">{baselineValuation > 0 ? "+" : ""}{baselineValuation > 0 ? `${((getValuation(capMinus05)/baselineValuation - 1)*100).toFixed(0)}%` : "\u2013"}</div>
+            <div className="text-[10px] text-emerald-700 mt-0.5">{baselineValuation > 0 ? "+" : ""}{baselineValuation > 0 ? `${((getValuation(capMinus05)/baselineValuation - 1)*100).toFixed(0)}%` : "\u2013"}</div>
           </div>
           <div className="p-2.5 bg-indigo-50 rounded-lg border border-indigo-200">
             <div className="font-bold text-indigo-700">{baselineCapRatePercent.toFixed(1)}% Base</div>
             <div className="font-bold text-indigo-900 mt-1">{usd((baselineValuation / 1000), 0)}k</div>
-            <div className="text-[10px] text-indigo-500 mt-0.5">Baseline</div>
+            <div className="text-[10px] text-indigo-700 mt-0.5">Baseline</div>
           </div>
           <div className="p-2.5 bg-rose-50/60 rounded-lg border border-rose-100">
             <div className="font-bold text-rose-700">{capPlus05.toFixed(1)}% Cap</div>
             <div className="font-semibold text-slate-900 mt-1">{usd((getValuation(capPlus05) / 1000), 0)}k</div>
-            <div className="text-[10px] text-rose-600 mt-0.5">{baselineValuation > 0 ? `${((getValuation(capPlus05)/baselineValuation - 1)*100).toFixed(0)}%` : "\u2013"}</div>
+            <div className="text-[10px] text-rose-700 mt-0.5">{baselineValuation > 0 ? `${((getValuation(capPlus05)/baselineValuation - 1)*100).toFixed(0)}%` : "\u2013"}</div>
           </div>
           <div className="p-2.5 bg-rose-50 rounded-lg border border-rose-200">
             <div className="font-bold text-rose-800">{capPlus1.toFixed(1)}% Cap</div>
             <div className="font-semibold text-slate-900 mt-1">{usd((getValuation(capPlus1) / 1000), 0)}k</div>
-            <div className="text-[10px] text-rose-600 mt-0.5">{baselineValuation > 0 ? `${((getValuation(capPlus1)/baselineValuation - 1)*100).toFixed(0)}%` : "\u2013"}</div>
+            <div className="text-[10px] text-rose-700 mt-0.5">{baselineValuation > 0 ? `${((getValuation(capPlus1)/baselineValuation - 1)*100).toFixed(0)}%` : "\u2013"}</div>
           </div>
         </div>
       </div>

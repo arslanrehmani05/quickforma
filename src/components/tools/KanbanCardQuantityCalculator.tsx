@@ -108,7 +108,7 @@ export const KanbanCardQuantityCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Lean Shop-Floor Implementation</h4>
+        <h3 className="font-semibold text-slate-800">Lean Shop-Floor Implementation</h3>
         <p className="text-slate-600">
           Circulate exactly <strong className="text-slate-800">{recommendedCards} Kanban cards</strong>. Whenever a bin of {containerCapacity} units is consumed at the assembly line, its card returns to the feeder station as an authorized signal to produce or pick the next replenishment bin.
         </p>

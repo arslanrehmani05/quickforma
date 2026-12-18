@@ -112,7 +112,7 @@ export const SellerNetSheetCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Seller Equity Payout</h4>
+        <h3 className="font-semibold text-slate-800">Seller Equity Payout</h3>
         <p className="text-slate-600">
           From a gross contract price of {usd(salePrice, 2)}, settling your {usd(existingMortgageBalance, 2)} loan and paying {usd(commissionCost, 2)} in agent fees {netProceedsAtClosing >= 0 ? <>leaves an estimated <strong className="text-slate-800">{usd(netProceedsAtClosing, 2)}</strong> paid to you at closing.</> : <>leaves a shortfall: you would need to bring about <strong className="text-rose-700">{usd(Math.abs(netProceedsAtClosing), 2)}</strong> to closing (or negotiate a short sale with your lender).</>}
         </p>

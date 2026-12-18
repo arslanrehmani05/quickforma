@@ -114,7 +114,7 @@ export const ProductPackagingDimensionalCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Packaging Optimization Insight</h4>
+        <h3 className="font-semibold text-slate-800">Packaging Optimization Insight</h3>
         <p className="text-slate-600">
           {isDimBilled
             ? `Warning: Your package actual weight is only ${actualWeightLbs} lbs, but you are paying for ${Math.ceil(billableWeightLbs)} lbs due to empty box volume. Shaving just 1 inch off each side drops DIM weight from ${dimWeightLbs.toFixed(1)} lbs down to ${((lengthInches - 1) * (widthInches - 1) * (heightInches - 1) / dimDivisor).toFixed(1)} lbs, saving significant parcel shipping expense.`

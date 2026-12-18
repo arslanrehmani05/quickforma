@@ -113,7 +113,7 @@ export const EquipmentReplacementCapitalExpenditure: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">CapEx Replacement Verdict</h4>
+        <h3 className="font-semibold text-slate-800">CapEx Replacement Verdict</h3>
         <p className="text-slate-600">
           Replacing the legacy asset requires <strong className="text-slate-800">{usd(netInitialCapEx, 2)}</strong> in net capital but eliminates <strong className="text-slate-800">{usd(annualMaintenanceSavings, 2)}</strong> in repair bills and saves <strong className="text-slate-800">{usd(annualEnergyAndLaborSavings, 2)}</strong> in efficiency. The investment pays for itself in <strong className="text-slate-800">{simplePaybackYears.toFixed(1)} years</strong> and yields <strong className="text-slate-800">{fiveYearNetSavings < 0 ? "-" : ""}{usd(Math.abs(fiveYearNetSavings), 2)}</strong> in cumulative 5-year cash {fiveYearNetSavings < 0 ? "loss" : "gain"}.
         </p>

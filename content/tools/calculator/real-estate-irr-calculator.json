@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/RealEstateIrrCalculator.tsx",
-        "fingerprintSha256": "be21647b1a0f3e4008ad6fec8fc67a5eb20a7343f57716ca94ef453e3f815a96",
+        "fingerprintSha256": "a028ee16913424ed499e5c9238ef973665c10cab5ef76aa5797fc418904ab9fe",
         "charCount": 5953,
         "role": "primary_component"
       },
@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T18:38:46.334Z",
+    "lastAdaptedAt": "2026-12-17T06:49:22.869Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:41.310Z",
@@ -55,6 +55,33 @@
       },
       {
         "adaptedAt": "2026-12-09T18:38:46.334Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/RealEstateIrrCalculator.tsx",
+          "src/utils/finance/irr.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-17T06:49:22.869Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

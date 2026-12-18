@@ -116,7 +116,7 @@ export const EnergyConsumptionCostCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Energy Efficiency Insight</h4>
+        <h3 className="font-semibold text-slate-800">Energy Efficiency Insight</h3>
         <p className="text-slate-600">
           Drawing {effectiveKwDraw.toFixed(1)} kW for {dailyRunHours} hours daily costs <strong className="text-slate-800">{usd(hourlyOperatingCost)} every running hour</strong>. Upgrading to an IE4 Super Premium efficiency motor typically shaves 3–5% off power draw, saving <strong className="text-slate-800">{usd((annualEnergyCost * 0.04), 0)} annually</strong> on this single machine.
         </p>

@@ -93,11 +93,11 @@ export const AltTextAccessibilityChecker: React.FC = () => {
         </div>
 
         <div className="space-y-2 p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs">
-          <h4 className="font-bold text-slate-800 uppercase tracking-wider mb-2">WCAG 2.1 Audit Checklist</h4>
+          <h3 className="font-bold text-slate-800 uppercase tracking-wider mb-2">WCAG 2.1 Audit Checklist</h3>
           <div className="space-y-1.5">
             <div className="flex items-center gap-2">
               {!hasRedundantPrefix ? (
-                <CheckCircle className="w-4 h-4 text-emerald-600" />
+                <CheckCircle className="w-4 h-4 text-emerald-700" />
               ) : (
                 <AlertTriangle className="w-4 h-4 text-amber-600" />
               )}
@@ -107,7 +107,7 @@ export const AltTextAccessibilityChecker: React.FC = () => {
             </div>
             <div className="flex items-center gap-2">
               {!hasFileExtension ? (
-                <CheckCircle className="w-4 h-4 text-emerald-600" />
+                <CheckCircle className="w-4 h-4 text-emerald-700" />
               ) : (
                 <AlertTriangle className="w-4 h-4 text-red-600" />
               )}
@@ -117,7 +117,7 @@ export const AltTextAccessibilityChecker: React.FC = () => {
             </div>
             <div className="flex items-center gap-2">
               {!isTooLong ? (
-                <CheckCircle className="w-4 h-4 text-emerald-600" />
+                <CheckCircle className="w-4 h-4 text-emerald-700" />
               ) : (
                 <AlertTriangle className="w-4 h-4 text-amber-600" />
               )}

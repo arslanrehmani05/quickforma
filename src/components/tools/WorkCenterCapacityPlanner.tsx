@@ -121,7 +121,7 @@ export const WorkCenterCapacityPlanner: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Capacity Feasibility Assessment</h4>
+        <h3 className="font-semibold text-slate-800">Capacity Feasibility Assessment</h3>
         <p className="text-slate-600">
           The work center provides <strong className="text-slate-800">{ratedCapacityHours.toFixed(0)} productive hours</strong> weekly against a demanded load of {scheduledJobHoursRequired} hours ({workCenterLoadFactorPercent.toFixed(1)}% load). {isOverloaded ? "Warning: Workload exceeds rated capacity by " + Math.abs(capacityVarianceHours).toFixed(0) + " hours, creating an active factory bottleneck." : "The cell operates with an adequate " + capacityVarianceHours.toFixed(0) + " hour buffer to absorb unexpected machine breakdowns."}
         </p>

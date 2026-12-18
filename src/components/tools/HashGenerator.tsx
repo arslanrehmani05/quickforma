@@ -64,7 +64,7 @@ export const HashGenerator: React.FC = () => {
 
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-start justify-between gap-4">
               <div className="space-y-1 flex-1">
-                <span className="text-xs font-bold text-emerald-600  block">SHA-512 Hash</span>
+                <span className="text-xs font-bold text-emerald-700  block">SHA-512 Hash</span>
                 <p className="font-mono text-xs text-slate-900 break-all">{hashes.sha512 || '...'}</p>
               </div>
               {hashes.sha512 && <CopyButton textToCopy={hashes.sha512} variant="secondary" />}

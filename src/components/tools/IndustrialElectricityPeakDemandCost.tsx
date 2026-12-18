@@ -102,7 +102,7 @@ export const IndustrialElectricityPeakDemandCost: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Peak Shaving Opportunity</h4>
+        <h3 className="font-semibold text-slate-800">Peak Shaving Opportunity</h3>
         <p className="text-slate-600">
           A single 15-minute simultaneous start-up spike of {peakDemandKw} kW sets your demand ratchet for the entire month, adding <strong className="text-slate-800">{usd(totalDemandCharge, 2)}</strong> in non-energy capacity fees. Staggering heavy motor starts by 10 minutes cuts peak kW and delivers immediate utility bill reductions.
         </p>

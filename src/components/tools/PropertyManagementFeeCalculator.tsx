@@ -104,7 +104,7 @@ export const PropertyManagementFeeCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Property Management Cost Breakdown</h4>
+        <h3 className="font-semibold text-slate-800">Property Management Cost Breakdown</h3>
         <p className="text-slate-600">
           While the base contract quotes {managementFeePercent}% (${usd(monthlyManagementFee)}/mo), factoring in placement fees ($${tenantPlacementFee}) and repair coordination markups raises your true annual management burden to <strong className="text-slate-800">{usd(totalAnnualManagementCosts, 2)} ({effectiveFeePercent.toFixed(1)}% of gross rent)</strong>.
         </p>

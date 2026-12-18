@@ -104,7 +104,7 @@ export const CostPerClickCpcCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Bidding Strategy Guidance</h4>
+        <h3 className="font-semibold text-slate-800">Bidding Strategy Guidance</h3>
         <p className="text-slate-600">
           Your current CPC of <strong className="text-slate-800">{usd(cpc)}</strong> generates a profitable ROAS of <strong className="text-slate-800">{roas.toFixed(2)}x</strong>. The highest CPC you can bid before losing money on direct sales is <strong className="text-slate-800">{usd(maxBreakevenCpc)}</strong>.
         </p>

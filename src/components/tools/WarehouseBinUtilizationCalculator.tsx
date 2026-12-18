@@ -46,7 +46,7 @@ export const WarehouseBinUtilizationCalculator: React.FC = () => {
       <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-xs">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="space-y-3 bg-slate-50 p-3 rounded-lg border border-slate-200">
-            <h4 className="text-xs font-bold text-slate-700 uppercase">Bin / Shelf Dimensions</h4>
+            <h3 className="text-xs font-bold text-slate-700 uppercase">Bin / Shelf Dimensions</h3>
             <div className="grid grid-cols-3 gap-2">
               <InputField label="Length (in)" value={binLengthInches} onValueChange={(v) => setBinLengthInches(Math.max(1, Number(v) || 0))} type="number" min={1} />
               <InputField label="Width (in)" value={binWidthInches} onValueChange={(v) => setBinWidthInches(Math.max(1, Number(v) || 0))} type="number" min={1} />
@@ -56,7 +56,7 @@ export const WarehouseBinUtilizationCalculator: React.FC = () => {
           </div>
 
           <div className="space-y-3 bg-slate-50 p-3 rounded-lg border border-slate-200">
-            <h4 className="text-xs font-bold text-slate-700 uppercase">Stored Carton Dimensions</h4>
+            <h3 className="text-xs font-bold text-slate-700 uppercase">Stored Carton Dimensions</h3>
             <div className="grid grid-cols-3 gap-2">
               <InputField label="Length (in)" value={cartonLength} onValueChange={(v) => setCartonLength(Math.max(1, Number(v) || 0))} type="number" min={1} />
               <InputField label="Width (in)" value={cartonWidth} onValueChange={(v) => setCartonWidth(Math.max(1, Number(v) || 0))} type="number" min={1} />
@@ -99,7 +99,7 @@ export const WarehouseBinUtilizationCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Space Utilization Strategy</h4>
+        <h3 className="font-semibold text-slate-800">Space Utilization Strategy</h3>
         <p className="text-slate-600">
           Your racking currently stores <strong className="text-slate-800">{cubeUtilizationPercent.toFixed(1)}% product</strong> and <strong className="text-slate-800">{wastedAirPercent.toFixed(1)}% empty air</strong>. Implementing divider bins or matching shelf height to carton dimensions can increase warehouse capacity without leasing additional square footage.
         </p>

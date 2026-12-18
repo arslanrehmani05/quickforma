@@ -116,7 +116,7 @@ export const ReStockingFeeCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Return Policy Impact</h4>
+        <h3 className="font-semibold text-slate-800">Return Policy Impact</h3>
         <p className="text-slate-600">
           Deducting a {restockingFeePercent}% restocking fee (${usd(restockingFeeAmount)}) allows your business to offset <strong className="text-slate-800">{usd(merchantHandlingExpense)}</strong> in actual reverse logistics expenses, leaving a net outcome of <strong className="text-slate-800">{usd(netMerchantRecovery)}</strong> while returning <strong className="text-slate-800">{usd(customerRefundAmount)}</strong> to the customer.
         </p>

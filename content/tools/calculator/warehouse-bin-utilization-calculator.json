@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/WarehouseBinUtilizationCalculator.tsx",
-        "fingerprintSha256": "87b2d56a605e451401a70bb585e81965b152e58e02b464b250cb85b7fd45bac4",
+        "fingerprintSha256": "7b2e56a92271e4d24d1392b74e8013aef6e8a852aecaebbfc8386dbf00da6fdd",
         "charCount": 5775,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-17T06:49:22.705Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-17T06:49:22.705Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/WarehouseBinUtilizationCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

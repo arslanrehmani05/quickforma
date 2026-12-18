@@ -86,7 +86,7 @@ Signature: __________________________ Date: _________________`;
             </div>
           </div>
 
-          <pre className="p-5 bg-slate-50 border border-slate-200 rounded-2xl text-xs font-serif text-slate-800 whitespace-pre-wrap leading-relaxed max-h-96 overflow-y-auto">
+          <pre tabIndex={0} aria-label="Generated text (scrollable)" className="p-5 bg-slate-50 border border-slate-200 rounded-2xl text-xs font-serif text-slate-800 whitespace-pre-wrap leading-relaxed max-h-96 overflow-y-auto">
             {letterText}
           </pre>
         </div>

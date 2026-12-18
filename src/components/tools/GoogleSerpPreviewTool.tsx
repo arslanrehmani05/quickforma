@@ -55,7 +55,7 @@ export const GoogleSerpPreviewTool: React.FC = () => {
               onChange={(e) => setDescription(e.target.value)}
               className="w-full bg-white border border-slate-200 rounded-xl p-3 text-xs text-slate-900 outline-none focus:border-indigo-600 focus:ring-4 focus:ring-indigo-600/10"
             />
-            <span className="text-[11px] text-slate-400 block mt-1">
+            <span className="text-[11px] text-slate-500 block mt-1">
               {descLength} characters (Google truncates around 960px / ~155–160 chars)
             </span>
           </div>
@@ -84,7 +84,7 @@ export const GoogleSerpPreviewTool: React.FC = () => {
                 <div className="w-4 h-4 rounded-full bg-indigo-600 flex items-center justify-center text-[10px] text-white font-bold">Q</div>
                 <div className="text-xs text-slate-700 truncate">
                   <span className="font-semibold text-slate-900">QuickForma</span>
-                  <span className="text-slate-400 ml-1">https://www.quickforma.com › {slug}</span>
+                  <span className="text-slate-500 ml-1">https://www.quickforma.com › {slug}</span>
                 </div>
               </div>
               <h3 className="text-lg text-[#1a0dab] hover:underline cursor-pointer font-medium leading-snug line-clamp-1">

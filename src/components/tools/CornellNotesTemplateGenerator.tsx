@@ -95,7 +95,7 @@ ${summarySection}
             </h3>
             <CopyButton textToCopy={formattedNotes} />
           </div>
-          <div className="p-4 bg-slate-900 text-slate-100 rounded-2xl font-mono text-xs leading-relaxed max-h-60 overflow-y-auto whitespace-pre-wrap select-all">
+          <div tabIndex={0} role="region" aria-label="Generated text (scrollable)" className="p-4 bg-slate-900 text-slate-100 rounded-2xl font-mono text-xs leading-relaxed max-h-60 overflow-y-auto whitespace-pre-wrap select-all">
             {formattedNotes}
           </div>
         </div>

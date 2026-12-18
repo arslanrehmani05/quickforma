@@ -90,7 +90,7 @@ export const CssMinifierUnminifier: React.FC = () => {
             <span>Original: <strong>{originalBytes} B</strong></span>
             <span>Result: <strong>{outputBytes} B</strong></span>
             {activeTab === "minify" && (
-              <span className="text-emerald-600 font-bold">Saved: {savingsPct}%</span>
+              <span className="text-emerald-700 font-bold">Saved: {savingsPct}%</span>
             )}
           </div>
         </div>

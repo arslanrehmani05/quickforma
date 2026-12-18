@@ -77,7 +77,7 @@ export const LogarithmChangeOfBaseTool: React.FC = () => {
         </div>
 
         <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2 text-xs">
-          <h4 className="font-bold text-slate-800 uppercase tracking-wider">Exponential Verification Check</h4>
+          <h3 className="font-bold text-slate-800 uppercase tracking-wider">Exponential Verification Check</h3>
           <div className="font-mono text-sm text-indigo-600 bg-white p-3 rounded-xl border border-slate-200 font-bold">
             {safeB}^{logValue.toFixed(4)} = {Math.pow(safeB, logValue).toFixed(4)} (Exact: {safeX})
           </div>

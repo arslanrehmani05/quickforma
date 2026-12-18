@@ -123,7 +123,7 @@ export const WarehouseForkliftFleetCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Fleet Sizing Recommendation</h4>
+        <h3 className="font-semibold text-slate-800">Fleet Sizing Recommendation</h3>
         <p className="text-slate-600">
           At an average of {minutesPerMove} minutes per pallet transaction, your material handling volume demands <strong className="text-slate-800">{(totalDailyMoveMinutes / 60).toFixed(1)} operating hours daily</strong>. Staging a fleet of <strong className="text-slate-800">{recommendedFleetSize} forklifts</strong> ensures smooth operation at {targetUtilizationPercent}% utilization without dock congestion.
         </p>

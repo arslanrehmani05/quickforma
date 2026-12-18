@@ -112,7 +112,7 @@ export const EcommerceRefundLossRecoveryCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Reverse Logistics Optimization</h4>
+        <h3 className="font-semibold text-slate-800">Reverse Logistics Optimization</h3>
         <p className="text-slate-600">
           Secondary market resale recoups <strong className="text-slate-800">{usd(secondaryMarketCashRecovered, 2)}</strong> every month, offsetting <strong className="text-slate-800">{((secondaryMarketCashRecovered / (grossRefundRevenueLost || 1)) * 100).toFixed(0)}%</strong> of gross refund value. Reducing return rate from {returnRatePercent}% to {(returnRatePercent - 2).toFixed(0)}% would preserve an additional <strong className="text-slate-800">{usd((monthlyOrders * 0.02 * (averageOrderValue + returnShippingAndLabor)), 0)}</strong> monthly.
         </p>

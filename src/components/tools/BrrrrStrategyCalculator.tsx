@@ -128,7 +128,7 @@ export const BrrrrStrategyCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">BRRRR Execution Verdict</h4>
+        <h3 className="font-semibold text-slate-800">BRRRR Execution Verdict</h3>
         <p className="text-slate-600">
           Total all-in investment was ${totalAllInCost.toLocaleString()} (purchase + rehab). The 75% cash-out refinance returns <strong className="text-slate-800">${cashRecoveredAtRefinance.toLocaleString()} in tax-free debt proceeds</strong>, leaving {isInfiniteReturn ? "zero dollars" : `${usd(cashLeftInDeal, 2)}`} trapped in the deal while generating <strong className="text-slate-800">{usd(cashFlowMonthly)} monthly passive cash flow</strong>.
         </p>

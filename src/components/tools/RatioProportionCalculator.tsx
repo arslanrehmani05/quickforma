@@ -63,7 +63,7 @@ export const RatioProportionCalculator: React.FC = () => {
           </div>
         </div>
 
-        <div className="text-center font-bold text-sm text-slate-400 uppercase tracking-widest">equals (=)</div>
+        <div className="text-center font-bold text-sm text-slate-500 uppercase tracking-widest">equals (=)</div>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-slate-50 p-6 rounded-2xl border border-slate-200/80 items-center text-center">
           <div>

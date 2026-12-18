@@ -116,7 +116,7 @@ export const ManufacturingLaborRateBurden: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Job Costing Guideline</h4>
+        <h3 className="font-semibold text-slate-800">Job Costing Guideline</h3>
         <p className="text-slate-600">
           When quoting production jobs, charging only the base wage (${usd(baseHourlyWage)}) loses money. The real out-of-pocket employer cost is <strong className="text-slate-800">{usd(fullyBurdenedHourlyRate)} per hour</strong> once mandatory benefits and payroll taxes are absorbed.
         </p>

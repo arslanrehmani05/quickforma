@@ -107,7 +107,7 @@ export const MaterialRequirementsPlanningMrp: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Production Scheduling Action</h4>
+        <h3 className="font-semibold text-slate-800">Production Scheduling Action</h3>
         <p className="text-slate-600">
           With gross demand of {grossRequirements.toLocaleString()} units and {availableInventory.toLocaleString()} available parts, you must release a purchase order for <strong className="text-slate-800">{netRequirements.toLocaleString()} units</strong> exactly <strong className="text-slate-800">{supplierLeadTimeWeeks} weeks ahead</strong> of the production build date to protect the {safetyStockRequired} unit safety buffer.
         </p>

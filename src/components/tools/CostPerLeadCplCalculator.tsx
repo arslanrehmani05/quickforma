@@ -103,7 +103,7 @@ export const CostPerLeadCplCalculator: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Funnel Economics</h4>
+        <h3 className="font-semibold text-slate-800">Funnel Economics</h3>
         <p className="text-slate-600">
           Paying <strong className="text-slate-800">{usd(cpl)} per lead</strong> converts into <strong className="text-slate-800">{usd(customerAcquisitionCost)} per paying customer</strong> at your {closeRatePercent}% close rate. Against an average deal size of {usd(averageDealValue, 2)}, {averageDealValue >= customerAcquisitionCost ? <>each customer leaves <strong className="text-slate-800">{usd(averageDealValue - customerAcquisitionCost, 2)}</strong> after the cost of winning them.</> : <>each customer costs <strong className="text-rose-700">{usd(customerAcquisitionCost - averageDealValue, 2)} more</strong> to win than the deal is worth.</>}
         </p>

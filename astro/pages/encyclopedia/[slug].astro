@@ -50,7 +50,7 @@ const url = `/encyclopedia/${entry.slug}`;
       { '@type': 'ListItem', position: cats[0] ? 4 : 3, name: entry.title, item: `${SITE}${url}` },
     ] },
   ];
-  if (entry.faqs.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: entry.faqs.slice(0, 25).map((f) => ({ '@type': 'Question', name: stripMarkdownFormatting(f.question), acceptedAnswer: { '@type': 'Answer', text: stripMarkdownFormatting(f.answer) } })) });
+  if (entry.faqs.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: entry.faqs.map((f) => ({ '@type': 'Question', name: stripMarkdownFormatting(f.question), acceptedAnswer: { '@type': 'Answer', text: stripMarkdownFormatting(f.answer) } })) });
   return (
     <BaseLayout title={title} description={description} canonicalPath={url} jsonLd={jsonLd} current="encyclopedia" ogType="article">
       <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Encyclopedia', href: '/encyclopedia' }, ...(cats[0] ? [{ name: cats[0].name, href: `/encyclopedia/category/${cats[0].slug}` }] : []), { name: entry.title }]} />

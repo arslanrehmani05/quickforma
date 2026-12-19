@@ -23,9 +23,11 @@ export const LeaseVsBuyCalculator: React.FC = () => {
   // Monthly mortgage payment
   const monthlyRate = mortgageRatePct / 100 / 12;
   const numPayments = loanTermYears * 12;
-  const monthlyMortgage = (loanPrincipal > 0 && monthlyRate > 0 && numPayments > 0)
-    ? (loanPrincipal * monthlyRate * Math.pow(1 + monthlyRate, numPayments)) / (Math.pow(1 + monthlyRate, numPayments) - 1)
-    : 0;
+  const monthlyMortgage = loanPrincipal <= 0 || numPayments <= 0
+    ? 0
+    : monthlyRate === 0
+      ? loanPrincipal / numPayments
+      : (loanPrincipal * monthlyRate * Math.pow(1 + monthlyRate, numPayments)) / (Math.pow(1 + monthlyRate, numPayments) - 1);
 
   const annualBuyCashFlow = (monthlyMortgage * 12) + annualPropertyTaxInsurance;
   const annualLeaseCashFlow = monthlyLeaseRent * 12;
@@ -89,7 +91,7 @@ export const LeaseVsBuyCalculator: React.FC = () => {
           <InputField
             label="Mortgage Rate (%)"
             type="number"
-            min={0.1}
+            min={0}
             step={0.1}
             value={mortgageRatePct}
             onChange={(e) => setMortgageRatePct(Number(e.target.value))}
@@ -101,6 +103,41 @@ export const LeaseVsBuyCalculator: React.FC = () => {
             step={250}
             value={monthlyLeaseRent}
             onChange={(e) => setMonthlyLeaseRent(Math.max(0, Number(e.target.value)))}
+          />
+          <InputField
+            label="Loan Term (Years)"
+            type="number"
+            min={1}
+            max={40}
+            step={1}
+            value={loanTermYears}
+            onChange={(e) => setLoanTermYears(Math.min(40, Math.max(1, Number(e.target.value))))}
+          />
+          <InputField
+            label="Annual Taxes & Insurance ($)"
+            type="number"
+            min={0}
+            step={500}
+            value={annualPropertyTaxInsurance}
+            onChange={(e) => setAnnualPropertyTaxInsurance(Math.max(0, Number(e.target.value)))}
+          />
+          <InputField
+            label="Annual Appreciation (%)"
+            type="number"
+            min={-10}
+            max={20}
+            step={0.5}
+            value={annualAppreciationPct}
+            onChange={(e) => setAnnualAppreciationPct(Number(e.target.value))}
+          />
+          <InputField
+            label="Discount Rate (%)"
+            type="number"
+            min={0}
+            max={30}
+            step={0.5}
+            value={discountRatePct}
+            onChange={(e) => setDiscountRatePct(Number(e.target.value))}
           />
         </div>
 
@@ -116,13 +153,13 @@ export const LeaseVsBuyCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Net Ownership Cost (NPV)</span>
-              <p className="text-3xl font-extrabold text-white mt-2">{usd(Math.round(netBuyCostNpv), 2)}</p>
+              <p className="text-3xl font-extrabold text-white mt-2">{usd(Math.round(netBuyCostNpv), 0)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Includes equity appreciation</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Total Lease Cost (NPV)</span>
-              <p className="text-3xl font-extrabold text-indigo-300 mt-2">{usd(Math.round(npvLease), 2)}</p>
+              <p className="text-3xl font-extrabold text-indigo-300 mt-2">{usd(Math.round(npvLease), 0)}</p>
               <span className="text-[11px] text-indigo-100 mt-1 block">Zero residual equity salvage</span>
             </div>
 

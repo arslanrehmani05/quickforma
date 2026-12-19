@@ -110,3 +110,19 @@ hook retries (2 failures then success; 4 retries then failure), missing secret, 
 | 100 | 25 (24 in any 24 h) | 33 min | 354 min | 23 |
 (`node scripts/dev/simulate_publishing_day.mjs`; 15-minute polls, 5-minute builds, defaults.) At 5 to 20 publishes a day the pipeline stays far below the Hobby 100-deployments/day limit.
 **Not tested (needs GitHub itself):** the cron schedule, GitHub's concurrency queueing, `gh workflow run` dispatch and permissions, and the real issue creation. These need a run on a test branch (not authorized yet).
+
+## Optional credit and citation fields (sources, author, review)
+The site shows these when an entry has them and shows nothing when it does not. They must be added to the Studio's `encyclopedia` type
+(the Studio is not in this repository); until then no entry has them and nothing changes on any page.
+
+| Field name | Type | Rules the build enforces |
+| --- | --- | --- |
+| `sources` | array of objects `{ title, url, publisher }` | `title` and `url` required; `url` must be a normal http(s) web address (javascript:, data:, mailto: and bare words are dropped and reported as a repair); `publisher` optional |
+| `author` | string (a reference to the existing `author` document also works: its `name` is used) | shown as "Written by ..." |
+| `reviewedBy` | string | shown only together with a valid `reviewedOn` |
+| `reviewedOn` | date, written `YYYY-MM-DD` | must be a real calendar date and not in the future; shown only together with `reviewedBy` |
+
+Rules: a review is shown only when a reviewer AND a date are both set (otherwise the build logs "review not shown" and renders no review text),
+so the page can never claim a review that was not recorded. Fill `reviewedBy` and `reviewedOn` only when a person actually reviewed the entry.
+On the page: a byline under the title, a "Sources" section after the FAQ (also in the "On this page" list), and a schema.org `WebPage` block with
+`author`, `reviewedBy`, `lastReviewed` and `citation`, each included only when its data exists. Tests: `tests/astro/encyclopediaSources.test.ts`.

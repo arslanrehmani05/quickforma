@@ -1,5 +1,5 @@
 import React from 'react';
-import { BookOpen, ChevronRight, Calculator, Sparkles, CheckCircle2, AlertCircle, HelpCircle } from 'lucide-react';
+import { BookOpen, ChevronRight, Calculator, Sparkles, CheckCircle2, AlertCircle, HelpCircle, Link2 } from 'lucide-react';
 import { Portable, stripMarkdownFormatting } from '../../lib/encyclopedia/portable';
 import type { EncyclopediaEntry } from '../../lib/encyclopedia/types';
 
@@ -8,6 +8,9 @@ export interface LinkedTool { id: string; name: string; description: string }
 const card = 'bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xs space-y-4';
 const h2 = 'text-xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2';
 const prose = 'prose prose-slate max-w-none text-slate-700 text-sm leading-relaxed space-y-4';
+
+/** 2027-03-03 -> March 3, 2027 (US format, no time zone shift). */
+export const formatReviewDate = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
 /** Server-rendered article body (no hydration). Navigation uses real links; legacy used click handlers. */
 export const EntryBody: React.FC<{ entry: EncyclopediaEntry; tools: LinkedTool[]; toc: { id: string; label: string }[] }> = ({ entry, tools, toc }) => {
@@ -23,6 +26,13 @@ export const EntryBody: React.FC<{ entry: EncyclopediaEntry; tools: LinkedTool[]
             </div>
           )}
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">{entry.title}</h1>
+          {(entry.author || (entry.reviewedBy && entry.reviewedOn)) && (
+            <p className="text-xs text-slate-600 pt-1" data-testid="entry-byline">
+              {entry.author && <span>Written by <span className="font-semibold text-slate-800">{entry.author}</span></span>}
+              {entry.author && entry.reviewedBy && entry.reviewedOn && <span aria-hidden="true"> · </span>}
+              {entry.reviewedBy && entry.reviewedOn && <span>Reviewed by <span className="font-semibold text-slate-800">{entry.reviewedBy}</span> on <time dateTime={entry.reviewedOn}>{formatReviewDate(entry.reviewedOn)}</time></span>}
+            </p>
+          )}
           {entry.synonyms.length > 0 && (
             <div className="flex flex-wrap items-center gap-1.5 text-xs text-slate-500 pt-1">
               <span className="font-semibold text-slate-500">Also known as:</span>
@@ -71,6 +81,19 @@ export const EntryBody: React.FC<{ entry: EncyclopediaEntry; tools: LinkedTool[]
                 </div>
               ))}
             </div>
+          </section>
+        )}
+        {entry.sources.length > 0 && (
+          <section id="sources" className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xs space-y-4">
+            <h2 className={h2}><Link2 className="w-5 h-5 text-indigo-600" />Sources</h2>
+            <ol className="list-decimal pl-5 space-y-2 text-sm text-slate-700">
+              {entry.sources.map((src, i) => (
+                <li key={i}>
+                  <a href={src.url} rel="noopener noreferrer" className="text-indigo-700 hover:underline font-semibold">{src.title}</a>
+                  {src.publisher && <span className="text-slate-600"> ({src.publisher})</span>}
+                </li>
+              ))}
+            </ol>
           </section>
         )}
       </div>

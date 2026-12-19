@@ -6,7 +6,7 @@
  *   fix      the article is kept; the malformed part is removed or repaired
  *   warn     the article is kept; something deserves attention
  */
-import type { EncyclopediaEntry, EncyclopediaCategory, Issue, PortableBlock, CategoryRef } from './types';
+import type { EncyclopediaEntry, EncyclopediaCategory, EntrySource, Issue, PortableBlock, CategoryRef } from './types';
 
 /** First URL segments that belong to Encyclopedia routes, so they cannot be article slugs. */
 export const RESERVED_SLUGS = new Set(['category', 'index', 'page', 'a-z', 'search-index']);
@@ -17,6 +17,18 @@ const SECTION_KEYS = ['simpleExplanation', 'howItWorks', 'formulaMethod', 'worke
 
 const cleanBlocks = (v: unknown): PortableBlock[] =>
   Array.isArray(v) ? (v.filter((b) => b && typeof b === 'object' && typeof (b as any)._type === 'string') as PortableBlock[]) : [];
+
+/** http(s) links only (no javascript:, data:, mailto:), with a host. Returns the normalised URL or null. */
+export const cleanSourceUrl = (v: unknown): string | null => {
+  if (typeof v !== 'string') return null;
+  try { const u = new URL(v.trim()); return (u.protocol === 'https:' || u.protocol === 'http:') && u.hostname.includes('.') ? u.href : null; } catch { return null; }
+};
+/** A real calendar date written YYYY-MM-DD that is not in the future. */
+export const isPastIsoDate = (v: unknown, now = Date.now()): v is string => {
+  if (typeof v !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(v.trim())) return false;
+  const t = Date.parse(`${v.trim()}T00:00:00Z`);
+  return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === v.trim() && t <= now + 86400000;
+};
 
 const cleanRef = (r: any): CategoryRef | null => (r && isStr(r.slug) && isStr(r.name) ? { name: r.name.trim(), slug: r.slug.trim() } : null);
 
@@ -43,7 +55,7 @@ export function normalizeEntry(raw: any): { entry?: EncyclopediaEntry; issues: I
     shortDefinition: raw.shortDefinition.trim(),
     category: cleanRef(raw.category), categories: [],
     synonyms: [], simpleExplanation: [], howItWorks: [], formulaMethod: [], workedExample: [], interpretation: [], realWorldApplications: [], commonMistakes: [],
-    faqs: [], relatedTools: [], relatedConcepts: [],
+    faqs: [], relatedTools: [], sources: [], relatedConcepts: [],
     seoTitle: isStr(raw.seoTitle) ? raw.seoTitle.trim() : undefined,
     metaDescription: isStr(raw.metaDescription) ? raw.metaDescription.trim() : undefined,
   };
@@ -70,6 +82,24 @@ export function normalizeEntry(raw: any): { entry?: EncyclopediaEntry; issues: I
     const dropped = raw.faqs.length - entry.faqs.length;
     if (dropped) fix(`faqs: removed ${dropped} incomplete item(s)`);
   }
+  if (raw.sources != null) {
+    if (!Array.isArray(raw.sources)) fix('sources is not an array; ignored');
+    else {
+      const out: EntrySource[] = [];
+      for (const r of raw.sources) {
+        const url = cleanSourceUrl(r?.url);
+        if (r && isStr(r.title) && url) out.push({ title: r.title.trim(), url, ...(isStr(r.publisher) ? { publisher: r.publisher.trim() } : {}) });
+      }
+      entry.sources = out;
+      const dropped = raw.sources.length - out.length;
+      if (dropped) fix(`sources: removed ${dropped} item(s) without a title or a valid http(s) link`);
+    }
+  }
+  if (isStr(raw.author)) entry.author = raw.author.trim();
+  // A review is only shown when both who and when are recorded, and the date is real and not in the future.
+  const hasBy = isStr(raw.reviewedBy), hasOn = raw.reviewedOn != null && String(raw.reviewedOn).trim() !== '';
+  if (hasBy && hasOn && isPastIsoDate(raw.reviewedOn)) { entry.reviewedBy = raw.reviewedBy.trim(); entry.reviewedOn = String(raw.reviewedOn).trim(); }
+  else if (hasBy || hasOn) warn('review not shown: reviewedBy and a valid past reviewedOn (YYYY-MM-DD) must both be set');
   if (Array.isArray(raw.relatedTools)) entry.relatedTools = raw.relatedTools.filter(isStr);
   if (Array.isArray(raw.relatedConcepts)) {
     entry.relatedConcepts = raw.relatedConcepts

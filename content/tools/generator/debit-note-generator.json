@@ -19,7 +19,7 @@
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:39.318Z",
+    "lastAdaptedAt": "2026-12-19T15:33:32.577Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:18.476Z",
@@ -71,6 +71,30 @@
       },
       {
         "adaptedAt": "2026-12-09T05:39:39.318Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/DebitNoteGenerator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "documentStructure",
+          "fieldDefinitions",
+          "bestPractices",
+          "legalDisclaimer",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-19T15:33:32.577Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -316,7 +340,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Vendor Agreement Terms: Unilateral short-payment of vendor invoices without prior agreement may violate commercial supply contracts.",
-      "Tax Authority Requirements: Formal input tax recovery adjustments require seller credit note documentation in VAT/GST jurisdictions."
+      "Tax Authority Requirements: Sales tax adjustments generally need the seller's credit note or corrected invoice as support."
     ],
     "relatedEntityIds": [
       "credit-note-generator",

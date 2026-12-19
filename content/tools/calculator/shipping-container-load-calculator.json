@@ -14,15 +14,67 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ShippingContainerLoadCalculator.tsx",
-        "fingerprintSha256": "d6182f0da32d623e832b4ff5f3ac1a1e88278d41bbb390b67cc7a9ea02742b7d",
-        "charCount": 6093,
+        "fingerprintSha256": "0bbfbef83750580dd47c536f137027e02ab22d8f1badc77f1cc7fd6acbedc4c0",
+        "charCount": 8876,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-17T06:49:22.606Z",
+    "lastAdaptedAt": "2026-12-19T15:37:25.920Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-17T06:49:22.606Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ShippingContainerLoadCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-19T15:33:24.471Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ShippingContainerLoadCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-19T15:37:25.920Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -72,10 +124,10 @@
       "40ft high cube",
       "FCL"
     ],
-    "summaryDirectAnswer": "Pick a container, enter the carton size and weight and the carton count, and the calculator returns the cargo CBM, total weight, volume and payload utilization and the theoretical maximum cartons. 650 cartons of 50 x 40 x 30 cm at 12 kg fill 39.0 CBM of a 40ft high cube, 51.1% of volume and 29.4% of payload.",
+    "summaryDirectAnswer": "Pick a container, enter the carton size and weight in inches and pounds (or switch to centimeters and kilograms) and the carton count, and the calculator returns the cargo volume in cubic feet and CBM, total weight, volume and payload utilization and the theoretical maximum cartons. 650 cartons of 20 x 16 x 12 in at 26 lb fill 1,444.4 cu ft (40.90 CBM) of a 40ft high cube, 53.5% of volume and 28.9% of payload.",
     "seo": {
       "title": "Container Load Calculator | CBM 20ft 40ft",
-      "description": "Calculate CBM, weight and volume and payload utilization for 20ft, 40ft and 40ft high cube containers, and see how many cartons fit.",
+      "description": "Calculate cubic feet, CBM, weight and utilization for 20ft, 40ft and 40ft high cube containers in inches and pounds, and see how many cartons fit.",
       "keywords": [
         "container load calculator",
         "CBM calculator",
@@ -99,7 +151,7 @@
       "customMetrics": [
         {
           "label": "Outputs",
-          "value": "Carton CBM, total cargo CBM, total weight, volume utilization, payload utilization, theoretical max cartons"
+          "value": "Carton volume (cu ft and CBM), total cargo volume, total weight, volume utilization, payload utilization, theoretical max cartons"
         },
         {
           "label": "Input",
@@ -108,15 +160,15 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Converts cartons into cubic meters and kilograms and compares them with the container's volume and payload limits.",
+      "whatItDoes": "Converts cartons into cubic feet (and CBM) and pounds (and kilograms) and compares them with the container's volume and payload limits.",
       "whoShouldUseIt": "Importers, exporters, freight forwarders and ecommerce sellers.",
       "whenToUseIt": "Quoting a shipment or deciding between LCL and FCL.",
       "whyItIsUseful": "A container is limited by volume or weight, whichever is reached first."
     },
     "keyFeatures": [
       {
-        "title": "CBM and weight",
-        "description": "Total cargo volume and gross weight.",
+        "title": "Volume and weight",
+        "description": "Total cargo volume in cubic feet and CBM, and gross weight in pounds or kilograms.",
         "iconName": "Percent"
       },
       {
@@ -141,7 +193,7 @@
         {
           "stepNumber": 2,
           "title": "Enter carton size",
-          "instruction": "Type length, width and height in centimeters.",
+          "instruction": "Type length, width and height in inches, or switch to centimeters.",
           "tip": "Use outer carton dimensions."
         },
         {
@@ -159,28 +211,28 @@
       ]
     },
     "purposeAndUseCases": "Checks whether a shipment fits a container.",
-    "calculationMethodology": "Carton CBM = L × W × H (cm) ÷ 1,000,000. Total CBM = carton CBM × cartons. Total weight = carton weight × cartons. Volume utilization = total CBM ÷ container CBM × 100. Payload utilization = total weight ÷ max payload × 100. Max cartons = floor(container CBM ÷ carton CBM). Container specs: 20ft 33.2 CBM and 25,000 kg; 40ft 67.7 CBM and 26,500 kg; 40ft high cube 76.4 CBM and 26,500 kg.",
+    "calculationMethodology": "Carton volume in cubic feet = L × W × H (inches) ÷ 1,728; in CBM = L × W × H (cm) ÷ 1,000,000, and 1 CBM = 35.31 cubic feet. Total volume = carton volume × cartons. Total weight = carton weight × cartons. Volume utilization = total volume ÷ container volume × 100. Payload utilization = total weight ÷ max payload × 100. Max cartons = floor(container volume ÷ carton volume). Container specs: 20ft 33.2 CBM (1,172 cu ft) and 25,000 kg (55,116 lb); 40ft 67.7 CBM (2,391 cu ft) and 26,500 kg (58,422 lb); 40ft high cube 76.4 CBM (2,698 cu ft) and 26,500 kg (58,422 lb).",
     "formula": {
-      "equationText": "CBM = L × W × H ÷ 1,000,000 (centimeters)",
-      "latexExpression": "CBM = \\frac{L \\times W \\times H}{10^6}",
+      "equationText": "Cubic feet = L × W × H ÷ 1,728 (inches); CBM = L × W × H ÷ 1,000,000 (centimeters)",
+      "latexExpression": "\\text{ft}^3 = \\frac{L \\times W \\times H}{1728}",
       "variables": [
         {
           "symbol": "L, W, H",
           "name": "Carton dimensions",
           "description": "Outer size",
-          "unit": "cm"
+          "unit": "in (or cm)"
         },
         {
-          "symbol": "CBM",
-          "name": "Cubic meters",
+          "symbol": "ft³ / CBM",
+          "name": "Cubic feet / cubic meters",
           "description": "Volume",
-          "unit": "m³"
+          "unit": "ft³ (or m³)"
         }
       ]
     },
     "workedExample": {
       "title": "650 cartons in a 40ft HC",
-      "scenarioDescription": "A shipper loads 650 cartons of 50 x 40 x 30 cm weighing 12 kg each into a 40ft high cube container.",
+      "scenarioDescription": "A shipper loads 650 cartons of 20 x 16 x 12 in weighing 26 lb each into a 40ft high cube container.",
       "inputs": [
         {
           "name": "containerType",
@@ -191,26 +243,26 @@
         {
           "name": "cartonLength",
           "label": "Carton length",
-          "sampleValue": "50",
-          "unit": "cm"
+          "sampleValue": "20",
+          "unit": "in"
         },
         {
           "name": "cartonWidth",
           "label": "Carton width",
-          "sampleValue": "40",
-          "unit": "cm"
+          "sampleValue": "16",
+          "unit": "in"
         },
         {
           "name": "cartonHeight",
           "label": "Carton height",
-          "sampleValue": "30",
-          "unit": "cm"
+          "sampleValue": "12",
+          "unit": "in"
         },
         {
           "name": "cartonWeight",
           "label": "Carton weight",
-          "sampleValue": "12",
-          "unit": "kg"
+          "sampleValue": "26",
+          "unit": "lb"
         },
         {
           "name": "totalCartons",
@@ -223,33 +275,33 @@
         {
           "stepIndex": 1,
           "label": "Carton volume",
-          "calculation": "50 × 40 × 30 ÷ 1,000,000",
-          "result": "0.06 CBM"
+          "calculation": "20 × 16 × 12 ÷ 1,728",
+          "result": "2.222 cu ft (0.063 CBM)"
         },
         {
           "stepIndex": 2,
-          "label": "Total CBM and weight",
-          "calculation": "0.06 × 650; 12 × 650",
-          "result": "39.0 CBM; 7,800 kg"
+          "label": "Total volume and weight",
+          "calculation": "2.222 × 650; 26 × 650",
+          "result": "1,444.4 cu ft (40.90 CBM); 16,900 lb"
         },
         {
           "stepIndex": 3,
           "label": "Utilization",
-          "calculation": "39 ÷ 76.4; 7,800 ÷ 26,500",
-          "result": "51.05% volume; 29.43% payload"
+          "calculation": "40.90 ÷ 76.4; 16,900 ÷ 58,422",
+          "result": "53.54% volume; 28.93% payload"
         },
         {
           "stepIndex": 4,
           "label": "Maximum cartons by volume",
-          "calculation": "floor(76.4 ÷ 0.06)",
-          "result": "1,273"
+          "calculation": "floor(2,698 ÷ 2.222)",
+          "result": "1,214"
         }
       ],
       "finalResult": {
         "label": "Volume utilization",
-        "value": "51.05% of the container (payload 29.43%)"
+        "value": "53.54% of the container (payload 28.93%)"
       },
-      "interpretation": "The container is volume-limited and about half full, so a second product or more cartons can share it, up to a theoretical 1,273 cartons."
+      "interpretation": "The container is volume-limited and a little over half full, so a second product or more cartons can share it, up to a theoretical 1,214 cartons."
     },
     "interpretResults": {
       "typicalIndustryRanges": "Practical loading efficiency is lower than the theoretical maximum.",
@@ -265,11 +317,11 @@
     "faqs": [
       {
         "question": "How do I work out how many cartons fit?",
-        "directAnswer": "Divide the container CBM by the carton CBM. A 50 × 40 × 30 cm carton is 0.06 CBM, so a 40ft high cube of 76.4 CBM holds at most 1,273, before allowing for gaps and stacking."
+        "directAnswer": "Divide the container volume by the carton volume. A 20 × 16 × 12 in carton is 2.222 cu ft, so a 40ft high cube of 2,698 cu ft (76.4 CBM) holds at most 1,214, before allowing for gaps and stacking."
       },
       {
         "question": "How is utilization calculated?",
-        "directAnswer": "Total CBM ÷ container CBM. 650 cartons × 0.06 = 39.0 CBM, or 51.1% of the volume, and 650 × 12 kg = 7,800 kg, or 29.4% of payload."
+        "directAnswer": "Total volume ÷ container volume. 650 cartons × 2.222 cu ft = 1,444.4 cu ft (40.90 CBM), or 53.5% of the volume, and 650 × 26 lb = 16,900 lb, or 28.9% of payload."
       },
       {
         "question": "Which limit will I hit first?",
@@ -281,7 +333,7 @@
       },
       {
         "question": "Why is there a 20ft and 40ft?",
-        "directAnswer": "A 20ft container has 33.2 CBM and a 25,000 kg limit, a 40ft is about twice the volume. Use the smaller size when your cargo fills it, or compare the cost per CBM."
+        "directAnswer": "A 20ft container holds 1,172 cu ft (33.2 CBM) and 55,116 lb, a 40ft is about twice the volume. Use the smaller size when your cargo fills it, or compare the cost per cubic foot."
       }
     ],
     "limitationsAndDisclaimers": [

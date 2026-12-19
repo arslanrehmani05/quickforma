@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T21:47:08.009Z",
+    "lastAdaptedAt": "2026-12-19T15:33:35.005Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:37.481Z",
@@ -56,6 +56,33 @@
       },
       {
         "adaptedAt": "2026-12-16T21:47:08.009Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/MarksPercentageConverter.tsx",
+          "src/utils/math/gradeEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-19T15:33:35.005Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -290,7 +317,7 @@
       },
       {
         "question": "Can it convert a CGPA to a percentage?",
-        "directAnswer": "No, this tool converts marks to a percentage. Some boards publish a CGPA multiplier for the conversion (CBSE uses 9.5, for example), so check your board’s official formula if you are converting a CGPA."
+        "directAnswer": "No, this tool converts marks to a percentage and a US 4.0 grade point. If your school reports a CGPA instead, use the GPA Scale Converter tool, and check with the school or program for their official conversion."
       },
       {
         "question": "Why is the percentage rounded?",

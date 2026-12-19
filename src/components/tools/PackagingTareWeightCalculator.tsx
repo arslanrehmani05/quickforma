@@ -7,25 +7,25 @@ import { ResetButton } from "../common/ResetButton";
 import { fmt, usd } from '../../utils/formatNumber';
 
 export const PackagingTareWeightCalculator: React.FC = () => {
-  const [grossWeightPerPalletKg, setGrossWeightPerPalletKg] = useState<number>(680);
-  const [palletWoodWeightKg, setPalletWoodWeightKg] = useState<number>(22);
-  const [cartonsTareWeightKg, setCartonsTareWeightKg] = useState<number>(35); // Cardboard + strapping + plastic wrap
-  const [freightRatePerKg, setFreightRatePerKg] = useState<number>(2.40); // Air / Expedited freight rate per kg
+  const [grossWeightPerPalletLb, setGrossWeightPerPalletLb] = useState<number>(1500);
+  const [palletWoodWeightLb, setPalletWoodWeightLb] = useState<number>(45);
+  const [cartonsTareWeightLb, setCartonsTareWeightLb] = useState<number>(80); // Cardboard + strapping + plastic wrap
+  const [freightRatePerLb, setFreightRatePerLb] = useState<number>(1.10); // Freight rate per lb (default is an example; enter your carrier's rate)
   const [annualPalletsShipped, setAnnualPalletsShipped] = useState<number>(450);
 
   const handleReset = () => {
-    setGrossWeightPerPalletKg(680);
-    setPalletWoodWeightKg(22);
-    setCartonsTareWeightKg(35);
-    setFreightRatePerKg(2.40);
+    setGrossWeightPerPalletLb(1500);
+    setPalletWoodWeightLb(45);
+    setCartonsTareWeightLb(80);
+    setFreightRatePerLb(1.10);
     setAnnualPalletsShipped(450);
   };
 
-  const totalTareWeightKg = palletWoodWeightKg + cartonsTareWeightKg;
-  const netProductWeightKg = Math.max(0, grossWeightPerPalletKg - totalTareWeightKg);
-  const tareWeightPercent = grossWeightPerPalletKg > 0 ? (totalTareWeightKg / grossWeightPerPalletKg) * 100 : 0;
+  const totalTareWeightLb = palletWoodWeightLb + cartonsTareWeightLb;
+  const netProductWeightLb = Math.max(0, grossWeightPerPalletLb - totalTareWeightLb);
+  const tareWeightPercent = grossWeightPerPalletLb > 0 ? (totalTareWeightLb / grossWeightPerPalletLb) * 100 : 0;
 
-  const tareFreightCostPerPallet = totalTareWeightKg * freightRatePerKg;
+  const tareFreightCostPerPallet = totalTareWeightLb * freightRatePerLb;
   const totalAnnualTareFreightCost = tareFreightCostPerPallet * annualPalletsShipped;
 
   return (
@@ -38,33 +38,33 @@ export const PackagingTareWeightCalculator: React.FC = () => {
       <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-xs">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           <InputField
-            label="Total Gross Pallet Weight (kg)"
-            value={grossWeightPerPalletKg}
-            onValueChange={(val) => setGrossWeightPerPalletKg(Math.max(1, Number(val) || 0))}
+            label="Total Gross Pallet Weight (lb)"
+            value={grossWeightPerPalletLb}
+            onValueChange={(val) => setGrossWeightPerPalletLb(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
-            suffix="kg"
+            suffix="lb"
           />
           <InputField
-            label="Wooden Pallet Tare Weight (kg)"
-            value={palletWoodWeightKg}
-            onValueChange={(val) => setPalletWoodWeightKg(Math.max(0, Number(val) || 0))}
+            label="Wooden Pallet Tare Weight (lb)"
+            value={palletWoodWeightLb}
+            onValueChange={(val) => setPalletWoodWeightLb(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
-            suffix="kg"
+            suffix="lb"
           />
           <InputField
-            label="Boxes, Straps & Wrap Tare (kg)"
-            value={cartonsTareWeightKg}
-            onValueChange={(val) => setCartonsTareWeightKg(Math.max(0, Number(val) || 0))}
+            label="Boxes, Straps & Wrap Tare (lb)"
+            value={cartonsTareWeightLb}
+            onValueChange={(val) => setCartonsTareWeightLb(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
-            suffix="kg"
+            suffix="lb"
           />
           <InputField
-            label="Freight Shipping Rate ($/kg)"
-            value={freightRatePerKg}
-            onValueChange={(val) => setFreightRatePerKg(Math.max(0, Number(val) || 0))}
+            label="Freight Shipping Rate ($/lb)"
+            value={freightRatePerLb}
+            onValueChange={(val) => setFreightRatePerLb(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -93,12 +93,12 @@ export const PackagingTareWeightCalculator: React.FC = () => {
         <ResultCard
           title="Tare Weight Ratio"
           value={`${tareWeightPercent.toFixed(1)}%`}
-          subtitle={`${totalTareWeightKg} kg tare per pallet`}
+          subtitle={`${totalTareWeightLb} lb tare per pallet`}
           variant="light"
         />
         <ResultCard
           title="Net Product Weight"
-          value={`${netProductWeightKg} kg`}
+          value={`${netProductWeightLb} lb`}
           subtitle="Pure saleable goods"
           variant="light"
         />
@@ -113,7 +113,7 @@ export const PackagingTareWeightCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h3 className="font-semibold text-slate-800">Packaging Lightweighting Opportunity</h3>
         <p className="text-slate-600">
-          Empty pallets and corrugated cardboard constitute <strong className="text-slate-800">{tareWeightPercent.toFixed(1)}% of the weight you ship</strong>. On {annualPalletsShipped} pallets, you spend <strong className="text-slate-800">{usd(totalAnnualTareFreightCost, 2)} per year</strong> transporting dead tare weight. Switching to lightweight composite pallets (saving 10 kg/pallet) would save <strong className="text-slate-800">{usd((10 * freightRatePerKg * annualPalletsShipped), 2)}</strong> annually.
+          Empty pallets and corrugated cardboard constitute <strong className="text-slate-800">{tareWeightPercent.toFixed(1)}% of the weight you ship</strong>. On {annualPalletsShipped} pallets, you spend <strong className="text-slate-800">{usd(totalAnnualTareFreightCost, 2)} per year</strong> transporting dead tare weight. Switching to lightweight composite pallets (saving 25 lb/pallet) would save <strong className="text-slate-800">{usd((25 * freightRatePerLb * annualPalletsShipped), 2)}</strong> annually.
         </p>
       </div>
     </div>

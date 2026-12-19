@@ -2393,17 +2393,16 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "GPA Scale Converter",
     "category": "academic",
     "categoryLabel": "Education & Academic Tools",
-    "description": "Convert GPAs across 4.0, 4.33, 5.0, percentage, and ECTS European credit conversion scales.",
+    "description": "Convert a GPA between the US 4.0, 4.33 and 5.0 weighted scales.",
     "iconName": "GraduationCap",
     "badge": "New",
     "keywords": [
       "gpa scale converter",
       "4.0 to 4.33 gpa",
-      "gpa to percentage",
-      "ects gpa conversion"
+      "4.0 to 5.0 gpa"
     ],
-    "metaTitle": "GPA Scale Converter (4.0, 4.33, 5.0, ECTS) \u2014 QuickForma",
-    "metaDescription": "Convert GPAs between 4.0, 4.33, 5.0, percentage, and ECTS scales.",
+    "metaTitle": "GPA Scale Converter (4.0, 4.33, 5.0 Weighted) \u2014 QuickForma",
+    "metaDescription": "Convert a GPA between the US 4.0, 4.33 and 5.0 weighted scales.",
     "subcategory": "academic:gpa-grading",
     "subcategoryLabel": "GPA & Grade Calculators"
   },
@@ -4774,7 +4773,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "International 10-Point to 4.0 GPA Converter",
     "category": "academic",
     "categoryLabel": "Education & Academic Tools",
-    "description": "Converts international grading systems (India 10-point CGPA, UK First Class, ECTS) to US 4.0 scale.",
+    "description": "Estimates a US 4.0 GPA from a 10-point CGPA, a 100% percentage scale or a German grade, for US applications.",
     "iconName": "Sliders",
     "badge": "New",
     "keywords": [
@@ -4785,7 +4784,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "International 10-Point to 4.0 GPA Converter \u2014 QuickForma",
-    "metaDescription": "Free online International 10-Point to 4.0 GPA Converter. Converts international grading systems (India 10-point CGPA, UK First Class, ECTS) to US 4.0 scale. Fast, private, client-side execution.",
+    "metaDescription": "Free online International 10-Point to 4.0 GPA Converter. Estimates a US 4.0 GPA from a 10-point CGPA, a 100% percentage scale or a German grade, for US applications. Free, private, runs in your browser.",
     "subcategory": "academic:gpa-grading",
     "subcategoryLabel": "GPA & Grade Calculators"
   },

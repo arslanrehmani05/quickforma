@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/TacticalPlannerGame.tsx",
-        "fingerprintSha256": "7e29365e5b99747dc67c6a76d70489ef0ad7ef4b67ac057d94327e2724f9d99e",
-        "charCount": 13012,
+        "fingerprintSha256": "31757b6be224b956497cf80656aac9b12ae767af8426a547bcfd77b74db7b8f3",
+        "charCount": 13476,
         "role": "primary_component"
       },
       {
@@ -31,7 +31,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T18:06:35.745Z",
+    "lastAdaptedAt": "2026-12-19T05:39:05.619Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.762Z",
@@ -151,6 +151,35 @@
       },
       {
         "adaptedAt": "2026-12-16T18:06:35.745Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/TacticalPlannerGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-19T05:39:05.619Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

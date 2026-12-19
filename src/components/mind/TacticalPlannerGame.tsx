@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
 import { PersonalBestPanel } from './PersonalBestPanel';
 import { generateTacticalLevel, type TacticalLevel, type Coord } from '../../utils/mind/puzzleGenerators';
@@ -24,6 +24,10 @@ export const TacticalPlannerGame: React.FC<TacticalPlannerGameProps> = ({ onBack
   const [remainingTargets, setRemainingTargets] = useState<Coord[]>([]);
   const [movesUsed, setMovesUsed] = useState<number>(0);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  // True from the move the limit is hit until the level restarts, so extra clicks cannot score or double-restart.
+  const restartingRef = useRef(false);
+  const restartTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => { if (restartTimerRef.current) clearTimeout(restartTimerRef.current); }, []);
 
   const startLevel = (index: number, set: TacticalLevel[] = TACTICAL_LEVELS) => {
     const level = set[index];
@@ -31,6 +35,7 @@ export const TacticalPlannerGame: React.FC<TacticalPlannerGameProps> = ({ onBack
     setRemainingTargets([...level.targets]);
     setMovesUsed(0);
     setErrorMessage(null);
+    restartingRef.current = false;
     setGameState('playing');
   };
 
@@ -49,7 +54,7 @@ export const TacticalPlannerGame: React.FC<TacticalPlannerGameProps> = ({ onBack
   };
 
   const handleSquareClick = (r: number, c: number) => {
-    if (gameState !== 'playing') return;
+    if (gameState !== 'playing' || restartingRef.current) return;
     const level = TACTICAL_LEVELS[levelIndex];
 
     // Check hazard
@@ -81,7 +86,8 @@ export const TacticalPlannerGame: React.FC<TacticalPlannerGameProps> = ({ onBack
       setGameState('puzzle-solved');
     } else if (nextMoves >= level.maxMoves) {
       setErrorMessage(`Move limit of ${level.maxMoves} reached! Restarting level.`);
-      setTimeout(() => startLevel(levelIndex), 1200);
+      restartingRef.current = true;
+      restartTimerRef.current = setTimeout(() => startLevel(levelIndex), 1200);
     }
   };
 

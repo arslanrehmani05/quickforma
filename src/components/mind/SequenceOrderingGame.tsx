@@ -172,6 +172,7 @@ export const SequenceOrderingGame: React.FC<SequenceOrderingGameProps> = ({ onBa
                       <button
                         disabled={idx === 0}
                         onClick={() => moveTask(idx, idx - 1)}
+                        aria-label={`Move ${task} up`}
                         className="p-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-600 disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
                         title="Move Up"
                       >
@@ -180,6 +181,7 @@ export const SequenceOrderingGame: React.FC<SequenceOrderingGameProps> = ({ onBa
                       <button
                         disabled={idx === currentOrder.length - 1}
                         onClick={() => moveTask(idx, idx + 1)}
+                        aria-label={`Move ${task} down`}
                         className="p-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-600 disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
                         title="Move Down"
                       >

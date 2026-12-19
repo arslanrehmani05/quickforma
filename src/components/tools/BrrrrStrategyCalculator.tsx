@@ -93,6 +93,14 @@ export const BrrrrStrategyCalculator: React.FC = () => {
             min={0}
             prefix="$"
           />
+          <InputField
+            label="Monthly Operating Expenses ($)"
+            value={monthlyOperatingExpenses}
+            onValueChange={(val) => setMonthlyOperatingExpenses(Math.max(0, Number(val) || 0))}
+            type="number"
+            min={0}
+            prefix="$"
+          />
         </div>
 
         <div className="mt-6 flex justify-end">

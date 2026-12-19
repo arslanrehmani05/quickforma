@@ -12,6 +12,7 @@ check: the documented example only proves one set of inputs.
 | `finance-ops-oracle.cjs` | car loan, compound interest, net worth, dropshipping margin, restocking fee, order cancellation, CPM, bundle pricing, bin utilization, overhead allocation, aspect ratio | the standard formula for each |
 | `planning-oracle.cjs` | 50/30/20 budget, curved grade (square root), roommate rent split, chi-square goodness of fit | the budget targets and percentages; 10 times the square root of the score; rent shares weighted by square footage with a 15% private-bathroom uplift; the chi-square statistic, degrees of freedom and p-value (regularized incomplete gamma) |
 | `semester-oracle.cjs` | NPV/IRR, retirement nest egg, semester grade (final exam solver), cumulative GPA, pass/fail GPA impact | NPV and bisection IRR; monthly-compounded future value with inflation and safe-withdrawal income; weighted standing and required final score; credit-weighted cumulative GPA (default course grades); GPA with and without the elective (default grade B-) |
+| `real-estate-gpa-oracle.cjs` | BRRRR, SKU profitability, AP/IB/honors GPA, medical school (BCPM) GPA | refinance cash-out and net cash flow (rent - mortgage - operating expenses); total profit, units, revenue and margin; weighted and unweighted GPA with the standard +1.0/+0.5 policy; BCPM, non-science and cumulative GPA (default course categories and grades) |
 
 Run (from outside the repo: `npm install playwright-core`, serve the build with `npx astro preview --port 4329`):
 

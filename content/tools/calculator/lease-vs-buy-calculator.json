@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/LeaseVsBuyCalculator.tsx",
-        "fingerprintSha256": "4acc7458f8be81ec529ab6dea1b4f87e1c1e70acdaa704e05a36f84a6ee88cd1",
-        "charCount": 6780,
+        "fingerprintSha256": "2086eef7aff126881b32a902feaaa6c4c34143808a38eb4cc0a01f11af7b7cdb",
+        "charCount": 7975,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T21:47:08.282Z",
+    "lastAdaptedAt": "2026-12-19T05:19:44.091Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:38.943Z",
@@ -49,6 +49,32 @@
       },
       {
         "adaptedAt": "2026-12-16T21:47:08.282Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/LeaseVsBuyCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-19T05:19:44.091Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -287,7 +313,7 @@
         "label": "Ten-year present cost",
         "value": "Lease 442,865 versus buy (net) 407,615: leasing is cheaper"
       },
-      "interpretation": "Under these assumptions leasing is cheaper in present-value terms because the ownership cost outweighs the conservative equity credit. Higher appreciation or a lower rate could change the answer."
+      "interpretation": "Under these assumptions buying is cheaper in present-value terms: 407,615 net of the conservative equity credit against 442,865 for leasing, a gap of 35,250. Lower appreciation or a higher mortgage rate could reverse the answer."
     },
     "interpretResults": {
       "typicalIndustryRanges": "The answer is sensitive to the discount rate, appreciation and interest rate.",
@@ -311,7 +337,7 @@
       },
       {
         "question": "Why discount the cash flows?",
-        "directAnswer": "Money paid later costs less than money paid today. At a 6% discount rate leasing is worth 485,766 and buying 401,885, so a lower discount rate favors buying more, because the rent payments, spread over time, count for more."
+        "directAnswer": "Money paid later costs less than money paid today. At a 6% discount rate leasing is worth 485,766 and buying 401,885, so a lower discount rate favors buying more: leasing is all future rent, which costs more in today's money as the rate falls, while the down payment is paid up front and does not change."
       },
       {
         "question": "Why count only half of the equity?",

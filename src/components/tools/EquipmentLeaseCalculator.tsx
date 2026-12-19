@@ -81,13 +81,13 @@ export const EquipmentLeaseCalculator: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Monthly Payment</span>
-              <p className="text-3xl font-extrabold text-emerald-400 mt-2">{usd(Math.round(monthlyLeasePayment), 2)}</p>
+              <p className="text-3xl font-extrabold text-emerald-400 mt-2">{usd(monthlyLeasePayment, 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Before local sales tax</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Total Payments ({leaseTermMonths} mo)</span>
-              <p className="text-3xl font-extrabold text-white mt-2">{usd(Math.round(totalLeasePayments), 2)}</p>
+              <p className="text-3xl font-extrabold text-white mt-2">{usd(totalLeasePayments, 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Sum of lease rentals</span>
             </div>
 
@@ -99,7 +99,7 @@ export const EquipmentLeaseCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Financing Premium</span>
-              <p className="text-2xl font-mono font-bold text-amber-300 mt-2">{usd(Math.round(financePremiumDollars), 2)}</p>
+              <p className="text-2xl font-mono font-bold text-amber-300 mt-2">{usd(financePremiumDollars, 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Cost above cash purchase</span>
             </div>
           </div>

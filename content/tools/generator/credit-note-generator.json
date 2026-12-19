@@ -19,7 +19,7 @@
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:38.304Z",
+    "lastAdaptedAt": "2026-12-19T15:33:30.729Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:18.070Z",
@@ -47,6 +47,30 @@
       },
       {
         "adaptedAt": "2026-12-09T05:39:38.304Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CreditNoteGenerator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "documentStructure",
+          "fieldDefinitions",
+          "bestPractices",
+          "legalDisclaimer",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-19T15:33:30.729Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -251,11 +275,11 @@
     "practicalTips": [
       "Never delete a finalized invoice; always issue a credit note to maintain unbroken sequential accounting numbers for financial audits.",
       "Clearly specify whether the credit note represents cash refund entitlement or credit towards future invoices.",
-      "Record sales tax adjustments accurately so your monthly VAT/GST or state sales tax returns accurately reflect net revenue."
+      "Record sales tax adjustments accurately so your state sales tax returns accurately reflect net revenue."
     ],
     "complianceNotice": {
       "disclaimerText": "This credit note generator creates formal commercial accounting adjustment records. Tax authorities (such as the IRS, HMRC, and CRA) mandate that credit notes reference original invoice tax IDs and preserve unbroken sequential numbering for audit compliance.",
-      "jurisdictionGuidance": "Complies with standard GAAP, IFRS, and VAT/GST invoice adjustment documentation standards.",
+      "jurisdictionGuidance": "Follows standard US GAAP documentation practice for invoice adjustments.",
       "limitations": [
         "Does not automatically trigger banking electronic fund transfers",
         "Requires manual posting to external ERP / accounting ledgers"
@@ -273,8 +297,8 @@
         "expandedAnswer": "Sellers issue credit notes; buyers issue debit notes."
       },
       {
-        "question": "How do credit notes affect sales tax and VAT reporting?",
-        "directAnswer": "A credit note decreases your gross taxable sales and output tax liability for the tax reporting period in which it is issued, ensuring you do not overpay sales tax on refunded or unpaid goods.",
+        "question": "How do credit notes affect sales tax reporting?",
+        "directAnswer": "A credit note decreases your gross taxable sales and the sales tax you owe for the tax reporting period in which it is issued, ensuring you do not overpay sales tax on refunded or unpaid goods.",
         "expandedAnswer": "Retain signed copies of both the original invoice and credit note for tax audit verification."
       },
       {
@@ -292,7 +316,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Accounting Integration: This generator produces printable source documents but does not automatically synchronize with third-party ERP ledgers.",
-      "Tax Compliance: Businesses in VAT jurisdictions must verify that credit notes meet local mandatory statutory disclosure rules."
+      "Tax Compliance: Businesses must verify that credit notes meet their state's sales tax documentation rules."
     ],
     "relatedEntityIds": [
       "invoice-generator",

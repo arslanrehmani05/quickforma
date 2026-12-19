@@ -210,7 +210,7 @@ export const INVOICE_GENERATOR_SEO: ToolSeoData = {
     heading: "Common Invoicing Errors",
     mistakes: [
       { mistake: "Missing Invoice Date & Net Terms", whyItHappens: "Forgetting to set a payment due date causes client accounting departments to delay payments indefinitely.", howToAvoid: "Select a standard Net 15 or Net 30 payment term option on every invoice." },
-      { mistake: "Omission of Tax ID Number", whyItHappens: "Omitting business tax registration numbers invalidates invoices for corporate accounting audits.", howToAvoid: "Include your EIN or VAT ID in the Sender Info section." }
+      { mistake: "Omission of Tax ID Number", whyItHappens: "Omitting business tax registration numbers invalidates invoices for corporate accounting audits.", howToAvoid: "Include your EIN or state sales tax permit number in the Sender Info section." }
     ]
   },
   industryUseCases: {
@@ -228,7 +228,7 @@ export const INVOICE_GENERATOR_SEO: ToolSeoData = {
       { question: "What elements are legally required on a business invoice?", answer: "A legal business invoice must include the word 'Invoice', a unique invoice identification number, sender and recipient business names and addresses, invoice issue date and payment due date, itemized description of goods/services provided, subtotal, tax amount (if applicable), and total amount due." },
       { question: "What is the difference between Net 15, Net 30, and Net 60 payment terms?", answer: "Net 15, Net 30, or Net 60 indicates the number of calendar days a client has to pay the invoice total after the invoice issue date. Net 30 is the global commercial standard for business-to-business transactions." },
       { question: "How do I charge a late payment fee on unpaid invoices?", answer: "State your late fee terms explicitly at the bottom of every invoice (e.g., '1.5% monthly late fee applied to balances past 30 days'). Ensure your signed contract or agreement specifies these late penalty terms." },
-      { question: "Should I include my tax ID or EIN on invoices?", answer: "Yes. Corporate client accounting departments require your Employer Identification Number (EIN), Social Security Number (for sole proprietors), or VAT registration number to issue end-of-year 1099-NEC tax forms." },
+      { question: "Should I include my tax ID or EIN on invoices?", answer: "Yes. Corporate client accounting departments require your Employer Identification Number (EIN), or Social Security Number for sole proprietors, to issue end-of-year 1099-NEC tax forms." },
       { question: "Can I issue invoices in foreign currencies like EUR or GBP?", answer: "Yes. QuickForma supports USD ($), EUR (€), GBP (£), CAD ($), AUD ($), INR (₹), and JPY (¥) formatting for international billing." }
     ]
   },

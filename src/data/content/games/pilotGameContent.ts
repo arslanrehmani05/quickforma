@@ -706,7 +706,7 @@ export const PILOT_GAME_CONTENT: MindGameContent[] = [
           "Distractors sharing salient features with the target dramatically increase attentional capture.",
         ],
         mixedOrDebatedClaims: [
-          "Whether visual search operates via pure serial item-by-item inspection or guided parallel search prioritisation.",
+          "Whether visual search operates via pure serial item-by-item inspection or guided parallel search prioritization.",
         ],
         unsupportedExtrapolations: [
           "Claims that digital visual search training permanently expands useful field of view across all life settings.",

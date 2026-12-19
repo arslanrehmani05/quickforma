@@ -36,7 +36,7 @@ const DRAFTS: Record<string, { title?: string; description?: string }> = {
   'css-glassmorphism-generator': { description: 'Generate CSS box shadow and glassmorphism backdrop styles. Runs in your browser; nothing is uploaded.' },
   'etsy-fee-calculator': { description: 'Calculate total Etsy shop fees and net profit margin per sale. Runs in your browser; check Etsy for its current fee rates.' },
   'fraction-calculator': { title: 'Fraction Calculator: Simplify, Convert & Calculate — QuickForma' },
-  'gpa-scale-converter': { description: 'Convert GPAs between 4.0, 4.33 and 5.0 scales, percentages and ECTS grades. Runs in your browser; nothing is uploaded.' },
+  'gpa-scale-converter': { description: 'Convert a GPA between the US 4.0, 4.33 and 5.0 weighted scales. Runs in your browser; nothing is uploaded.' },
   'safety-stock-calculator': { description: 'Calculate required safety stock from lead time variability and a target service level such as 95% or 99%. Runs in your browser.' },
   'machine-downtime-cost-calculator': { description: 'Calculate the hourly cost of factory downtime, including lost throughput and idle labor. Runs in your browser; nothing is uploaded.' },
   'cac-payback-calculator': { description: 'Calculate customer acquisition cost across marketing channels and the months needed to recover it. Runs in your browser.' },

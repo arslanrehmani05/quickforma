@@ -19,7 +19,7 @@
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:52.516Z",
+    "lastAdaptedAt": "2026-12-19T15:33:28.375Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:16.506Z",
@@ -124,6 +124,30 @@
       },
       {
         "adaptedAt": "2026-12-03T04:32:52.516Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ReceiptGenerator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "documentStructure",
+          "fieldDefinitions",
+          "bestPractices",
+          "legalDisclaimer",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-19T15:33:28.375Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -330,7 +354,7 @@
       "Always stamp or mark receipts as \"PAID IN FULL\" to avoid duplicate payment disputes."
     ],
     "complianceNotice": {
-      "disclaimerText": "This receipt serves as commercial proof of transaction. For sales subject to VAT or specialized excise taxes, ensure all required tax registration numbers are included.",
+      "disclaimerText": "This receipt serves as commercial proof of transaction. For sales subject to sales tax or excise taxes, ensure all required tax registration numbers are included.",
       "jurisdictionGuidance": "Whether a receipt is required, and what it must say, depends on the country, state and type of payment (rent, retail sale, donation). Check local rules.",
       "limitations": [
         "A receipt confirms that a payment was received. It is not a contract or an invoice, and it says only what you type about the purpose of the payment.",

@@ -19,10 +19,36 @@
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T21:47:08.187Z",
+    "lastAdaptedAt": "2026-12-19T15:33:36.853Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-16T21:47:08.187Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/InterquartileRangeCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-19T15:33:36.853Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -159,7 +185,7 @@
       ]
     },
     "purposeAndUseCases": "Summarizes spread robustly and identifies unusual values.",
-    "calculationMethodology": "The numbers are sorted. For percentile p, position = (n − 1) × p; the value is interpolated linearly between neighbouring ranked values. IQR = Q3 − Q1. Lower fence = Q1 − 1.5 × IQR and upper fence = Q3 + 1.5 × IQR. Values outside the fences are outliers. At least four values are needed.",
+    "calculationMethodology": "The numbers are sorted. For percentile p, position = (n − 1) × p; the value is interpolated linearly between neighboring ranked values. IQR = Q3 − Q1. Lower fence = Q1 − 1.5 × IQR and upper fence = Q3 + 1.5 × IQR. Values outside the fences are outliers. At least four values are needed.",
     "formula": {
       "equationText": "IQR = Q3 − Q1     Fences = Q1 − 1.5 × IQR and Q3 + 1.5 × IQR",
       "latexExpression": "IQR = Q_3 - Q_1",

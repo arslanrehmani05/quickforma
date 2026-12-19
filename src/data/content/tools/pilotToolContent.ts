@@ -730,7 +730,7 @@ export const PILOT_TOOL_CONTENT: ToolContent[] = [
           stepNumber: 1,
           title: "Input Sender and Client Details",
           instruction: "Provide your business entity name, email address, physical mailing location, and client billing contact details.",
-          tip: "Include your business tax identification number or VAT ID in the sender address block if applicable.",
+          tip: "Include your EIN or state sales tax permit number in the sender address block if applicable.",
         },
         {
           stepNumber: 2,

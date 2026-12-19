@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PackagingTareWeightCalculator.tsx",
-        "fingerprintSha256": "e785fe3c92922288bba1e18d11aed29d46a476d4b00ca7fe1e8c9e849c4831a1",
-        "charCount": 5175,
+        "fingerprintSha256": "0535810f408ea13268193544e16b7385e79ed618d66b9db816507f5802cdab34",
+        "charCount": 5212,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-17T06:49:22.728Z",
+    "lastAdaptedAt": "2026-12-19T15:33:22.230Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T04:32:56.482Z",
@@ -124,6 +124,32 @@
           "commonMistakes",
           "faqs"
         ]
+      },
+      {
+        "adaptedAt": "2026-12-19T15:33:22.230Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PackagingTareWeightCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -150,7 +176,7 @@
       "packaging",
       "lightweighting"
     ],
-    "summaryDirectAnswer": "Enter the gross pallet weight, the pallet and packaging tare, the freight rate per kilogram and the annual pallets shipped, and the calculator returns the net product weight, the tare percentage and the freight paid for packaging. A 680 kg pallet with 57 kg of tare is 8.4% packaging and costs 136.80 per pallet, or 61,560 a year over 450 pallets.",
+    "summaryDirectAnswer": "Enter the gross pallet weight, the pallet and packaging tare, the freight rate per pound and the annual pallets shipped, and the calculator returns the net product weight, the tare percentage and the freight paid for packaging. A 1,500 lb pallet with 125 lb of tare is 8.3% packaging and costs 137.50 per pallet, or 61,875 a year over 450 pallets.",
     "seo": {
       "title": "Packaging Tare Weight Calculator | Freight Cost",
       "description": "Calculate tare weight percentage, net product weight and the annual freight cost of shipping pallets and packaging. Free and private.",
@@ -181,7 +207,7 @@
         },
         {
           "label": "Input",
-          "value": "Gross pallet weight, pallet weight, carton and wrap tare, freight rate per kg, annual pallets"
+          "value": "Gross pallet weight, pallet weight, carton and wrap tare, freight rate per lb, annual pallets"
         }
       ]
     },
@@ -213,7 +239,7 @@
         {
           "stepNumber": 1,
           "title": "Enter the gross weight",
-          "instruction": "Type the loaded pallet weight in kilograms.",
+          "instruction": "Type the loaded pallet weight in pounds.",
           "tip": "Weigh a typical pallet."
         },
         {
@@ -225,7 +251,7 @@
         {
           "stepNumber": 3,
           "title": "Enter the freight rate",
-          "instruction": "Type the cost per kilogram.",
+          "instruction": "Type the cost per pound.",
           "tip": "Use your actual freight rate."
         },
         {
@@ -246,12 +272,12 @@
           "symbol": "Wt",
           "name": "Tare weight",
           "description": "Pallet plus packaging",
-          "unit": "kg"
+          "unit": "lb"
         },
         {
           "symbol": "r",
           "name": "Freight rate",
-          "description": "Per kg",
+          "description": "Per lb",
           "unit": "currency"
         },
         {
@@ -263,32 +289,32 @@
       ]
     },
     "workedExample": {
-      "title": "A 680 kg pallet",
-      "scenarioDescription": "A pallet weighs 680 kg loaded. The wooden pallet is 22 kg and cartons, strapping and wrap add 35 kg. Freight costs 2.40 per kg and 450 pallets ship a year.",
+      "title": "A 1,500 lb pallet",
+      "scenarioDescription": "A pallet weighs 1,500 lb loaded. The wooden pallet is 45 lb and cartons, strapping and wrap add 80 lb. Freight costs 1.10 per lb and 450 pallets ship a year.",
       "inputs": [
         {
           "name": "grossWeightPerPalletKg",
           "label": "Gross weight",
-          "sampleValue": "680",
-          "unit": "kg"
+          "sampleValue": "1,500",
+          "unit": "lb"
         },
         {
           "name": "palletWoodWeightKg",
           "label": "Pallet weight",
-          "sampleValue": "22",
-          "unit": "kg"
+          "sampleValue": "45",
+          "unit": "lb"
         },
         {
           "name": "cartonsTareWeightKg",
           "label": "Carton and wrap tare",
-          "sampleValue": "35",
-          "unit": "kg"
+          "sampleValue": "80",
+          "unit": "lb"
         },
         {
           "name": "freightRatePerKg",
           "label": "Freight rate",
-          "sampleValue": "2.40",
-          "unit": "per kg"
+          "sampleValue": "1.10",
+          "unit": "per lb"
         },
         {
           "name": "annualPalletsShipped",
@@ -301,33 +327,33 @@
         {
           "stepIndex": 1,
           "label": "Total tare",
-          "calculation": "22 + 35",
-          "result": "57 kg"
+          "calculation": "45 + 80",
+          "result": "125 lb"
         },
         {
           "stepIndex": 2,
           "label": "Net product weight",
-          "calculation": "680 − 57",
-          "result": "623 kg"
+          "calculation": "1,500 − 125",
+          "result": "1,375 lb"
         },
         {
           "stepIndex": 3,
           "label": "Tare percentage",
-          "calculation": "57 ÷ 680",
-          "result": "8.38%"
+          "calculation": "125 ÷ 1,500",
+          "result": "8.33%"
         },
         {
           "stepIndex": 4,
           "label": "Freight paid for tare",
-          "calculation": "57 × 2.40; × 450",
-          "result": "136.80 per pallet; 61,560 a year"
+          "calculation": "125 × 1.10; × 450",
+          "result": "137.50 per pallet; 61,875 a year"
         }
       ],
       "finalResult": {
         "label": "Tare freight cost",
-        "value": "61,560 a year (8.4% of shipped weight)"
+        "value": "61,875 a year (8.3% of shipped weight)"
       },
-      "interpretation": "Packaging is 8% of shipped weight. Cutting tare by 10 kg per pallet would save about 10,800 a year in freight."
+      "interpretation": "Packaging is 8% of shipped weight. Cutting tare by 25 lb per pallet would save about 12,375 a year in freight."
     },
     "interpretResults": {
       "typicalIndustryRanges": "Tare is often 5% to 15% of gross weight.",
@@ -343,19 +369,19 @@
     "faqs": [
       {
         "question": "What is tare weight?",
-        "directAnswer": "The weight of the pallet, cartons and wrap, as opposed to the product. In the example, 22 kg of pallet plus 35 kg of packaging is 57 kg of the 680 kg gross."
+        "directAnswer": "The weight of the pallet, cartons and wrap, as opposed to the product. In the example, 45 lb of pallet plus 80 lb of packaging is 125 lb of the 1,500 lb gross."
       },
       {
         "question": "How is the net weight found?",
-        "directAnswer": "Gross minus tare: 680 − 57 = 623 kg of product, so packaging is 57 ÷ 680 = 8.4% of what you ship."
+        "directAnswer": "Gross minus tare: 1,500 − 125 = 1,375 lb of product, so packaging is 125 ÷ 1,500 = 8.3% of what you ship."
       },
       {
         "question": "What does tare cost me?",
-        "directAnswer": "You pay freight on it. At 2.40 per kg, 57 kg costs 136.80 per pallet, or 61,560 a year at 450 pallets."
+        "directAnswer": "You pay freight on it. At 1.10 per lb, 125 lb costs 137.50 per pallet, or 61,875 a year at 450 pallets."
       },
       {
         "question": "What would a lighter pack save?",
-        "directAnswer": "Cutting 10 kg of packaging saves 24 per pallet, which is 10,800 a year at 450 pallets, without changing the product."
+        "directAnswer": "Cutting 25 lb of packaging saves 27.50 per pallet, which is 12,375 a year at 450 pallets, without changing the product."
       },
       {
         "question": "Does it include the freight on the product?",

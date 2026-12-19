@@ -41,7 +41,8 @@ const ENTRY_PROJECTION = `{
   _id, _rev, _updatedAt, publishedAt, title, "slug": slug.current, previousSlugs, shortDefinition,
   "category": category->{name, "slug": slug.current},
   "categories": categories[]->{name, "slug": slug.current},
-  synonyms, simpleExplanation, howItWorks, formulaMethod, workedExample, interpretation, realWorldApplications, commonMistakes, faqs, relatedTools,
+  synonyms, simpleExplanation, howItWorks, formulaMethod, workedExample, interpretation, realWorldApplications, commonMistakes, faqs, relatedTools, sources[]{title, url, publisher},
+  "author": coalesce(author->name, author), reviewedBy, reviewedOn,
   "relatedConcepts": relatedConcepts[]->{_id, title, "slug": slug.current, shortDefinition},
   seoTitle, metaDescription
 }`;
@@ -119,7 +120,7 @@ function loadFromFixture(dir: string) {
 }
 
 function toMeta(e: EncyclopediaEntry): EntryMeta {
-  const { simpleExplanation, howItWorks, formulaMethod, workedExample, interpretation, realWorldApplications, commonMistakes, faqs, ...rest } = e;
+  const { simpleExplanation, howItWorks, formulaMethod, workedExample, interpretation, realWorldApplications, commonMistakes, faqs, sources, ...rest } = e;
   return { ...rest, faqCount: faqs.length, hasBody: [simpleExplanation, howItWorks, formulaMethod, workedExample, interpretation, realWorldApplications, commonMistakes].some((b) => b.length > 0) };
 }
 

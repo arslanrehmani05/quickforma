@@ -40,7 +40,7 @@ const url = `/encyclopedia/${entry.slug}`;
     entry.simpleExplanation.length && { id: 'what-is', label: 'What it is' }, entry.howItWorks.length && { id: 'how-it-works', label: 'How it works' },
     entry.formulaMethod.length && { id: 'formula', label: 'Formula' }, entry.workedExample.length && { id: 'worked-example', label: 'Worked example' },
     entry.interpretation.length && { id: 'interpretation', label: 'Interpretation' }, entry.realWorldApplications.length && { id: 'applications', label: 'Applications' },
-    entry.commonMistakes.length && { id: 'common-mistakes', label: 'Common mistakes' }, entry.faqs.length && { id: 'faq', label: 'FAQ' },
+    entry.commonMistakes.length && { id: 'common-mistakes', label: 'Common mistakes' }, entry.faqs.length && { id: 'faq', label: 'FAQ' }, entry.sources.length && { id: 'sources', label: 'Sources' },
   ].filter(Boolean) as { id: string; label: string }[];
   const jsonLd: unknown[] = [
     { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: entry.title, description: entry.shortDefinition, url: `${SITE}${url}`, inDefinedTermSet: `${SITE}/encyclopedia` },
@@ -50,6 +50,13 @@ const url = `/encyclopedia/${entry.slug}`;
       { '@type': 'ListItem', position: cats[0] ? 4 : 3, name: entry.title, item: `${SITE}${url}` },
     ] },
   ];
+  // Only real data goes into the markup: a review needs both a reviewer and a date (validate.ts guarantees that).
+  if (entry.author || entry.reviewedBy || entry.sources.length) jsonLd.push({
+    '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${SITE}${url}#webpage`, url: `${SITE}${url}`, name: entry.title,
+    ...(entry.author ? { author: { '@type': 'Person', name: entry.author } } : {}),
+    ...(entry.reviewedBy ? { reviewedBy: { '@type': 'Person', name: entry.reviewedBy }, lastReviewed: entry.reviewedOn } : {}),
+    ...(entry.sources.length ? { citation: entry.sources.map((s) => ({ '@type': 'CreativeWork', name: s.title, url: s.url, ...(s.publisher ? { publisher: { '@type': 'Organization', name: s.publisher } } : {}) })) } : {}),
+  });
   if (entry.faqs.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: entry.faqs.map((f) => ({ '@type': 'Question', name: stripMarkdownFormatting(f.question), acceptedAnswer: { '@type': 'Answer', text: stripMarkdownFormatting(f.answer) } })) });
   return (
     <BaseLayout title={title} description={description} canonicalPath={url} jsonLd={jsonLd} current="encyclopedia" ogType="article">
